@@ -1,0 +1,49 @@
+{
+  "checked_date": "2026-12-04",
+  "status": "passed",
+  "files": [
+    {
+      "file": "README.md",
+      "sha256": "9b9988205e4b56d6bded0cdd7661cabb272ea0344241a6ee0447a0ff14d4ca1e",
+      "links": 10,
+      "internal_links": [
+        "RELEASE_VERIFICATION.md",
+        "lean/GoldbachChowla/Assembly/WeightedReflectionReduction.lean",
+        "lean/docs/FULL_MANUSCRIPT_ALIGNMENT.md",
+        "lean/lake-manifest.json",
+        "lean/docs/AuditMethod.md",
+        "lean/audit/official_lake_build.json",
+        "lean/audit/audit_result.json",
+        "lean/audit/readme_review.json",
+        "THIRD_PARTY_NOTICES.md",
+        "FILES_SHA256.json"
+      ],
+      "external_links": [],
+      "forbidden_label_matches": 0,
+      "issues": [],
+      "passed": true
+    },
+    {
+      "file": "lean/README.md",
+      "sha256": "0f0968dfaee2399bbfa379149fd63c27a672bdce39eb1efa788250d55fb78219",
+      "links": 8,
+      "internal_links": [
+        "../README.md",
+        "GoldbachChowla/Assembly/WeightedReflectionReduction.lean",
+        "docs/FULL_MANUSCRIPT_ALIGNMENT.md",
+        "../RELEASE_VERIFICATION.md",
+        "lean-toolchain",
+        "lake-manifest.json",
+        "docs/AuditMethod.md",
+        "../THIRD_PARTY_NOTICES.md"
+      ],
+      "external_links": [],
+      "forbidden_label_matches": 0,
+      "issues": [],
+      "passed": true
+    }
+  ],
+  "link_count": 18,
+  "internal_link_count": 18,
+  "scope": "README text, date and local link containment; does not certify mathematical completion."
+}

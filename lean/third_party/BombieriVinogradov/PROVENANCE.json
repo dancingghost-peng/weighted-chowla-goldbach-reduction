@@ -1,0 +1,67 @@
+{
+  "upstream": "https://github.com/sushaan-k/erdos-straus-lean",
+  "upstream_commit": "f6c99eaaca6ec7a7226a7a16bef1cd2b09e36660",
+  "upstream_toolchain": "4.33.0-rc1",
+  "probe_toolchain": "4.35.0",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "status": "verified independent compatibility probe",
+  "license": "Apache-2.0",
+  "upstream_authenticity": {
+    "status": "passed",
+    "record": "upstream_blob_verification.json",
+    "checked_file_count": 41,
+    "scope": "40 original upstream Lean sources and LICENSE, checked against GitHub blob identifiers at the fixed upstream commit",
+    "does_not_verify_theorem": true
+  },
+  "compatibility_changes": [
+    {
+      "path": "ErdosStraus/BombieriVinogradov/PNT/ResidueCalcOnRectangles.lean",
+      "change": "Replace removed Mathlib.Tactic.LinearCombinationPrime import with Mathlib.Tactic.LinearCombination."
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Reduction/Primitive.lean",
+      "change": "Remove the obsolete nonnegativity argument from the natural-number Finset.prod_le_prod call."
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/PNT/MellinCalculus.lean",
+      "change": "Remove a simp after convert/congr already closes MellinOf1; pass MeasurableSet.nullMeasurableSet to Integrable.piecewise; make the product restriction set explicit before rewriting its measure."
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Siegel/Fourfold.lean",
+      "change": "Rename two real nonnegative-product inequality calls from prod_le_prod to the Mathlib 4.35 prod_le_prod\u2080 API; supply NullMeasurableSet to integrableOn_indicator_iff."
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/SiegelWalfisz/NonQuadratic.lean",
+      "change": "Remove an abs(pi) rewrite after norm_num already normalizes that absolute value in Mathlib 4.35."
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/SiegelWalfisz/Quadratic.lean",
+      "change": "Use goal-guarded tactic sequencing for convert/push_cast/ring where Mathlib 4.35 closes the cast goal earlier."
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Siegel/CharacterPair.lean",
+      "change": "Supply the NullMeasurableSet consequence of measurableSet_Ioi to integrableOn_indicator_iff."
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Siegel/RealZero.lean",
+      "change": "Supply the NullMeasurableSet consequence of measurableSet_Ioi to integrableOn_indicator_iff."
+    }
+  ],
+  "compatibility_evidence": {
+    "status": "passed",
+    "record": "BUILD_VERIFICATION.json",
+    "logs": "terminal.log",
+    "terminal": "BombieriVinogradov.standard_form",
+    "entrypoint": "AnalyticInputs.lean",
+    "main_formalization_connected": false,
+    "compiled_module_count": 41,
+    "terminal_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "frozen_source_manifest": "FROZEN_SOURCE_MANIFEST.json",
+    "compatibility_patch": "BV_COMPATIBILITY.patch"
+  },
+  "proof_preservation": "Original theorem statements, definitions, copyright notices and Apache license headers are preserved; the listed source edits address Lean/Mathlib API compatibility."
+}

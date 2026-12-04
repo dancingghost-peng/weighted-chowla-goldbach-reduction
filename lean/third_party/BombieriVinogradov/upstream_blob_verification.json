@@ -1,0 +1,296 @@
+{
+  "upstream": "https://github.com/sushaan-k/erdos-straus-lean",
+  "commit": "f6c99eaaca6ec7a7226a7a16bef1cd2b09e36660",
+  "read_only_network_check": true,
+  "status": "passed",
+  "checked_file_count": 41,
+  "files": [
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Assembly.lean",
+      "git_blob_sha1": "fead038f5171b2fbec9d18058d43ac034371b7c2",
+      "expected": "fead038f5171b2fbec9d18058d43ac034371b7c2",
+      "passed": true,
+      "sha256": "14edbef012cbc1171f56cc33f5227ba5b17a19aa4a5d2e1e3673550200a604ba"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/DirichletL/Bounds.lean",
+      "git_blob_sha1": "10223965fc0f5a145b0235b1f7c2dc02f310668a",
+      "expected": "10223965fc0f5a145b0235b1f7c2dc02f310668a",
+      "passed": true,
+      "sha256": "6521d1fe4fc0ed93f35f6e2f8988817664dbdabd03b695ffa3dffa3c123deec4"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/DirichletL/ConditionalSeries.lean",
+      "git_blob_sha1": "90e4d56d98d811e01643be789044268e60fbff0c",
+      "expected": "90e4d56d98d811e01643be789044268e60fbff0c",
+      "passed": true,
+      "sha256": "8d259dbf851bfa998f7b8440c2f81f3d2344ba189d566928fa50407fd6bb2d82"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/DirichletL/NonQuadraticZeroFree.lean",
+      "git_blob_sha1": "593d2558a54af1f896dc970d368bb610ada95e74",
+      "expected": "593d2558a54af1f896dc970d368bb610ada95e74",
+      "passed": true,
+      "sha256": "7f5d5acdfecebe6a2d1d95e095987ca036fbb4fe4373f1979371a11f67c78914"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/DirichletL/PolyaVinogradov.lean",
+      "git_blob_sha1": "0fdb2a31d35ca953ba942cbc57b318d8eedfdfc6",
+      "expected": "0fdb2a31d35ca953ba942cbc57b318d8eedfdfc6",
+      "passed": true,
+      "sha256": "6ef08b5c2947f34c7f5fa7f6d060b75b9371f573ab1ca59895b5e89d576d2a1e"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/DirichletL/QuadraticZeroFree.lean",
+      "git_blob_sha1": "536c1baf4c2737853456c80afa102dc39412847c",
+      "expected": "536c1baf4c2737853456c80afa102dc39412847c",
+      "passed": true,
+      "sha256": "c5f9fbeab4e403387c48aa9fd056acd6b63fd2ecdc5ba618917352c90e3ac39e"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/DirichletL/ValueAtOne.lean",
+      "git_blob_sha1": "cb13a1951df9d92bf596b4473d878d0b6619739f",
+      "expected": "cb13a1951df9d92bf596b4473d878d0b6619739f",
+      "passed": true,
+      "sha256": "c05124e66d8c0cff6d53cda982e143e07836df2bba4d7b5e2494a039f0230087"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/LargeSieve/Additive.lean",
+      "git_blob_sha1": "2a1b8ef6b9d88060a69c10c3adce8ae773a87834",
+      "expected": "2a1b8ef6b9d88060a69c10c3adce8ae773a87834",
+      "passed": true,
+      "sha256": "93cb85d8d4c4201b2a9465ed4230a4a59f742c444d7ca68d60b3b73d675a6f9a"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/LargeSieve/BombieriDavenport.lean",
+      "git_blob_sha1": "b6ecbe6d3ce1898aba0714a21c57b1ad5747abd7",
+      "expected": "b6ecbe6d3ce1898aba0714a21c57b1ad5747abd7",
+      "passed": true,
+      "sha256": "1ef1f44cd82eab9b71403bba27d298bdd606e9977b908c8648916a424a4d8f3f"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean",
+      "git_blob_sha1": "7ede658d8572fa52ede97457f229a0382544cb8f",
+      "expected": "7ede658d8572fa52ede97457f229a0382544cb8f",
+      "passed": true,
+      "sha256": "7076524238c27e6f35100ee5ee4f369d7d6f865c8b3e426d7082ea0532c4d12a"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/LargeSieve/PrimitiveCharacters.lean",
+      "git_blob_sha1": "fe7fbb3fadbfeae9b3daf393f302b091d08db4ea",
+      "expected": "fe7fbb3fadbfeae9b3daf393f302b091d08db4ea",
+      "passed": true,
+      "sha256": "935e924e397daafff72fbb4e927db47191798397492b4b21cbe5023da6c5f643"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/PNT/Auxiliary.lean",
+      "git_blob_sha1": "37f492b70e5e2b0f8db58957bf39290884334b0b",
+      "expected": "37f492b70e5e2b0f8db58957bf39290884334b0b",
+      "passed": true,
+      "sha256": "bc85e3dbea63263ab9fb6dbd9660932e2870a3b5982672cf0b1708c94d244895"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/PNT/EulerMaclaurin.lean",
+      "git_blob_sha1": "83296463925c03dc8a2218f0b9498dad8e5f2db2",
+      "expected": "83296463925c03dc8a2218f0b9498dad8e5f2db2",
+      "passed": true,
+      "sha256": "6453e98b8a8f9c6b8dfa6bdb32ea64836dc72c0d891da4c97893920da8fa348b"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/PNT/MediumPNT.lean",
+      "git_blob_sha1": "a86b6670de67beb64cc2f71570d38b10c5cd2d87",
+      "expected": "a86b6670de67beb64cc2f71570d38b10c5cd2d87",
+      "passed": true,
+      "sha256": "b99b4f29432c6f5adbddc079c243ef446bef0f42944ad289ad3509bec028acd3"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/PNT/MellinCalculus.lean",
+      "git_blob_sha1": "aed4a44f8c15273cc200dc6ddbbcc7698251e772",
+      "expected": "aed4a44f8c15273cc200dc6ddbbcc7698251e772",
+      "passed": true,
+      "sha256": "0ba7d238eb7c5886ec0686cf3f4d49bc51414af5140cfa8bfe69a141317ef519"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/PNT/ResidueCalcOnRectangles.lean",
+      "git_blob_sha1": "7e988c71e5caf79b5d0bd8187479c2800df27541",
+      "expected": "7e988c71e5caf79b5d0bd8187479c2800df27541",
+      "passed": true,
+      "sha256": "5b7193d57a0c36faeb71dd43acdaa4c31e5fe31fe7e4184a839a2bc4aa0cd409"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/PNT/SmoothExistence.lean",
+      "git_blob_sha1": "05c096227b9403c58ae7d784613c8e75cefa041b",
+      "expected": "05c096227b9403c58ae7d784613c8e75cefa041b",
+      "passed": true,
+      "sha256": "144985266599f0eaf9aae8b87d3c0a6b5e79e38ecd51d0d7a7eff138686f9e51"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/PNT/ZetaBounds.lean",
+      "git_blob_sha1": "e680438a06f6125b4d0a1778376ce5353494d0f5",
+      "expected": "e680438a06f6125b4d0a1778376ce5353494d0f5",
+      "passed": true,
+      "sha256": "b5c030115789040ebb7e60525c3c13ccbb83ccfa5b1a5fa70e7c24291926cf6b"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Reduction/ConductorSplit.lean",
+      "git_blob_sha1": "bbc664f70b017defdf694f2ed7edf3d5685a16b0",
+      "expected": "bbc664f70b017defdf694f2ed7edf3d5685a16b0",
+      "passed": true,
+      "sha256": "a8719fc3491e27d5634c6f861d8de3b305a10b35b9a83c838f7640f3e7c93173"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Reduction/LowConductor.lean",
+      "git_blob_sha1": "9ca90afa51b982c59892d82e25fdb1db162c18ef",
+      "expected": "9ca90afa51b982c59892d82e25fdb1db162c18ef",
+      "passed": true,
+      "sha256": "194874411d14f30344668c442918ea97012730c284879383f370486315d067ee"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Reduction/Orthogonality.lean",
+      "git_blob_sha1": "0f5df5b5449cfdea2e2f514948fe805e8a34a393",
+      "expected": "0f5df5b5449cfdea2e2f514948fe805e8a34a393",
+      "passed": true,
+      "sha256": "69e1d63c2288f00d0281ad032c04ad279bd0de60d1ee144b68b4d6a4b823149e"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Reduction/PartialSummation.lean",
+      "git_blob_sha1": "e171f9dc48089f0b9b70ccb0f1cb8beb8b052d4d",
+      "expected": "e171f9dc48089f0b9b70ccb0f1cb8beb8b052d4d",
+      "passed": true,
+      "sha256": "a50f572ba5d2c9349e12ac76cdf5ce57228abcdc58a67bc75a61cce4696be8cd"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Reduction/Primitive.lean",
+      "git_blob_sha1": "ce8d20a6ebd6db7eac0f6dfd6477d3d6968d2ed5",
+      "expected": "ce8d20a6ebd6db7eac0f6dfd6477d3d6968d2ed5",
+      "passed": true,
+      "sha256": "ca73e7d2fd0b5d0aaf38840fa5712209d5a0b7bc317887bf74a99ea70f649b68"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Reduction/PrincipalCharacter.lean",
+      "git_blob_sha1": "de0570735067be64b72cc2247d21989e3dd4e04d",
+      "expected": "de0570735067be64b72cc2247d21989e3dd4e04d",
+      "passed": true,
+      "sha256": "b9006a13d86a0fec648189815ea227601428df9eec03812212f93d2d46f82580"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Siegel/CharacterPair.lean",
+      "git_blob_sha1": "acb0f46be818708720e48b0b0a772edb7ad63a93",
+      "expected": "acb0f46be818708720e48b0b0a772edb7ad63a93",
+      "passed": true,
+      "sha256": "b17a822cba6f0b0e36cbfd867c65fd9dacc08fe33d820627c34d3bf4ec7238ec"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Siegel/Fourfold.lean",
+      "git_blob_sha1": "ab9febdcd85cce6220ae554e478f0aeefc34b2c9",
+      "expected": "ab9febdcd85cce6220ae554e478f0aeefc34b2c9",
+      "passed": true,
+      "sha256": "0769442576cbdff7c797f3c0752c033d3885759adc8f64aabad092aff1e86d59"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Siegel/LowerBound.lean",
+      "git_blob_sha1": "6401b526a0c704ed0590052a35a65250a7cb9f72",
+      "expected": "6401b526a0c704ed0590052a35a65250a7cb9f72",
+      "passed": true,
+      "sha256": "15a87b68dd60b8c8bd94fa7f3bfe29628e9959465e948207e7d84d8842539afa"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Siegel/RealZero.lean",
+      "git_blob_sha1": "d7d4e1283b525522a426a59843052323923e2a47",
+      "expected": "d7d4e1283b525522a426a59843052323923e2a47",
+      "passed": true,
+      "sha256": "2258c0fa08e457b8929c0161f6412905764d2e08e9802a8fd43b199f5b80e02b"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/SiegelWalfisz/NonQuadratic.lean",
+      "git_blob_sha1": "d54b94e87ddd359be8530191c1329b58d13054f0",
+      "expected": "d54b94e87ddd359be8530191c1329b58d13054f0",
+      "passed": true,
+      "sha256": "d5ac0e2ccb72cea3b87c272345160053bc47fdf61c59872c7f3a9156396c20ac"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/SiegelWalfisz/Quadratic.lean",
+      "git_blob_sha1": "05a7e67227774c3ba23ac83a206a7b38edfff75e",
+      "expected": "05a7e67227774c3ba23ac83a206a7b38edfff75e",
+      "passed": true,
+      "sha256": "86f3cfdcdf28e119b1b66e7bab5180f80be9d7c030d16a53ba4653bfb2e390fa"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/SiegelWalfisz/SmoothedPerron.lean",
+      "git_blob_sha1": "897550403701116bab0b1a28391df1273bd18ed3",
+      "expected": "897550403701116bab0b1a28391df1273bd18ed3",
+      "passed": true,
+      "sha256": "ee1c804d593344d5667a20a08957f14b8bb2e8e7b50e256b8f49bc98fbdac3f4"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Statement.lean",
+      "git_blob_sha1": "9f88cfe8858297294bdcccfec287ac56dccd7303",
+      "expected": "9f88cfe8858297294bdcccfec287ac56dccd7303",
+      "passed": true,
+      "sha256": "b22c7b2ac2efc315a31bc6d22574aa16304f5175284a1ad2dd09d779e9def09d"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Vaughan/Bilinear.lean",
+      "git_blob_sha1": "a127cd2a8e6b86b04eabc4cc7907af64428eb5b7",
+      "expected": "a127cd2a8e6b86b04eabc4cc7907af64428eb5b7",
+      "passed": true,
+      "sha256": "1c30bfcfa4e3b1743ce023d6bd56fb2246ab6680dfbde44381429a29520e5ca5"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Vaughan/Decomposition.lean",
+      "git_blob_sha1": "1467cc568829cac9f802374dc390b660ebf57893",
+      "expected": "1467cc568829cac9f802374dc390b660ebf57893",
+      "passed": true,
+      "sha256": "860b5f7778a0f9715462fff851e217fb707431fd14461c99ad27d4c87aa8a66f"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Vaughan/HighConductor.lean",
+      "git_blob_sha1": "5ab73fece8a62c1cb9b625a7b98dd9a9fe495611",
+      "expected": "5ab73fece8a62c1cb9b625a7b98dd9a9fe495611",
+      "passed": true,
+      "sha256": "e884ac02cc3e2b48459649503929daaf58d39a1333782b8aa5b786b3fd5a2177"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Vaughan/HyperbolicCutoff.lean",
+      "git_blob_sha1": "2410a13be4e44428df051a172f9ebca8cb753a51",
+      "expected": "2410a13be4e44428df051a172f9ebca8cb753a51",
+      "passed": true,
+      "sha256": "c4170e6efe703b3dd19131e64ab3dacdffa13c56e64fdea4b0de6b0e7645f4e7"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Vaughan/Identity.lean",
+      "git_blob_sha1": "a831b695f278ae8d81f130bf328c37e9aaf89993",
+      "expected": "a831b695f278ae8d81f130bf328c37e9aaf89993",
+      "passed": true,
+      "sha256": "185641e376f219e97afc6baa51c69de95954430ea57748b8060ba80bf1c331a9"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean",
+      "git_blob_sha1": "dce648cc9481a2a4d2878c3f551a311cec1b2049",
+      "expected": "dce648cc9481a2a4d2878c3f551a311cec1b2049",
+      "passed": true,
+      "sha256": "f8e21c0142f1072d0879ec0bb8efcda8e768269688e85d6c8fae685cf62b0869"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Vaughan/TypeOne.lean",
+      "git_blob_sha1": "3364ebb7e5533b386942337e42d38aceaadfc2b6",
+      "expected": "3364ebb7e5533b386942337e42d38aceaadfc2b6",
+      "passed": true,
+      "sha256": "2de6ed0ddfec4a6d7e174996979ce55ef71a799410084ca76d1f6e26cc8a48af"
+    },
+    {
+      "path": "ErdosStraus/BombieriVinogradov/Vaughan/TypeTwo.lean",
+      "git_blob_sha1": "5b67af063dc2cc96e426d22494401b1a63a8addc",
+      "expected": "5b67af063dc2cc96e426d22494401b1a63a8addc",
+      "passed": true,
+      "sha256": "cb57ad9d336e5fc28fdc70ee07ccdeafa30364fa8a7c32228e2cd98afa85f5fa"
+    },
+    {
+      "path": "LICENSE",
+      "git_blob_sha1": "45e5e779be6929de2df181ea0fe6da1bc5f4824b",
+      "expected": "45e5e779be6929de2df181ea0fe6da1bc5f4824b",
+      "passed": true,
+      "sha256": "d8df454936c37fd06bc4eeb4e1459f9ee1e94853c296e55d456f6a117483313f"
+    }
+  ]
+}

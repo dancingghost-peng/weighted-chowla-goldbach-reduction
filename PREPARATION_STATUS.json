@@ -1,0 +1,30 @@
+{
+  "updated_on": "2026-12-04",
+  "repository_name": "weighted-chowla-goldbach-reduction",
+  "repository_url": "https://github.com/dancingghost-peng/weighted-chowla-goldbach-reduction",
+  "publication_scope": "Lean code, supporting documentation and verification evidence; reviewed manuscript sources are not distributed.",
+  "whole_project_build_and_audit_passed": true,
+  "source_compilation_verified": true,
+  "manuscript_scope_aligned": true,
+  "complete_paper_formalization": false,
+  "complete_paper_formalization_note": "Not inferred from engineering verification; semantic scope is recorded independently.",
+  "ready_for_requested_full_verification_upload": true,
+  "uploaded": false,
+  "full_audit_record": "lean/audit/audit_result.json",
+  "release_verification_record": "RELEASE_VERIFICATION.md",
+  "manuscript_alignment_record": "lean/docs/FULL_MANUSCRIPT_ALIGNMENT.md",
+  "manifest_current": true,
+  "verification_counts": {
+    "modules": 430,
+    "project_modules": 389,
+    "vendor_modules": 41,
+    "public_theorems": 46047,
+    "declarations": 47566,
+    "private_declarations": 495,
+    "manuscript_files": 10,
+    "labels": 55,
+    "numbered_results": 11
+  },
+  "intended_open_hypothesis": "The displayed eventual reflected-core budget at the same fixed cutoff.",
+  "ai_contribution": "GPT and Claude carried out a substantial part of the mathematical derivations in this paper."
+}

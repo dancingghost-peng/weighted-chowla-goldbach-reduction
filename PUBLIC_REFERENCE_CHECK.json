@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "checked_file_references": 95613,
+  "issues": [],
+  "scope": "All Markdown file links and repository JSON file references resolve within this code-only repository; upstream URLs, upstream path identities and locked dependency configuration names are provenance or dependency metadata."
+}

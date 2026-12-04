@@ -1,0 +1,361 @@
+{
+  "status": "passed_independent_probe",
+  "fully_verified": true,
+  "main_formalization_connected": false,
+  "terminal": "BombieriVinogradov.standard_form",
+  "passed": {
+    "ErdosStraus.BombieriVinogradov.PNT.Auxiliary": {
+      "exit_code": 0,
+      "sha256": "bc85e3dbea63263ab9fb6dbd9660932e2870a3b5982672cf0b1708c94d244895",
+      "seconds": 13.192,
+      "peak_GiB": 0.48,
+      "stopped_pids": [],
+      "olean_sha256": "4313d3a9fbaf46d76ee725e8fe6b7f9823174851ade22d05927d502db56278d0"
+    },
+    "ErdosStraus.BombieriVinogradov.PNT.ResidueCalcOnRectangles": {
+      "exit_code": 0,
+      "sha256": "a5ed2b15ac83673ce54b47a2a7867773b2d60499f45771d8679472e5eda5d61d",
+      "seconds": 12.537,
+      "peak_GiB": 0.476,
+      "stopped_pids": [],
+      "olean_sha256": "3538136af17e0d48b0255e84da2ed5d7bc5658e1d533c616870b2154603a7721"
+    },
+    "ErdosStraus.BombieriVinogradov.PNT.EulerMaclaurin": {
+      "exit_code": 0,
+      "sha256": "6453e98b8a8f9c6b8dfa6bdb32ea64836dc72c0d891da4c97893920da8fa348b",
+      "seconds": 12.56,
+      "peak_GiB": 0.476,
+      "stopped_pids": [],
+      "olean_sha256": "3446e9fcc481019e0e9b3e514fd259d8a3ffca9ff656f6749e3dda9949d827ab"
+    },
+    "ErdosStraus.BombieriVinogradov.PNT.ZetaBounds": {
+      "exit_code": 0,
+      "sha256": "b5c030115789040ebb7e60525c3c13ccbb83ccfa5b1a5fa70e7c24291926cf6b",
+      "seconds": 13.829,
+      "peak_GiB": 0.486,
+      "stopped_pids": [],
+      "olean_sha256": "7eeca4745fbea7cb84638d4df86ebdbff2209450fc3f4f2581cf8bf626f83df7"
+    },
+    "ErdosStraus.BombieriVinogradov.DirichletL.ConditionalSeries": {
+      "exit_code": 0,
+      "sha256": "8d259dbf851bfa998f7b8440c2f81f3d2344ba189d566928fa50407fd6bb2d82",
+      "seconds": 14.082,
+      "peak_GiB": 0.487,
+      "stopped_pids": [],
+      "olean_sha256": "562976de3a937663bb37b1e7604cc7569e7f04d1bfd07ab40ad1567ff1bc6d72"
+    },
+    "ErdosStraus.BombieriVinogradov.Vaughan.Identity": {
+      "exit_code": 0,
+      "sha256": "185641e376f219e97afc6baa51c69de95954430ea57748b8060ba80bf1c331a9",
+      "seconds": 14.101,
+      "peak_GiB": 0.48,
+      "stopped_pids": [],
+      "olean_sha256": "dd2be0bfe4c5cdbc0478f205198449228fd81e30bf95416e048dec776a23e7f5"
+    },
+    "ErdosStraus.BombieriVinogradov.LargeSieve.Additive": {
+      "exit_code": 0,
+      "sha256": "93cb85d8d4c4201b2a9465ed4230a4a59f742c444d7ca68d60b3b73d675a6f9a",
+      "seconds": 12.911,
+      "peak_GiB": 0.482,
+      "stopped_pids": [],
+      "olean_sha256": "ee48c48d8ea11ed548049e554e9f8217807da8ab51212eb36b8b3ebe61f1b993"
+    },
+    "ErdosStraus.BombieriVinogradov.LargeSieve.Multiplicative": {
+      "exit_code": 0,
+      "sha256": "7076524238c27e6f35100ee5ee4f369d7d6f865c8b3e426d7082ea0532c4d12a",
+      "seconds": 13.711,
+      "peak_GiB": 0.487,
+      "stopped_pids": [],
+      "olean_sha256": "9c0b1e02b45d3ea5ad797060b7ba55b3966a79ba3b81b3c74c8b6e00e4b3c8ed"
+    },
+    "ErdosStraus.BombieriVinogradov.LargeSieve.PrimitiveCharacters": {
+      "exit_code": 0,
+      "sha256": "935e924e397daafff72fbb4e927db47191798397492b4b21cbe5023da6c5f643",
+      "seconds": 14.206,
+      "peak_GiB": 0.49,
+      "stopped_pids": [],
+      "olean_sha256": "2e19f9e048edc50299f9c1a1953e6a27ad83788624d70c476f70efbe1ce51f49"
+    },
+    "ErdosStraus.BombieriVinogradov.DirichletL.ValueAtOne": {
+      "exit_code": 0,
+      "sha256": "c05124e66d8c0cff6d53cda982e143e07836df2bba4d7b5e2494a039f0230087",
+      "seconds": 14.224,
+      "peak_GiB": 0.491,
+      "stopped_pids": [],
+      "olean_sha256": "a3690b06bcbd1a806cf57853e08ad40d988eeb1f72148a2a1f80767763b16956"
+    },
+    "ErdosStraus.BombieriVinogradov.DirichletL.Bounds": {
+      "exit_code": 0,
+      "sha256": "6521d1fe4fc0ed93f35f6e2f8988817664dbdabd03b695ffa3dffa3c123deec4",
+      "seconds": 13.856,
+      "peak_GiB": 0.486,
+      "stopped_pids": [],
+      "olean_sha256": "f9b419e4b21eb07e1af2bdb2ec4171d81993666d06bb39dcd361692b3dd343be"
+    },
+    "ErdosStraus.BombieriVinogradov.DirichletL.NonQuadraticZeroFree": {
+      "exit_code": 0,
+      "sha256": "7f5d5acdfecebe6a2d1d95e095987ca036fbb4fe4373f1979371a11f67c78914",
+      "seconds": 13.803,
+      "peak_GiB": 0.486,
+      "stopped_pids": [],
+      "olean_sha256": "9fc8324966736f690e9e15d10016a53d7f7fb624bfd61b106922047ebafcb947"
+    },
+    "ErdosStraus.BombieriVinogradov.DirichletL.QuadraticZeroFree": {
+      "exit_code": 0,
+      "sha256": "c5f9fbeab4e403387c48aa9fd056acd6b63fd2ecdc5ba618917352c90e3ac39e",
+      "seconds": 14.203,
+      "peak_GiB": 0.491,
+      "stopped_pids": [],
+      "olean_sha256": "15cfa1dddb9c51d9815d53ddc4fecd60065f169c62bbe4a1f959732f51424a46"
+    },
+    "ErdosStraus.BombieriVinogradov.LargeSieve.BombieriDavenport": {
+      "exit_code": 0,
+      "sha256": "1ef1f44cd82eab9b71403bba27d298bdd606e9977b908c8648916a424a4d8f3f",
+      "seconds": 18.248,
+      "peak_GiB": 0.491,
+      "stopped_pids": [],
+      "olean_sha256": "316e3293a04a0a9ce59cc3d15812279828a21a35d6f1767af7196fd011116bec"
+    },
+    "ErdosStraus.BombieriVinogradov.Vaughan.Decomposition": {
+      "exit_code": 0,
+      "sha256": "860b5f7778a0f9715462fff851e217fb707431fd14461c99ad27d4c87aa8a66f",
+      "seconds": 16.112,
+      "peak_GiB": 0.49,
+      "stopped_pids": [],
+      "olean_sha256": "ec9021cb94e1a8b9e5619395b985c897ef95ed8bd27ead2b2258d3531014b87f"
+    },
+    "ErdosStraus.BombieriVinogradov.Reduction.Primitive": {
+      "exit_code": 0,
+      "sha256": "c324042f49c5a6a5eaa2e68101e03b078c4294e50fc9965cecde44a5863c73d6",
+      "seconds": 14.663,
+      "peak_GiB": 0.491,
+      "stopped_pids": [],
+      "olean_sha256": "c6f340b5f02b747c0781e80d9829683bb040e076f91be82277af4e96e074143d"
+    },
+    "ErdosStraus.BombieriVinogradov.PNT.MellinCalculus": {
+      "exit_code": 0,
+      "sha256": "f9610c249c954d508a06407bcd35a02276c5eb54596430e918baa545ebb16b89",
+      "seconds": 47.818,
+      "peak_GiB": 1.886,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "c12594c73c0e156b3b70a3872ebee4ed8b3f597383e8bb92fe3a7e409285dd44"
+    },
+    "ErdosStraus.BombieriVinogradov.PNT.SmoothExistence": {
+      "exit_code": 0,
+      "sha256": "144985266599f0eaf9aae8b87d3c0a6b5e79e38ecd51d0d7a7eff138686f9e51",
+      "seconds": 43.732,
+      "peak_GiB": 1.672,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "170c00fd896a14f594b562b3bdb16e69b9f71642b064b9825a1ce7dafac1c400"
+    },
+    "ErdosStraus.BombieriVinogradov.PNT.MediumPNT": {
+      "exit_code": 0,
+      "sha256": "b99b4f29432c6f5adbddc079c243ef446bef0f42944ad289ad3509bec028acd3",
+      "seconds": 110.017,
+      "peak_GiB": 2.419,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "8ac08f73ba2ce1a3e245b651a03d8013203a8c2cc57d1ac106e1baac7f2482e1"
+    },
+    "ErdosStraus.BombieriVinogradov.Statement": {
+      "exit_code": 0,
+      "sha256": "b22c7b2ac2efc315a31bc6d22574aa16304f5175284a1ad2dd09d779e9def09d",
+      "seconds": 68.993,
+      "peak_GiB": 2.022,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "316e8f8fd48213ee8c4e7c1191c5551f21dccf502cc87ecc0e9cb84112331530"
+    },
+    "ErdosStraus.BombieriVinogradov.Vaughan.Bilinear": {
+      "exit_code": 0,
+      "sha256": "1c30bfcfa4e3b1743ce023d6bd56fb2246ab6680dfbde44381429a29520e5ca5",
+      "seconds": 50.756,
+      "peak_GiB": 2.069,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "188c84363b60fd45e5459e9b4dffdd0b7ecee5446bb7ae01ac8cc96351b711dc"
+    },
+    "ErdosStraus.BombieriVinogradov.Reduction.Orthogonality": {
+      "exit_code": 0,
+      "sha256": "69e1d63c2288f00d0281ad032c04ad279bd0de60d1ee144b68b4d6a4b823149e",
+      "seconds": 46.78,
+      "peak_GiB": 2.051,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "6ec7a239c320a160bf71f3e11be0fc6ecfbc26738817f49d60b1ac86917da541"
+    },
+    "ErdosStraus.BombieriVinogradov.SiegelWalfisz.SmoothedPerron": {
+      "exit_code": 0,
+      "sha256": "ee1c804d593344d5667a20a08957f14b8bb2e8e7b50e256b8f49bc98fbdac3f4",
+      "seconds": 54.187,
+      "peak_GiB": 2.131,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "69920dcf59c54011b462bc62bcea175c6efd976a314352facb6472c65fa0eb09"
+    },
+    "ErdosStraus.BombieriVinogradov.Reduction.PartialSummation": {
+      "exit_code": 0,
+      "sha256": "a50f572ba5d2c9349e12ac76cdf5ce57228abcdc58a67bc75a61cce4696be8cd",
+      "seconds": 49.575,
+      "peak_GiB": 2.05,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "5d57fd0dcfdb271098ee54d9ca25cd389280a0f39350d09d4a439d47bd248255"
+    },
+    "ErdosStraus.BombieriVinogradov.Reduction.PrincipalCharacter": {
+      "exit_code": 0,
+      "sha256": "b9006a13d86a0fec648189815ea227601428df9eec03812212f93d2d46f82580",
+      "seconds": 48.062,
+      "peak_GiB": 2.091,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "0253f71b2ff6acb5c0453bfec2fbe78735bff14614935ebd0f55153dcb5881e5"
+    },
+    "ErdosStraus.BombieriVinogradov.Reduction.ConductorSplit": {
+      "exit_code": 0,
+      "sha256": "a8719fc3491e27d5634c6f861d8de3b305a10b35b9a83c838f7640f3e7c93173",
+      "seconds": 53.985,
+      "peak_GiB": 2.141,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "ff2fddce27d4eeaf0d0b062f6c1b1a788506f14084c6085ef59636f733eb7595"
+    },
+    "ErdosStraus.BombieriVinogradov.SiegelWalfisz.NonQuadratic": {
+      "exit_code": 0,
+      "sha256": "9492ba4d6eacf700a02a0a94efe1717f266fd356f5aaf67862a6731113af7e5e",
+      "seconds": 61.262,
+      "peak_GiB": 2.367,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "6001cf4ae2a82be11c2a73b2410bd1da001ca6a942d8116dadd85aa730824930"
+    },
+    "ErdosStraus.BombieriVinogradov.Vaughan.PerronKernel": {
+      "exit_code": 0,
+      "sha256": "f8e21c0142f1072d0879ec0bb8efcda8e768269688e85d6c8fae685cf62b0869",
+      "seconds": 44.09,
+      "peak_GiB": 1.986,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "bceccd4a6e35033b1b43b81547903b2b434b18d8a83fb0aa8cf3c62e1223084a"
+    },
+    "ErdosStraus.BombieriVinogradov.Vaughan.HyperbolicCutoff": {
+      "exit_code": 0,
+      "sha256": "c4170e6efe703b3dd19131e64ab3dacdffa13c56e64fdea4b0de6b0e7645f4e7",
+      "seconds": 53.645,
+      "peak_GiB": 2.151,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "33b17be9e533b8bba5204eb1b4adec527d63d79cd1e0024a38cd9f9660e9cca7"
+    },
+    "ErdosStraus.BombieriVinogradov.Vaughan.TypeTwo": {
+      "exit_code": 0,
+      "sha256": "cb57ad9d336e5fc28fdc70ee07ccdeafa30364fa8a7c32228e2cd98afa85f5fa",
+      "seconds": 79.426,
+      "peak_GiB": 2.329,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "5f7c9db5c6784f02dbd935d0d92ead7d15923eb1740742788139ec8c543c22a4"
+    },
+    "ErdosStraus.BombieriVinogradov.Vaughan.TypeOne": {
+      "exit_code": 0,
+      "sha256": "2de6ed0ddfec4a6d7e174996979ce55ef71a799410084ca76d1f6e26cc8a48af",
+      "seconds": 45.906,
+      "peak_GiB": 2.058,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "a541cc73a1b0d17aad2db49e016e75e2f84f0efd873f9cc857e2ccf4967c4876"
+    },
+    "ErdosStraus.BombieriVinogradov.Vaughan.HighConductor": {
+      "exit_code": 0,
+      "sha256": "e884ac02cc3e2b48459649503929daaf58d39a1333782b8aa5b786b3fd5a2177",
+      "seconds": 63.222,
+      "peak_GiB": 2.189,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "75762761ffae65c13fd5629e1fa83937991beeebe743b3a1c1e6c11e3b209842"
+    },
+    "ErdosStraus.BombieriVinogradov.Reduction.LowConductor": {
+      "exit_code": 0,
+      "sha256": "194874411d14f30344668c442918ea97012730c284879383f370486315d067ee",
+      "seconds": 47.849,
+      "peak_GiB": 2.067,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "ccece033a0f584596ddc182697bc533d6a63d6ed2988121696bb3ef8c34e9822"
+    },
+    "ErdosStraus.BombieriVinogradov.SiegelWalfisz.Quadratic": {
+      "exit_code": 0,
+      "sha256": "dd3721e35fa47c6a35ae3599bcc4d9bce58456df75b37f082af4d7b797204123",
+      "seconds": 126.355,
+      "peak_GiB": 2.352,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "fd920afa9cbfd8503e4fd17e62efe19b8a25f7eb068013c03535f340ee8c5512"
+    },
+    "ErdosStraus.BombieriVinogradov.Siegel.CharacterPair": {
+      "exit_code": 0,
+      "sha256": "5e01f9bb4e720acaeb38d201399951ff947157e24458f974576b06e022988d31",
+      "seconds": 44.436,
+      "peak_GiB": 1.979,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "8e4d5c624f864e85b13c32c94e127b3d7e193a275ce765a68c4675f398437cb4"
+    },
+    "ErdosStraus.BombieriVinogradov.DirichletL.PolyaVinogradov": {
+      "exit_code": 0,
+      "sha256": "6ef08b5c2947f34c7f5fa7f6d060b75b9371f573ab1ca59895b5e89d576d2a1e",
+      "seconds": 53.776,
+      "peak_GiB": 2.078,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "82aa73180af2f1ca02db314b122ccb2d4a641ac87db15dda51de5a297ff8aeb2"
+    },
+    "ErdosStraus.BombieriVinogradov.Siegel.RealZero": {
+      "exit_code": 0,
+      "sha256": "55308c8c521ce33f696203f6c00c43d81c9f32085cf2ec764d9c83afeb08980f",
+      "seconds": 48.878,
+      "peak_GiB": 2.139,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "f239b61232cc7094181d5a91bff89a2f0ee9452b2faaf555599f3d847a0bd056"
+    },
+    "ErdosStraus.BombieriVinogradov.Siegel.Fourfold": {
+      "exit_code": 0,
+      "sha256": "ad8d9efea3cee38ce322cf8160d2a00fa23dce6912135383b9263b7d8fc0d08e",
+      "seconds": 52.761,
+      "peak_GiB": 2.193,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "263890e0ebd153c5bcf55e8869542a61b8e01d73b6696cc39429b04fdf436e1b"
+    },
+    "ErdosStraus.BombieriVinogradov.Siegel.LowerBound": {
+      "exit_code": 0,
+      "sha256": "15a87b68dd60b8c8bd94fa7f3bfe29628e9959465e948207e7d84d8842539afa",
+      "seconds": 50.032,
+      "peak_GiB": 2.034,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "0dd2a94060befe9c8fca3a5900067eab13ec2fd68dc1f60556c4e269cbe70e7c"
+    },
+    "ErdosStraus.BombieriVinogradov.Assembly": {
+      "exit_code": 0,
+      "sha256": "14edbef012cbc1171f56cc33f5227ba5b17a19aa4a5d2e1e3673550200a604ba",
+      "seconds": 65.808,
+      "peak_GiB": 2.028,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "240d7ea50eb0d61184081818bf837281a8d245c0bc619b8e54aba59b6bc98388"
+    },
+    "AnalyticInputs": {
+      "exit_code": 0,
+      "sha256": "06aef493d1e80c7963c8a27d41566b87be25812c6d9f7456e06712992a348988",
+      "seconds": 49.828,
+      "peak_GiB": 1.992,
+      "stopped_pids": [],
+      "source_changed": false,
+      "olean_sha256": "9572fb9a2359c7df3ec769990d1ffee425eba3d79465596215d54a16cb0a6771"
+    }
+  }
+}

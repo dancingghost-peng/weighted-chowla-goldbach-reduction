@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "scope": "Untracked nonignored Lean/config/native dependency sources, complementing pinned revision and tracked-clean audit.",
+  "dependencies": [
+    {
+      "name": "mathlib",
+      "exit_code": 0,
+      "untracked_source_files": [],
+      "passed": true
+    },
+    {
+      "name": "plausible",
+      "exit_code": 0,
+      "untracked_source_files": [],
+      "passed": true
+    },
+    {
+      "name": "LeanSearchClient",
+      "exit_code": 0,
+      "untracked_source_files": [],
+      "passed": true
+    },
+    {
+      "name": "importGraph",
+      "exit_code": 0,
+      "untracked_source_files": [],
+      "passed": true
+    },
+    {
+      "name": "proofwidgets",
+      "exit_code": 0,
+      "untracked_source_files": [],
+      "passed": true
+    },
+    {
+      "name": "aesop",
+      "exit_code": 0,
+      "untracked_source_files": [],
+      "passed": true
+    },
+    {
+      "name": "Qq",
+      "exit_code": 0,
+      "untracked_source_files": [],
+      "passed": true
+    },
+    {
+      "name": "batteries",
+      "exit_code": 0,
+      "untracked_source_files": [],
+      "passed": true
+    },
+    {
+      "name": "Cli",
+      "exit_code": 0,
+      "untracked_source_files": [],
+      "passed": true
+    }
+  ]
+}

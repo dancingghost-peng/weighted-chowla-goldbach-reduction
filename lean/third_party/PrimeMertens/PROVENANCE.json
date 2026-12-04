@@ -1,0 +1,49 @@
+{
+  "upstream": "https://github.com/sushaan-k/erdos-straus-lean",
+  "license": "Apache-2.0",
+  "upstream_commit": null,
+  "commit_note": "Selected upstream source content hashes below are authoritative; no unverified commit is asserted and no external local archive is needed.",
+  "frozen_bv_vendor_modified": false,
+  "sources": [
+    {
+      "sha256": "ef2a0a0df8cfcddb3c64f120c0bfc0887af2d98bbfa83150a58891c933a26d9f",
+      "upstream_path": "ErdosStraus/Estimates/Chebyshev.lean"
+    },
+    {
+      "sha256": "3e36c905dbb3ee5cb880598004ed4298a501ccca39f5aa45b6d7b4ae2e5b9278",
+      "upstream_path": "ErdosStraus/Estimates/Mertens.lean"
+    },
+    {
+      "sha256": "73504c5b9ef1b376e37998bd1450d5cf4d76e38dbc2b55ee7b5dbfd5f57166ee",
+      "upstream_path": "ErdosStraus/Estimates/PartialSummation.lean"
+    },
+    {
+      "sha256": "d9fb5764fa1a9eebd623674eba6bbf03b556f9766e63e949e0b4a25701e89ec7",
+      "upstream_path": "ErdosStraus/Estimates/ReciprocalPrimes.lean"
+    }
+  ],
+  "adaptation": "Only prime-prefix definitions, von Mangoldt prime-power regrouping, finite prefix subtraction, the elementary Mertens first/second proofs, and the parameter-free prime_reciprocal_window proof are selected. Archive Chebyshev psi <= (log 4+2)x is replaced by Mathlib Chebyshev.psi_le_const_mul_self <= (log 4+4)x, changing only irrelevant constants. No MaximalBV, Params, RoughProducts, Basic, or unrelated estimate statements are imported.",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "lean_version": "4.35.0",
+  "adaptation_verified": true,
+  "complete": false,
+  "verification": {
+    "compiler_exit_code": 0,
+    "public_declarations_type_axiom_checked": 51,
+    "historical_scoped_evidence_identifier": "prime_mertens_review",
+    "current_repository_audit": "audit/audit_result.json",
+    "reference_base": "Paths in adapted_repository_modules and current_repository_audit are relative to the lean project directory."
+  },
+  "archive_content_identifier": {
+    "kind": "selected_upstream_source_manifest_sha256",
+    "sha256": "0022f6d556bc5045dba737a3f948586db1986f7733e2a3e66d98f3e0026c5407",
+    "encoding": "SHA256 of compact ASCII JSON of the original sources array, sorted object keys; upstream paths and SHA256 values are preserved below."
+  },
+  "upstream_path_semantics": "upstream_path values identify archived source contents in the upstream repository; they are provenance identifiers, not missing local attachments.",
+  "adapted_repository_modules": [
+    "GoldbachChowla/Analytic/PrimeMertensFirst.lean",
+    "GoldbachChowla/Analytic/PrimeMertensSecond.lean",
+    "GoldbachChowla/Analytic/PrimeHarmonicArithmetic.lean",
+    "GoldbachChowla/Analytic/PrimeHarmonicWindow.lean"
+  ]
+}

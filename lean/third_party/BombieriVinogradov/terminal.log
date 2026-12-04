@@ -1,0 +1,449 @@
+⚠ [3562/3742] Replayed ErdosStraus.BombieriVinogradov.PNT.Auxiliary
+warning: ErdosStraus\BombieriVinogradov\PNT\Auxiliary.lean: imports `Mathlib.Order.Filter.ZeroAndBoundedAtFilter` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\Auxiliary.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3572/3742] Replayed ErdosStraus.BombieriVinogradov.PNT.EulerMaclaurin
+warning: ErdosStraus\BombieriVinogradov\PNT\EulerMaclaurin.lean: imports `Mathlib.NumberTheory.AbelSummation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3620/3790] Replayed ErdosStraus.BombieriVinogradov.PNT.ResidueCalcOnRectangles
+warning: ErdosStraus\BombieriVinogradov\PNT\ResidueCalcOnRectangles.lean: imports `Mathlib.Analysis.Complex.Convex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\ResidueCalcOnRectangles.lean: imports `Mathlib.Analysis.Complex.RemovableSingularity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\ResidueCalcOnRectangles.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\ResidueCalcOnRectangles.lean: imports `Mathlib.Analysis.Meromorphic.NormalForm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\ResidueCalcOnRectangles.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3946/4039] Replayed ErdosStraus.BombieriVinogradov.PNT.MellinCalculus
+warning: ErdosStraus/BombieriVinogradov/PNT/MellinCalculus.lean:812:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [3947/4039] Replayed ErdosStraus.BombieriVinogradov.PNT.SmoothExistence
+warning: ErdosStraus\BombieriVinogradov\PNT\SmoothExistence.lean: imports `Mathlib.Geometry.Manifold.PartitionOfUnity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3999/4039] Replayed ErdosStraus.BombieriVinogradov.PNT.ZetaBounds
+warning: ErdosStraus\BombieriVinogradov\PNT\ZetaBounds.lean: imports `Mathlib.MeasureTheory.Order.Group.Lattice` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\ZetaBounds.lean: imports `Mathlib.NumberTheory.Harmonic.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\ZetaBounds.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/PNT/ZetaBounds.lean:2785:41: `ENNReal.addLECancellable_iff_ne` has been deprecated: Use `ENNReal.addLECancellable_iff_ne_top` instead
+
+Hint: Replace the deprecated name:
+  ENNReal.addLECancellable_iff_ne_̲t̲o̲p̲
+warning: ErdosStraus/BombieriVinogradov/PNT/ZetaBounds.lean:2840:41: `ENNReal.addLECancellable_iff_ne` has been deprecated: Use `ENNReal.addLECancellable_iff_ne_top` instead
+
+Hint: Replace the deprecated name:
+  ENNReal.addLECancellable_iff_ne_̲t̲o̲p̲
+⚠ [4000/4039] Replayed ErdosStraus.BombieriVinogradov.DirichletL.ConditionalSeries
+warning: ErdosStraus/BombieriVinogradov/DirichletL/ConditionalSeries.lean:612:35: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/DirichletL/ConditionalSeries.lean:1038:40: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4004/4039] Replayed ErdosStraus.BombieriVinogradov.Vaughan.Identity
+warning: ErdosStraus\BombieriVinogradov\Vaughan\Identity.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\Vaughan\Identity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4005/4039] Replayed ErdosStraus.BombieriVinogradov.LargeSieve.Additive
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\Additive.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Circle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\Additive.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\Additive.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Additive.lean:811:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Additive.lean:818:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Additive.lean:820:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4008/4039] Replayed ErdosStraus.BombieriVinogradov.LargeSieve.Multiplicative
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\Multiplicative.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Orthogonality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\Multiplicative.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\Multiplicative.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:129:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:157:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:249:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:258:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:292:26: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:388:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:389:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:393:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:394:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:403:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:414:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4009/4039] Replayed ErdosStraus.BombieriVinogradov.LargeSieve.PrimitiveCharacters
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\PrimitiveCharacters.lean: imports `Mathlib.Algebra.Order.Antidiag.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\PrimitiveCharacters.lean: imports `Mathlib.NumberTheory.SelbergSieve` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\PrimitiveCharacters.lean: imports `Mathlib.Algebra.Order.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\PrimitiveCharacters.lean: imports `Mathlib.NumberTheory.LSeries.DirichletContinuation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/PrimitiveCharacters.lean:534:24: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/PrimitiveCharacters.lean:534:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/PrimitiveCharacters.lean:568:4: Unused tactic linter: `all_goals norm_num` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/PrimitiveCharacters.lean:568:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [4011/4039] Replayed ErdosStraus.BombieriVinogradov.DirichletL.Bounds
+warning: ErdosStraus/BombieriVinogradov/DirichletL/Bounds.lean:774:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4013/4039] Replayed ErdosStraus.BombieriVinogradov.DirichletL.QuadraticZeroFree
+warning: ErdosStraus/BombieriVinogradov/DirichletL/QuadraticZeroFree.lean:255:61: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/DirichletL/QuadraticZeroFree.lean:268:61: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/DirichletL/QuadraticZeroFree.lean:280:59: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/DirichletL/QuadraticZeroFree.lean:562:59: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4014/4039] Replayed ErdosStraus.BombieriVinogradov.LargeSieve.BombieriDavenport
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/BombieriDavenport.lean:859:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/BombieriDavenport.lean:875:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4015/4039] Replayed ErdosStraus.BombieriVinogradov.Vaughan.Decomposition
+warning: ErdosStraus/BombieriVinogradov/Vaughan/Decomposition.lean:206:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/Decomposition.lean:210:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/Decomposition.lean:460:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4016/4039] Replayed ErdosStraus.BombieriVinogradov.Reduction.Primitive
+warning: ErdosStraus/BombieriVinogradov/Reduction/Primitive.lean:308:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/Primitive.lean:327:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4017/4039] Replayed ErdosStraus.BombieriVinogradov.PNT.MediumPNT
+warning: ErdosStraus\BombieriVinogradov\PNT\MediumPNT.lean: imports `Mathlib.Analysis.MellinInversion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\MediumPNT.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\MediumPNT.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/PNT/MediumPNT.lean:332:10: `mul_lt_one_of_nonneg_of_lt_one_left` has been deprecated: No replacement, use constituent lemmas from proof.
+⚠ [4018/4039] Replayed ErdosStraus.BombieriVinogradov.Statement
+warning: ErdosStraus\BombieriVinogradov\Statement.lean: imports `Mathlib.NumberTheory.LSeries.SumCoeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\Statement.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\Statement.lean: imports `Mathlib.NumberTheory.AlmostPrime` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/Statement.lean:109:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4019/4039] Replayed ErdosStraus.BombieriVinogradov.Vaughan.Bilinear
+warning: ErdosStraus\BombieriVinogradov\Vaughan\Bilinear.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Summable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/Vaughan/Bilinear.lean:136:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/Bilinear.lean:348:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/Bilinear.lean:408:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/Bilinear.lean:412:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/Bilinear.lean:419:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/Bilinear.lean:422:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4022/4039] Replayed ErdosStraus.BombieriVinogradov.Reduction.PartialSummation
+warning: ErdosStraus/BombieriVinogradov/Reduction/PartialSummation.lean:63:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/PartialSummation.lean:63:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/PartialSummation.lean:65:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/PartialSummation.lean:538:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/PartialSummation.lean:541:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/PartialSummation.lean:545:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4023/4039] Replayed ErdosStraus.BombieriVinogradov.Reduction.PrincipalCharacter
+warning: ErdosStraus/BombieriVinogradov/Reduction/PrincipalCharacter.lean:103:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/PrincipalCharacter.lean:103:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/PrincipalCharacter.lean:104:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/PrincipalCharacter.lean:104:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/PrincipalCharacter.lean:129:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/PrincipalCharacter.lean:132:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/PrincipalCharacter.lean:134:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/PrincipalCharacter.lean:134:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/PrincipalCharacter.lean:398:34: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/PrincipalCharacter.lean:398:45: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4024/4039] Replayed ErdosStraus.BombieriVinogradov.Reduction.ConductorSplit
+warning: ErdosStraus/BombieriVinogradov/Reduction/ConductorSplit.lean:484:34: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/ConductorSplit.lean:484:45: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/ConductorSplit.lean:1222:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/ConductorSplit.lean:1227:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/ConductorSplit.lean:1246:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4025/4039] Replayed ErdosStraus.BombieriVinogradov.SiegelWalfisz.NonQuadratic
+warning: ErdosStraus/BombieriVinogradov/SiegelWalfisz/NonQuadratic.lean:364:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4026/4039] Replayed ErdosStraus.BombieriVinogradov.Vaughan.PerronKernel
+warning: ErdosStraus\BombieriVinogradov\Vaughan\PerronKernel.lean: imports `Mathlib.Analysis.CStarAlgebra.Classes` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\Vaughan\PerronKernel.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\Vaughan\PerronKernel.lean: imports `Mathlib.MeasureTheory.Integral.ExpDecay` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\Vaughan\PerronKernel.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\Vaughan\PerronKernel.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:48:34: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:571:11: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:572:11: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:648:39: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:653:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:663:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:681:41: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:704:39: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4027/4039] Replayed ErdosStraus.BombieriVinogradov.Vaughan.HyperbolicCutoff
+warning: ErdosStraus/BombieriVinogradov/Vaughan/HyperbolicCutoff.lean:125:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/HyperbolicCutoff.lean:860:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/HyperbolicCutoff.lean:862:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/HyperbolicCutoff.lean:1353:34: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/HyperbolicCutoff.lean:1358:46: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4028/4039] Replayed ErdosStraus.BombieriVinogradov.Vaughan.TypeTwo
+warning: ErdosStraus/BombieriVinogradov/Vaughan/TypeTwo.lean:56:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/TypeTwo.lean:56:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/TypeTwo.lean:78:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/TypeTwo.lean:78:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/TypeTwo.lean:94:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/TypeTwo.lean:96:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/TypeTwo.lean:102:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/TypeTwo.lean:120:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/TypeTwo.lean:234:62: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4032/4039] Replayed ErdosStraus.BombieriVinogradov.SiegelWalfisz.Quadratic
+warning: ErdosStraus/BombieriVinogradov/SiegelWalfisz/Quadratic.lean:271:24: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ErdosStraus/BombieriVinogradov/SiegelWalfisz/Quadratic.lean:271:28: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ErdosStraus/BombieriVinogradov/SiegelWalfisz/Quadratic.lean:271:38: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ErdosStraus/BombieriVinogradov/SiegelWalfisz/Quadratic.lean:271:42: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ErdosStraus/BombieriVinogradov/SiegelWalfisz/Quadratic.lean:271:28: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ErdosStraus/BombieriVinogradov/SiegelWalfisz/Quadratic.lean:271:42: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [4033/4039] Replayed ErdosStraus.BombieriVinogradov.Siegel.CharacterPair
+warning: ErdosStraus\BombieriVinogradov\Siegel\CharacterPair.lean: imports `Mathlib.NumberTheory.LSeries.SumCoeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/Siegel/CharacterPair.lean:92:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4035/4039] Replayed ErdosStraus.BombieriVinogradov.Siegel.RealZero
+warning: ErdosStraus\BombieriVinogradov\Siegel\RealZero.lean: imports `Mathlib.NumberTheory.LSeries.SumCoeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/Siegel/RealZero.lean:355:12: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+⚠ [4038/4039] Replayed ErdosStraus.BombieriVinogradov.Assembly
+warning: ErdosStraus\BombieriVinogradov\Assembly.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [4039/4039] Built AnalyticInputs (31s)
+info: AnalyticInputs.lean:2:0: BombieriVinogradov.standard_form : BombieriVinogradov.StandardForm
+info: AnalyticInputs.lean:3:0: def BombieriVinogradov.StandardForm : Prop :=
+∀ (A : ℝ),
+  0 < A →
+    ∃ B,
+      0 ≤ B ∧
+        ∃ C,
+          0 < C ∧
+            ∀ᶠ (N : ℕ) in Filter.atTop,
+              2 ≤ N →
+                ∑ q ∈ Finset.Icc 1 (BombieriVinogradov.modulusCutoff N B),
+                    BombieriVinogradov.primeAPPrefixMaxError N q ≤
+                  C * ↑N / Real.log ↑N ^ A
+info: AnalyticInputs.lean:4:0: 'BombieriVinogradov.standard_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4039 jobs).

@@ -1,0 +1,13 @@
+**/.lake/
+manuscript/
+**/__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+!lean/audit/**/*.log
+!lean/third_party/**/*.log

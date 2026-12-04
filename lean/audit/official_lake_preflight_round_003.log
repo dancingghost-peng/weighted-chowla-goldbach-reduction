@@ -1,0 +1,779 @@
+
+COMMAND ["lake.exe", "--no-ansi", "--no-build", "--rehash", "--no-cache", "build", "GoldbachChowla", "+GoldbachChowla.Audit"]
+⚠ [1996/2061] Replayed GoldbachChowla.Basic.Shell
+warning: GoldbachChowla\Basic\Shell.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Basic\Shell.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Basic\Shell.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Basic/Shell.lean:1:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [2069/2148] Replayed GoldbachChowla.Reflection.ScalarClosure
+warning: GoldbachChowla\Reflection\ScalarClosure.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Reflection\ScalarClosure.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Reflection\ScalarClosure.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Reflection\ScalarClosure.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Reflection/ScalarClosure.lean:1:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [2070/2148] Replayed GoldbachChowla.Weight.Geometry
+warning: GoldbachChowla\Weight\Geometry.lean: imports `Mathlib.Data.List.Sublists` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\Geometry.lean: imports `Mathlib.Data.List.Flatten` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\Geometry.lean: imports `Mathlib.Data.List.Perm.Subperm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\Geometry.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.List` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\Geometry.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\Geometry.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\Geometry.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Weight/Geometry.lean:5:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [2072/2148] Replayed GoldbachChowla.Weight.DomainEquivalence
+warning: GoldbachChowla\Weight\DomainEquivalence.lean: imports `Mathlib.Data.Real.Archimedean` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\DomainEquivalence.lean: imports `Mathlib.Order.ConditionallyCompleteLattice.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Weight/DomainEquivalence.lean:2:0: 'Mathlib.Data.Real.Archimedean' has been deprecated: please replace this import by
+
+import Mathlib.Algebra.Order.Archimedean.Real.Basic
+⚠ [2073/2148] Replayed GoldbachChowla.Weight.ExplicitWeight
+warning: GoldbachChowla/Weight/ExplicitWeight.lean:47:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GoldbachChowla/Weight/ExplicitWeight.lean:64:30: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [weightRaw, weightSmallCoordinates, weightLargeCoordinates, hsmall, hlarge, pow_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GoldbachChowla/Weight/ExplicitWeight.lean:85:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GoldbachChowla/Weight/ExplicitWeight.lean:85:62: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GoldbachChowla/Weight/ExplicitWeight.lean:87:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GoldbachChowla/Weight/ExplicitWeight.lean:87:74: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✖ [2074/2148] Building GoldbachChowla.Weight.Sign
+warning: GoldbachChowla\Weight\Sign.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+⚠ [2127/2231] Replayed GoldbachChowla.Basic.Arithmetic
+warning: GoldbachChowla\Basic\Arithmetic.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Basic\Arithmetic.lean: imports `Mathlib.Data.Nat.Totient` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Basic\Arithmetic.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Basic/Arithmetic.lean:21:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GoldbachChowla/Basic/Arithmetic.lean:23:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GoldbachChowla/Basic/Arithmetic.lean:42:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✖ [2133/2231] Building GoldbachChowla.Reflection.Definitions
+warning: GoldbachChowla\Reflection\Definitions.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+⚠ [2134/2231] Ran GoldbachChowla.Reflection.FiniteSplit
+warning: GoldbachChowla\Reflection\FiniteSplit.lean: imports `Mathlib.Algebra.Order.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Reflection\FiniteSplit.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2230/2363] Replayed GoldbachChowla.Basic.Parameters
+warning: GoldbachChowla\Basic\Parameters.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Basic\Parameters.lean: imports `Mathlib.Algebra.Order.Floor.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Basic\Parameters.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [2605/2734] Building GoldbachChowla.Weight.PolyhedralDomain
+warning: GoldbachChowla\Weight\PolyhedralDomain.lean: imports `Mathlib.Data.List.FinRange` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\PolyhedralDomain.lean: imports `Mathlib.Data.List.SplitLengths` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\PolyhedralDomain.lean: imports `Mathlib.Data.List.Perm.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\PolyhedralDomain.lean: imports `Mathlib.Topology.Compactness.SigmaCompact` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\PolyhedralDomain.lean: imports `Mathlib.Topology.Instances.Real.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\PolyhedralDomain.lean: imports `Mathlib.MeasureTheory.Constructions.BorelSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+⚠ [2607/2734] Ran GoldbachChowla.Source.IntegerWeight
+warning: GoldbachChowla\Source\IntegerWeight.lean: imports `Mathlib.Data.Nat.Factors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Source\IntegerWeight.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Source\IntegerWeight.lean: imports `Mathlib.Algebra.BigOperators.Group.List.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Source\IntegerWeight.lean: imports `Mathlib.Algebra.BigOperators.Ring.List` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2608/2734] Ran GoldbachChowla.Source.Bounds
+warning: GoldbachChowla\Source\Bounds.lean: imports `Mathlib.Algebra.Order.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2609/2734] Ran GoldbachChowla.Source.RoughSupport
+warning: GoldbachChowla\Source\RoughSupport.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Source\RoughSupport.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Moebius` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Source\RoughSupport.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.List` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2610/2734] Ran GoldbachChowla.Source.SubsetBridge
+warning: GoldbachChowla\Source\SubsetBridge.lean: imports `Mathlib.Data.List.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Source\SubsetBridge.lean: imports `Mathlib.Algebra.BigOperators.Group.List.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2611/2734] Ran GoldbachChowla.Source.SmallFactor
+warning: GoldbachChowla\Source\SmallFactor.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Source\SmallFactor.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2635/2756] Ran GoldbachChowla.Weight.PolyhedralDomainCoagulation
+warning: GoldbachChowla\Weight\PolyhedralDomainCoagulation.lean: imports `Mathlib.Data.List.GetD` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\PolyhedralDomainCoagulation.lean: imports `Mathlib.MeasureTheory.Constructions.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\PolyhedralDomainCoagulation.lean: imports `Mathlib.MeasureTheory.Constructions.BorelSpace.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2696/2840] Replayed GoldbachChowla.Analytic.PrimorialCompat
+warning: GoldbachChowla\Analytic\PrimorialCompat.lean: imports `Mathlib.NumberTheory.Primorial` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\PrimorialCompat.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [2806/3089] Building GoldbachChowla.Analytic.ElementaryAsymptotics
+warning: GoldbachChowla\Analytic\ElementaryAsymptotics.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\ElementaryAsymptotics.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+⚠ [2807/3089] Ran GoldbachChowla.Source.NormalizationBridge
+warning: GoldbachChowla\Source\NormalizationBridge.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2808/3089] Replayed GoldbachChowla.Certificate.IntegerChecker
+warning: GoldbachChowla\Certificate\IntegerChecker.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [2809/3089] Building GoldbachChowla.Certificate.SmallChecks
+error: target is out-of-date and needs to be rebuilt
+✖ [2810/3089] Building GoldbachChowla.Certificate.SmallGridKernelBase
+error: target is out-of-date and needs to be rebuilt
+⚠ [2830/3089] Replayed GoldbachChowla.Certificate.RecordedArithmetic
+warning: GoldbachChowla\Certificate\RecordedArithmetic.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Certificate\RecordedArithmetic.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Certificate\RecordedArithmetic.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Certificate/RecordedArithmetic.lean:1:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✖ [2831/3089] Building GoldbachChowla.Certificate.EnumerationCoverage
+warning: GoldbachChowla\Certificate\EnumerationCoverage.lean: imports `Mathlib.Data.List.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+✖ [2832/3089] Building GoldbachChowla.Certificate.EnumerationStructure
+warning: GoldbachChowla\Certificate\EnumerationStructure.lean: imports `Mathlib.Data.List.Nodup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Certificate\EnumerationStructure.lean: imports `Mathlib.Data.List.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Certificate\EnumerationStructure.lean: imports `Mathlib.Data.List.GetD` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+✖ [2834/3089] Building GoldbachChowla.Certificate.FastCheckerThree
+warning: GoldbachChowla\Certificate\FastCheckerThree.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+⚠ [2851/3089] Ran GoldbachChowla.Certificate.GridThreeBase
+warning: GoldbachChowla\Certificate\GridThreeBase.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.List` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2866/3089] Ran GoldbachChowla.Certificate.GridThree
+warning: GoldbachChowla\Certificate\GridThree.lean: imports `Mathlib.Data.List.Forall2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2900/3089] Ran GoldbachChowla.Certificate.GridFourAggregation
+warning: GoldbachChowla\Certificate\GridFourAggregation.lean: imports `Mathlib.Data.List.Forall2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2917/3089] Ran GoldbachChowla.Certificate.FastCheckerBenchmarkThree
+warning: GoldbachChowla\Certificate\FastCheckerBenchmarkThree.lean: imports `Mathlib.Util.CountHeartbeats` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2918/3089] Replayed GoldbachChowla.Analytic.PrefixBridge
+warning: GoldbachChowla\Analytic\PrefixBridge.lean: imports `Mathlib.Algebra.Order.Group.MinMax` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\PrefixBridge.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2919/3089] Replayed GoldbachChowla.Analytic.WheelBonferroni
+warning: GoldbachChowla\Analytic\WheelBonferroni.lean: imports `Mathlib.Data.Nat.Choose.Sum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\WheelBonferroni.lean: imports `Mathlib.Algebra.Ring.Parity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\WheelBonferroni.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Analytic/WheelBonferroni.lean:42:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GoldbachChowla/Analytic/WheelBonferroni.lean:51:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GoldbachChowla/Analytic/WheelBonferroni.lean:81:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GoldbachChowla/Analytic/WheelBonferroni.lean:92:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [2920/3089] Replayed GoldbachChowla.Analytic.WheelBonferroniDensity
+warning: GoldbachChowla\Analytic\WheelBonferroniDensity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\WheelBonferroniDensity.lean: imports `Mathlib.Algebra.Order.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\WheelBonferroniDensity.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\WheelBonferroniDensity.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Analytic/WheelBonferroniDensity.lean:4:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [2921/3089] Replayed GoldbachChowla.Analytic.TotientCoefficients
+warning: GoldbachChowla\Analytic\TotientCoefficients.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2922/3089] Ran GoldbachChowla.Analytic.CenterCoefficient
+warning: GoldbachChowla\Analytic\CenterCoefficient.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [2945/3136] Building GoldbachChowla.Analytic.WheelBonferroniTail
+warning: GoldbachChowla\Analytic\WheelBonferroniTail.lean: imports `Mathlib.Analysis.Complex.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\WheelBonferroniTail.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+⚠ [3033/3218] Replayed GoldbachChowla.Analytic.TotientFiniteEuler
+warning: GoldbachChowla\Analytic\TotientFiniteEuler.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Moebius` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\TotientFiniteEuler.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [3165/3364] Building GoldbachChowla.Weight.Density
+warning: GoldbachChowla\Weight\Density.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\Density.lean: imports `Mathlib.MeasureTheory.Constructions.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\Density.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+⚠ [3167/3364] Ran GoldbachChowla.Weight.IntegrableBounds
+warning: GoldbachChowla\Weight\IntegrableBounds.lean: imports `Mathlib.MeasureTheory.Integral.IntegrableOn` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Weight\IntegrableBounds.lean: imports `Mathlib.Topology.Order.Compact` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3174/3364] Ran GoldbachChowla.Certificate.CellGeometry
+warning: GoldbachChowla\Certificate\CellGeometry.lean: imports `Mathlib.Data.List.FinRange` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Certificate\CellGeometry.lean: imports `Mathlib.Data.List.GetD` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3175/3364] Ran GoldbachChowla.Certificate.IndexSubsetSum
+warning: GoldbachChowla\Certificate\IndexSubsetSum.lean: imports `Mathlib.Data.List.Sublists` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3176/3364] Ran GoldbachChowla.Certificate.CellGeometryProjection
+warning: GoldbachChowla\Certificate\CellGeometryProjection.lean: imports `Mathlib.Data.List.Forall2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3177/3364] Ran GoldbachChowla.Certificate.CellGeometryFloor
+warning: GoldbachChowla\Certificate\CellGeometryFloor.lean: imports `Mathlib.Algebra.Order.Floor.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3186/3364] Ran GoldbachChowla.Certificate.CellPartition
+warning: GoldbachChowla\Certificate\CellPartition.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Set` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3389/3524] Replayed GoldbachChowla.Analytic.TotientSummatory
+warning: GoldbachChowla\Analytic\TotientSummatory.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Moebius` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\TotientSummatory.lean: imports `Mathlib.Data.Nat.Totient` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\TotientSummatory.lean: imports `Mathlib.NumberTheory.Harmonic.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\TotientSummatory.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Analytic/TotientSummatory.lean:97:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✖ [3391/3524] Building GoldbachChowla.Analytic.SingularSeriesPositive
+warning: GoldbachChowla\Analytic\SingularSeriesPositive.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SingularSeriesPositive.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.LogBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SingularSeriesPositive.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SingularSeriesPositive.lean: imports `Mathlib.Algebra.Order.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SingularSeriesPositive.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+⚠ [3392/3524] Ran GoldbachChowla.Analytic.ReciprocalSquares
+warning: GoldbachChowla\Analytic\ReciprocalSquares.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3393/3524] Ran GoldbachChowla.Analytic.WheelLocal
+warning: GoldbachChowla\Analytic\WheelLocal.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3394/3524] Ran GoldbachChowla.Analytic.WheelBonferroniDivisors
+warning: GoldbachChowla\Analytic\WheelBonferroniDivisors.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Moebius` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3395/3524] Ran GoldbachChowla.Analytic.WheelBonferroniBudget
+warning: GoldbachChowla\Analytic\WheelBonferroniBudget.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3397/3524] Ran GoldbachChowla.Analytic.WheelGrowth
+warning: GoldbachChowla\Analytic\WheelGrowth.lean: imports `Mathlib.Algebra.BigOperators.Intervals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3398/3524] Ran GoldbachChowla.Analytic.WheelBonferroniDensityActual
+warning: GoldbachChowla\Analytic\WheelBonferroniDensityActual.lean: imports `Mathlib.NumberTheory.Harmonic.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3399/3524] Ran GoldbachChowla.Analytic.WheelBonferroniModuli
+warning: GoldbachChowla\Analytic\WheelBonferroniModuli.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3400/3524] Ran GoldbachChowla.Analytic.WheelBonferroniDensityDivisors
+warning: GoldbachChowla\Analytic\WheelBonferroniDensityDivisors.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [3431/3557] Building GoldbachChowla.Analytic.TotientSecondMoment
+error: target is out-of-date and needs to be rebuilt
+⚠ [3441/3557] Ran GoldbachChowla.Analytic.DivisorWeightedError
+warning: GoldbachChowla\Analytic\DivisorWeightedError.lean: imports `Mathlib.Analysis.MeanInequalities` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3443/3557] Ran GoldbachChowla.Analytic.PrimeShellProfile
+warning: GoldbachChowla\Analytic\PrimeShellProfile.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\PrimeShellProfile.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrability.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3763/3961] Replayed ErdosStraus.BombieriVinogradov.PNT.EulerMaclaurin
+warning: ErdosStraus\BombieriVinogradov\PNT\EulerMaclaurin.lean: imports `Mathlib.NumberTheory.AbelSummation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3790/3993] Replayed ErdosStraus.BombieriVinogradov.PNT.Auxiliary
+warning: ErdosStraus\BombieriVinogradov\PNT\Auxiliary.lean: imports `Mathlib.Order.Filter.ZeroAndBoundedAtFilter` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\Auxiliary.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3822/4020] Replayed ErdosStraus.BombieriVinogradov.PNT.ResidueCalcOnRectangles
+warning: ErdosStraus\BombieriVinogradov\PNT\ResidueCalcOnRectangles.lean: imports `Mathlib.Analysis.Complex.Convex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\ResidueCalcOnRectangles.lean: imports `Mathlib.Analysis.Complex.RemovableSingularity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\ResidueCalcOnRectangles.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\ResidueCalcOnRectangles.lean: imports `Mathlib.Analysis.Meromorphic.NormalForm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\ResidueCalcOnRectangles.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4044/4223] Replayed ErdosStraus.BombieriVinogradov.PNT.MellinCalculus
+warning: ErdosStraus/BombieriVinogradov/PNT/MellinCalculus.lean:812:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4062/4433] Replayed ErdosStraus.BombieriVinogradov.PNT.SmoothExistence
+warning: ErdosStraus\BombieriVinogradov\PNT\SmoothExistence.lean: imports `Mathlib.Geometry.Manifold.PartitionOfUnity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4073/4433] Ran GoldbachChowla.Analytic.GYDecay
+warning: GoldbachChowla\Analytic\GYDecay.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4075/4433] Replayed GoldbachChowla.Analytic.SquareExpansion
+warning: GoldbachChowla\Analytic\SquareExpansion.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Analytic/SquareExpansion.lean:69:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4076/4433] Ran GoldbachChowla.Analytic.TriangularTail
+warning: GoldbachChowla\Analytic\TriangularTail.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4079/4433] Ran GoldbachChowla.Analytic.CoagulationFiniteShapes
+warning: GoldbachChowla\Analytic\CoagulationFiniteShapes.lean: imports `Mathlib.Data.Set.Finite.List` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4080/4433] Replayed GoldbachChowla.Analytic.StrictLinearElimination
+warning: GoldbachChowla\Analytic\StrictLinearElimination.lean: imports `Mathlib.Data.Finset.Max` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\StrictLinearElimination.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\StrictLinearElimination.lean: imports `Mathlib.LinearAlgebra.AffineSpace.AffineMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\StrictLinearElimination.lean: imports `Mathlib.LinearAlgebra.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\StrictLinearElimination.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Analytic/StrictLinearElimination.lean:2:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [4083/4433] Replayed GoldbachChowla.Analytic.PrimeFactorCardBound
+warning: GoldbachChowla\Analytic\PrimeFactorCardBound.lean: imports `Mathlib.Data.Nat.Factorization.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\PrimeFactorCardBound.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\PrimeFactorCardBound.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\PrimeFactorCardBound.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4089/4433] Replayed GoldbachChowla.Analytic.SourcePrimeProducts
+warning: GoldbachChowla\Analytic\SourcePrimeProducts.lean: imports `Mathlib.Analysis.Complex.Norm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeProducts.lean: imports `Mathlib.Data.Nat.Factors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeProducts.lean: imports `Mathlib.Data.List.Permutation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeProducts.lean: imports `Mathlib.Data.Fintype.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeProducts.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeProducts.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeProducts.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4092/4433] Replayed GoldbachChowla.Analytic.RegularizedInverseZeta
+warning: GoldbachChowla\Analytic\RegularizedInverseZeta.lean: imports `Mathlib.Analysis.Complex.RemovableSingularity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\RegularizedInverseZeta.lean: imports `Mathlib.Analysis.Analytic.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\RegularizedInverseZeta.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4093/4433] Replayed GoldbachChowla.Analytic.MoebiusContourDecay
+warning: GoldbachChowla\Analytic\MoebiusContourDecay.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [4094/4433] Building GoldbachChowla.Analytic.CommonGcdArithmetic
+error: target is out-of-date and needs to be rebuilt
+⚠ [4095/4433] Ran GoldbachChowla.Analytic.DiscreteTailMain
+warning: GoldbachChowla\Analytic\DiscreteTailMain.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\DiscreteTailMain.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\DiscreteTailMain.lean: imports `Mathlib.Tactic.SimpRw` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [4096/4433] Building GoldbachChowla.Analytic.SquareTruncation
+error: target is out-of-date and needs to be rebuilt
+⚠ [4097/4433] Ran GoldbachChowla.Analytic.DivisorSubmultiplicative
+warning: GoldbachChowla\Analytic\DivisorSubmultiplicative.lean: imports `Mathlib.Algebra.GCDMonoid.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [4121/4433] Building GoldbachChowla.Analytic.FiniteAffineProjection
+warning: GoldbachChowla\Analytic\FiniteAffineProjection.lean: imports `Mathlib.LinearAlgebra.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+⚠ [4122/4433] Ran GoldbachChowla.Analytic.FiniteAffineUnions
+warning: GoldbachChowla\Analytic\FiniteAffineUnions.lean: imports `Mathlib.Data.Fintype.EquivFin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\FiniteAffineUnions.lean: imports `Mathlib.Data.Fintype.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\FiniteAffineUnions.lean: imports `Mathlib.Data.Fintype.Sum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4124/4433] Ran GoldbachChowla.Analytic.CoagulationFiniteAffine
+warning: GoldbachChowla\Analytic\CoagulationFiniteAffine.lean: imports `Mathlib.Data.Fintype.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4129/4433] Ran GoldbachChowla.Analytic.FiniteAffineBoundary
+warning: GoldbachChowla\Analytic\FiniteAffineBoundary.lean: imports `Mathlib.Analysis.Normed.Module.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4130/4433] Ran GoldbachChowla.Analytic.FiniteAffineRegularity
+warning: GoldbachChowla\Analytic\FiniteAffineRegularity.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\FiniteAffineRegularity.lean: imports `Mathlib.MeasureTheory.Constructions.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4132/4433] Replayed GoldbachChowla.Analytic.SourcePrimeTupleReconstruction
+warning: GoldbachChowla\Analytic\SourcePrimeTupleReconstruction.lean: imports `Mathlib.Data.List.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeTupleReconstruction.lean: imports `Mathlib.Data.List.OfFn` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeTupleReconstruction.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4133/4433] Replayed GoldbachChowla.Analytic.SourcePrimeProductBands
+warning: GoldbachChowla\Analytic\SourcePrimeProductBands.lean: imports `Mathlib.NumberTheory.Harmonic.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeProductBands.lean: imports `Mathlib.Algebra.Order.Floor.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeProductBands.lean: imports `Mathlib.Order.Interval.Finset.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeProductBands.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeProductBands.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4134/4433] Replayed GoldbachChowla.Analytic.MoebiusDirichletBoundary
+warning: GoldbachChowla\Analytic\MoebiusDirichletBoundary.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [4135/4433] Building GoldbachChowla.Analytic.MoebiusDirichletSummable
+error: target is out-of-date and needs to be rebuilt
+⚠ [4251/4433] Ran GoldbachChowla.Analytic.CharacterDiscrepancy
+warning: GoldbachChowla\Analytic\CharacterDiscrepancy.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Orthogonality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\CharacterDiscrepancy.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\CharacterDiscrepancy.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\CharacterDiscrepancy.lean: imports `Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4256/4433] Replayed ErdosStraus.BombieriVinogradov.PNT.ZetaBounds
+warning: ErdosStraus\BombieriVinogradov\PNT\ZetaBounds.lean: imports `Mathlib.MeasureTheory.Order.Group.Lattice` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\ZetaBounds.lean: imports `Mathlib.NumberTheory.Harmonic.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\ZetaBounds.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/PNT/ZetaBounds.lean:2785:41: `ENNReal.addLECancellable_iff_ne` has been deprecated: Use `ENNReal.addLECancellable_iff_ne_top` instead
+
+Hint: Replace the deprecated name:
+  ENNReal.addLECancellable_iff_ne_̲t̲o̲p̲
+warning: ErdosStraus/BombieriVinogradov/PNT/ZetaBounds.lean:2840:41: `ENNReal.addLECancellable_iff_ne` has been deprecated: Use `ENNReal.addLECancellable_iff_ne_top` instead
+
+Hint: Replace the deprecated name:
+  ENNReal.addLECancellable_iff_ne_̲t̲o̲p̲
+⚠ [4257/4433] Replayed ErdosStraus.BombieriVinogradov.DirichletL.ConditionalSeries
+warning: ErdosStraus/BombieriVinogradov/DirichletL/ConditionalSeries.lean:612:35: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/DirichletL/ConditionalSeries.lean:1038:40: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4261/4433] Replayed ErdosStraus.BombieriVinogradov.Vaughan.Identity
+warning: ErdosStraus\BombieriVinogradov\Vaughan\Identity.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\Vaughan\Identity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4262/4433] Replayed ErdosStraus.BombieriVinogradov.LargeSieve.Additive
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\Additive.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Circle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\Additive.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\Additive.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Additive.lean:811:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Additive.lean:818:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Additive.lean:820:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4263/4433] Replayed ErdosStraus.BombieriVinogradov.LargeSieve.Multiplicative
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\Multiplicative.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Orthogonality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\Multiplicative.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\Multiplicative.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:129:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:157:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:249:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:258:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:292:26: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:388:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:389:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:393:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:394:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:403:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/Multiplicative.lean:414:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4264/4433] Replayed ErdosStraus.BombieriVinogradov.PNT.MediumPNT
+warning: ErdosStraus\BombieriVinogradov\PNT\MediumPNT.lean: imports `Mathlib.Analysis.MellinInversion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\MediumPNT.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\PNT\MediumPNT.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/PNT/MediumPNT.lean:332:10: `mul_lt_one_of_nonneg_of_lt_one_left` has been deprecated: No replacement, use constituent lemmas from proof.
+⚠ [4265/4433] Replayed ErdosStraus.BombieriVinogradov.Vaughan.PerronKernel
+warning: ErdosStraus\BombieriVinogradov\Vaughan\PerronKernel.lean: imports `Mathlib.Analysis.CStarAlgebra.Classes` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\Vaughan\PerronKernel.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\Vaughan\PerronKernel.lean: imports `Mathlib.MeasureTheory.Integral.ExpDecay` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\Vaughan\PerronKernel.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\Vaughan\PerronKernel.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:48:34: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:571:11: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:572:11: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:648:39: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:653:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:663:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:681:41: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/PerronKernel.lean:704:39: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4266/4433] Ran GoldbachChowla.Analytic.UnprojectedSourceFactors
+warning: GoldbachChowla\Analytic\UnprojectedSourceFactors.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [4267/4433] Building GoldbachChowla.Analytic.MoebiusLogPartial
+warning: GoldbachChowla\Analytic\MoebiusLogPartial.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+⚠ [4268/4433] Ran GoldbachChowla.Analytic.GYConvolution
+warning: GoldbachChowla\Analytic\GYConvolution.lean: imports `Mathlib.NumberTheory.EulerProduct.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\GYConvolution.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Misc` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\GYConvolution.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4270/4433] Ran GoldbachChowla.Analytic.GYKernelEulerConstant
+warning: GoldbachChowla\Analytic\GYKernelEulerConstant.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\GYKernelEulerConstant.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4272/4433] Ran GoldbachChowla.Analytic.CommonGcdPartition
+warning: GoldbachChowla\Analytic\CommonGcdPartition.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\CommonGcdPartition.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [4274/4433] Building GoldbachChowla.Analytic.CommonCoefficientMainTerm
+warning: GoldbachChowla\Analytic\CommonCoefficientMainTerm.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+⚠ [4276/4433] Ran GoldbachChowla.Analytic.DiscreteTailRange
+warning: GoldbachChowla\Analytic\DiscreteTailRange.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4277/4433] Ran GoldbachChowla.Analytic.DivisorSquareTail
+warning: GoldbachChowla\Analytic\DivisorSquareTail.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\DivisorSquareTail.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4280/4433] Ran GoldbachChowla.Analytic.TriangularModuli
+warning: GoldbachChowla\Analytic\TriangularModuli.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4282/4433] Ran GoldbachChowla.Analytic.FullSourcePrefixEnvelope
+warning: GoldbachChowla\Analytic\FullSourcePrefixEnvelope.lean: imports `Mathlib.Data.Finset.Lattice.Fold` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\FullSourcePrefixEnvelope.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4286/4433] Replayed ErdosStraus.BombieriVinogradov.LargeSieve.PrimitiveCharacters
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\PrimitiveCharacters.lean: imports `Mathlib.Algebra.Order.Antidiag.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\PrimitiveCharacters.lean: imports `Mathlib.NumberTheory.SelbergSieve` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\PrimitiveCharacters.lean: imports `Mathlib.Algebra.Order.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\LargeSieve\PrimitiveCharacters.lean: imports `Mathlib.NumberTheory.LSeries.DirichletContinuation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/PrimitiveCharacters.lean:534:24: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/PrimitiveCharacters.lean:534:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/PrimitiveCharacters.lean:568:4: Unused tactic linter: `all_goals norm_num` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/PrimitiveCharacters.lean:568:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [4288/4433] Replayed ErdosStraus.BombieriVinogradov.DirichletL.Bounds
+warning: ErdosStraus/BombieriVinogradov/DirichletL/Bounds.lean:774:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4290/4433] Replayed ErdosStraus.BombieriVinogradov.DirichletL.QuadraticZeroFree
+warning: ErdosStraus/BombieriVinogradov/DirichletL/QuadraticZeroFree.lean:255:61: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/DirichletL/QuadraticZeroFree.lean:268:61: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/DirichletL/QuadraticZeroFree.lean:280:59: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/DirichletL/QuadraticZeroFree.lean:562:59: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4291/4433] Replayed ErdosStraus.BombieriVinogradov.LargeSieve.BombieriDavenport
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/BombieriDavenport.lean:859:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/LargeSieve/BombieriDavenport.lean:875:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4292/4433] Replayed ErdosStraus.BombieriVinogradov.Vaughan.Decomposition
+warning: ErdosStraus/BombieriVinogradov/Vaughan/Decomposition.lean:206:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/Decomposition.lean:210:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ErdosStraus/BombieriVinogradov/Vaughan/Decomposition.lean:460:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4293/4433] Replayed ErdosStraus.BombieriVinogradov.Reduction.Primitive
+warning: ErdosStraus/BombieriVinogradov/Reduction/Primitive.lean:308:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ErdosStraus/BombieriVinogradov/Reduction/Primitive.lean:327:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [4294/4433] Replayed ErdosStraus.BombieriVinogradov.Statement
+warning: ErdosStraus\BombieriVinogradov\Statement.lean: imports `Mathlib.NumberTheory.LSeries.SumCoeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\Statement.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus\BombieriVinogradov\Statement.lean: imports `Mathlib.NumberTheory.AlmostPrime` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/Statement.lean:109:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✖ [4295/4433] Building ErdosStraus.BombieriVinogradov.Vaughan.Bilinear
+warning: ErdosStraus\BombieriVinogradov\Vaughan\Bilinear.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Summable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+⚠ [4308/4433] Replayed ErdosStraus.BombieriVinogradov.Siegel.CharacterPair
+warning: ErdosStraus\BombieriVinogradov\Siegel\CharacterPair.lean: imports `Mathlib.NumberTheory.LSeries.SumCoeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/Siegel/CharacterPair.lean:92:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4310/4433] Replayed ErdosStraus.BombieriVinogradov.Siegel.RealZero
+warning: ErdosStraus\BombieriVinogradov\Siegel\RealZero.lean: imports `Mathlib.NumberTheory.LSeries.SumCoeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ErdosStraus/BombieriVinogradov/Siegel/RealZero.lean:355:12: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+✖ [4312/4433] Building ErdosStraus.BombieriVinogradov.Siegel.LowerBound
+error: target is out-of-date and needs to be rebuilt
+⚠ [4313/4433] Ran ErdosStraus.BombieriVinogradov.Assembly
+warning: ErdosStraus\BombieriVinogradov\Assembly.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4318/4433] Replayed GoldbachChowla.Analytic.PrimeHarmonicArithmetic
+warning: GoldbachChowla\Analytic\PrimeHarmonicArithmetic.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\PrimeHarmonicArithmetic.lean: imports `Mathlib.NumberTheory.AbelSummation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\PrimeHarmonicArithmetic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4319/4433] Replayed GoldbachChowla.Analytic.PrimeMertensFirst
+warning: GoldbachChowla\Analytic\PrimeMertensFirst.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [4320/4433] Building GoldbachChowla.Analytic.PrimeMertensSecond
+warning: GoldbachChowla\Analytic\PrimeMertensSecond.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\PrimeMertensSecond.lean: imports `Mathlib.MeasureTheory.Integral.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\PrimeMertensSecond.lean: imports `Mathlib.MeasureTheory.Function.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: target is out-of-date and needs to be rebuilt
+⚠ [4322/4433] Ran GoldbachChowla.Analytic.PrimeHarmonicBoxes
+warning: GoldbachChowla\Analytic\PrimeHarmonicBoxes.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4324/4433] Replayed GoldbachChowla.Analytic.PrimeThetaShell
+warning: GoldbachChowla\Analytic\PrimeThetaShell.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\PrimeThetaShell.lean: imports `Mathlib.Analysis.Asymptotics.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Analytic/PrimeThetaShell.lean:65:22: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbachChowla/Analytic/PrimeThetaShell.lean:65:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [4326/4433] Ran GoldbachChowla.Analytic.PrimeCharacterPowerIntervals
+warning: GoldbachChowla\Analytic\PrimeCharacterPowerIntervals.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4328/4433] Ran GoldbachChowla.Analytic.SourceActualTupleSum
+warning: GoldbachChowla\Analytic\SourceActualTupleSum.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [4345/4433] Building GoldbachChowla.Analytic.InverseZetaStrip
+error: target is out-of-date and needs to be rebuilt
+⚠ [4348/4433] Replayed GoldbachChowla.Analytic.MoebiusContourAlgebra
+warning: GoldbachChowla\Analytic\MoebiusContourAlgebra.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\MoebiusContourAlgebra.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Analytic/MoebiusContourAlgebra.lean:41:78: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbachChowla/Analytic/MoebiusContourAlgebra.lean:74:8: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbachChowla/Analytic/MoebiusContourAlgebra.lean:41:78: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GoldbachChowla/Analytic/MoebiusContourAlgebra.lean:74:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [4354/4433] Replayed GoldbachChowla.Analytic.LogKernelTail
+warning: GoldbachChowla\Analytic\LogKernelTail.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\LogKernelTail.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4355/4433] Replayed GoldbachChowla.Analytic.RealDirichletAbel
+warning: GoldbachChowla\Analytic\RealDirichletAbel.lean: imports `Mathlib.NumberTheory.AbelSummation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Analytic/RealDirichletAbel.lean:73:8: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbachChowla/Analytic/RealDirichletAbel.lean:73:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [4356/4433] Replayed GoldbachChowla.Analytic.RealDirichletTailLimit
+warning: GoldbachChowla\Analytic\RealDirichletTailLimit.lean: imports `Mathlib.Analysis.Normed.Group.InfiniteSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\RealDirichletTailLimit.lean: imports `Mathlib.Algebra.BigOperators.Intervals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\RealDirichletTailLimit.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4358/4433] Ran GoldbachChowla.Analytic.MoebiusLogCancellationReal
+warning: GoldbachChowla\Analytic\MoebiusLogCancellationReal.lean: imports `Mathlib.Algebra.Order.Floor.Semifield` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4359/4433] Replayed GoldbachChowla.Analytic.MultiplicativeSummability
+warning: GoldbachChowla\Analytic\MultiplicativeSummability.lean: imports `Mathlib.NumberTheory.EulerProduct.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\MultiplicativeSummability.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\MultiplicativeSummability.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4360/4433] Ran GoldbachChowla.Analytic.GYKernelMoments
+warning: GoldbachChowla\Analytic\GYKernelMoments.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\GYKernelMoments.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4361/4433] Replayed GoldbachChowla.Analytic.NonnegativeEulerProducts
+warning: GoldbachChowla\Analytic\NonnegativeEulerProducts.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4366/4433] Ran GoldbachChowla.Analytic.GYKernelUniform
+warning: GoldbachChowla\Analytic\GYKernelUniform.lean: imports `Mathlib.NumberTheory.Harmonic.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4369/4433] Replayed GoldbachChowla.Analytic.GYUniformOptimization
+warning: GoldbachChowla\Analytic\GYUniformOptimization.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\GYUniformOptimization.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Analytic/GYUniformOptimization.lean:57:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbachChowla/Analytic/GYUniformOptimization.lean:57:6: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbachChowla/Analytic/GYUniformOptimization.lean:57:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [4371/4433] Ran GoldbachChowla.Analytic.GYBaselineBounds
+warning: GoldbachChowla\Analytic\GYBaselineBounds.lean: imports `Mathlib.NumberTheory.Harmonic.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4374/4433] Replayed GoldbachChowla.Analytic.CommonCoefficientRange
+warning: GoldbachChowla\Analytic\CommonCoefficientRange.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\CommonCoefficientRange.lean: imports `Mathlib.Algebra.Order.Floor.Semiring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\CommonCoefficientRange.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\CommonCoefficientRange.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4375/4433] Replayed GoldbachChowla.Analytic.CommonCoefficientPrecisionScale
+warning: GoldbachChowla\Analytic\CommonCoefficientPrecisionScale.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\CommonCoefficientPrecisionScale.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla/Analytic/CommonCoefficientPrecisionScale.lean:33:8: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GoldbachChowla/Analytic/CommonCoefficientPrecisionScale.lean:33:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [4377/4433] Ran GoldbachChowla.Analytic.DiscreteTailGY
+warning: GoldbachChowla\Analytic\DiscreteTailGY.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4379/4433] Ran GoldbachChowla.Analytic.TruncatedTailProgressions
+warning: GoldbachChowla\Analytic\TruncatedTailProgressions.lean: imports `Mathlib.Data.Nat.Cast.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\TruncatedTailProgressions.lean: imports `Mathlib.Data.Nat.GCD.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4380/4433] Replayed GoldbachChowla.Analytic.FiniteAbel
+warning: GoldbachChowla\Analytic\FiniteAbel.lean: imports `Mathlib.Algebra.Order.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\FiniteAbel.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4381/4433] Replayed GoldbachChowla.Analytic.TriangularLogAbel
+warning: GoldbachChowla\Analytic\TriangularLogAbel.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4384/4433] Ran GoldbachChowla.Analytic.FullPrefixWeightedError
+warning: GoldbachChowla\Analytic\FullPrefixWeightedError.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4399/4433] Ran GoldbachChowla.Analytic.SourcePrimeRectangleUnitProjection
+warning: GoldbachChowla\Analytic\SourcePrimeRectangleUnitProjection.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4400/4433] Replayed GoldbachChowla.Analytic.SourcePrimeLogGrid
+warning: GoldbachChowla\Analytic\SourcePrimeLogGrid.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeLogGrid.lean: imports `Mathlib.Algebra.Order.Floor.Semifield` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeLogGrid.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourcePrimeLogGrid.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4401/4433] Replayed GoldbachChowla.Analytic.SourceSubsetFaceEnvelope
+warning: GoldbachChowla\Analytic\SourceSubsetFaceEnvelope.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourceSubsetFaceEnvelope.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourceSubsetFaceEnvelope.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [4402/4433] Building GoldbachChowla.Analytic.SourcePrimeLogGridGeometry
+error: target is out-of-date and needs to be rebuilt
+⚠ [4403/4433] Ran GoldbachChowla.Analytic.SourceActivePrimeGrid
+warning: GoldbachChowla\Analytic\SourceActivePrimeGrid.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4404/4433] Ran GoldbachChowla.Analytic.SourceWeightLabelFaces
+warning: GoldbachChowla\Analytic\SourceWeightLabelFaces.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4406/4433] Ran GoldbachChowla.Analytic.SourceWeightLabelStability
+warning: GoldbachChowla\Analytic\SourceWeightLabelStability.lean: imports `Mathlib.Analysis.Convex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourceWeightLabelStability.lean: imports `Mathlib.LinearAlgebra.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourceWeightLabelStability.lean: imports `Mathlib.Algebra.BigOperators.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4407/4433] Ran GoldbachChowla.Analytic.SourceBVLogBounds
+warning: GoldbachChowla\Analytic\SourceBVLogBounds.lean: imports `Mathlib.Algebra.Order.Floor.Semifield` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourceBVLogBounds.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourceBVLogBounds.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4408/4433] Ran GoldbachChowla.Analytic.SourceLogFaceLocalization
+warning: GoldbachChowla\Analytic\SourceLogFaceLocalization.lean: imports `Mathlib.Data.Fin.Tuple.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: GoldbachChowla\Analytic\SourceLogFaceLocalization.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Some required targets logged failures:
+- GoldbachChowla.Weight.Sign
+- GoldbachChowla.Reflection.Definitions
+- GoldbachChowla.Weight.PolyhedralDomain
+- GoldbachChowla.Analytic.ElementaryAsymptotics
+- GoldbachChowla.Certificate.SmallChecks
+- GoldbachChowla.Certificate.SmallGridKernelBase
+- GoldbachChowla.Certificate.EnumerationCoverage
+- GoldbachChowla.Certificate.EnumerationStructure
+- GoldbachChowla.Certificate.FastCheckerThree
+- GoldbachChowla.Analytic.WheelBonferroniTail
+- GoldbachChowla.Weight.Density
+- GoldbachChowla.Analytic.SingularSeriesPositive
+- GoldbachChowla.Analytic.TotientSecondMoment
+- GoldbachChowla.Analytic.CommonGcdArithmetic
+- GoldbachChowla.Analytic.SquareTruncation
+- GoldbachChowla.Analytic.FiniteAffineProjection
+- GoldbachChowla.Analytic.MoebiusDirichletSummable
+- GoldbachChowla.Analytic.MoebiusLogPartial
+- GoldbachChowla.Analytic.CommonCoefficientMainTerm
+- ErdosStraus.BombieriVinogradov.Vaughan.Bilinear
+- ErdosStraus.BombieriVinogradov.Siegel.LowerBound
+- GoldbachChowla.Analytic.PrimeMertensSecond
+- GoldbachChowla.Analytic.InverseZetaStrip
+- GoldbachChowla.Analytic.SourcePrimeLogGridGeometry

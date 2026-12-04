@@ -1,0 +1,124 @@
+--- a/ErdosStraus/BombieriVinogradov/PNT/MellinCalculus.lean
++++ b/ErdosStraus/BombieriVinogradov/PNT/MellinCalculus.lean
+@@ -453,7 +453,6 @@
+     𝓜 ((fun x ↦ if 0 < x ∧ x ≤ 1 then 1 else 0)) s = 1 / s := by
+   convert (hasMellin_one_Ioc h).right
+   congr
+-  simp [Set.indicator_apply, Set.mem_Ioc]
+ 
+ /-! ## The smoothed cutoff -/
+ 
+@@ -672,12 +671,14 @@
+         have hy : y ∉ Icc (2 ^ (-ε)) (2 ^ ε) := by
+           simp only [mem_Icc, not_and, not_le]; exact hS hz.1 <| (div_le_one hz.2).mp hxy
+         simp [DeltaSpikeSupport εpos hz.2.le suppν hy]
+-    · apply Integrable.piecewise Smeas ?_ integrableOn_zero
++    · apply Integrable.piecewise Smeas.nullMeasurableSet ?_ integrableOn_zero
+       simp only [IntegrableOn, Measure.restrict_restrict_of_subset SsubI]
+       apply MeasureTheory.Integrable.mono_measure ?_
+       · apply MeasureTheory.Measure.restrict_mono' SsubT.eventuallyLE le_rfl
+       have : volume.restrict (Tx ×ˢ Ty) = (volume.restrict Tx).prod (volume.restrict Ty) := by
+         rw [Measure.prod_restrict, MeasureTheory.Measure.volume_eq_prod]
++      change Integrable (fun x : ℝ × ℝ => f x.2 * (x.1 : ℂ) ^ (s - 1))
++        (volume.restrict (Tx ×ˢ Ty))
+       conv => rw [this]; lhs; intro; rw [mul_comm]
+       apply MeasureTheory.Integrable.mul_prod (f := fun x ↦ (x : ℂ) ^ (s - 1))
+         (μ := Measure.restrict volume Tx)
+--- a/ErdosStraus/BombieriVinogradov/PNT/ResidueCalcOnRectangles.lean
++++ b/ErdosStraus/BombieriVinogradov/PNT/ResidueCalcOnRectangles.lean
+@@ -2,7 +2,7 @@
+ import Mathlib.Analysis.Complex.RemovableSingularity
+ import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+ import Mathlib.Analysis.Meromorphic.NormalForm
+-import Mathlib.Tactic.LinearCombinationPrime
++import Mathlib.Tactic.LinearCombination
+ 
+ /-
+ Adapted from PrimeNumberTheoremAnd (https://github.com/AlexKontorovich/PrimeNumberTheoremAnd,
+--- a/ErdosStraus/BombieriVinogradov/Reduction/Primitive.lean
++++ b/ErdosStraus/BombieriVinogradov/Reduction/Primitive.lean
+@@ -277,8 +277,7 @@
+   calc
+     2 ^ q.primeFactors.card = ∏ _p ∈ q.primeFactors, 2 := by simp
+     _ ≤ ∏ p ∈ q.primeFactors, p := by
+-      exact Finset.prod_le_prod (fun _ _ => Nat.zero_le _)
+-        (fun p hp => (Nat.mem_primeFactors.mp hp).1.two_le)
++      exact Finset.prod_le_prod (fun p hp => (Nat.mem_primeFactors.mp hp).1.two_le)
+     _ ≤ q := Nat.le_of_dvd hq (Nat.prod_primeFactors_dvd q)
+ 
+ theorem card_vonMangoldtBadSupport_le {q : ℕ} (hq : 0 < q) (N : ℕ) :
+--- a/ErdosStraus/BombieriVinogradov/Siegel/CharacterPair.lean
++++ b/ErdosStraus/BombieriVinogradov/Siegel/CharacterPair.lean
+@@ -517,7 +517,8 @@
+     IntegrableOn (characterPairKernel ψ η s) (Ioi (1 : ℝ)) := by
+   have h := mellinConvergent_characterPairCutoff ψ η hψ hη hs
+   rw [MellinConvergent, characterPair_cutoff_mellin_kernel,
+-    integrableOn_indicator_iff measurableSet_Ioi] at h
++    integrableOn_indicator_iff
++      (measurableSet_Ioi : MeasurableSet (Ioi (1 : ℝ))).nullMeasurableSet] at h
+   simpa only [Ioi_inter_Ioi, max_eq_left (show (0 : ℝ) ≤ 1 by norm_num)] using h
+ 
+ theorem differentiableAt_characterPairIntegral (ψ η : DirichletCharacter ℂ q)
+--- a/ErdosStraus/BombieriVinogradov/Siegel/Fourfold.lean
++++ b/ErdosStraus/BombieriVinogradov/Siegel/Fourfold.lean
+@@ -276,7 +276,7 @@
+     ‖inductionEulerProduct χ Q (β : ℂ)‖ ≤
+       ∏ p ∈ Q.primeFactors, (1 + (p : ℝ) ^ (-β)) := by
+   rw [inductionEulerProduct, norm_prod]
+-  apply prod_le_prod (fun _ _ => norm_nonneg _)
++  apply prod_le_prod₀ (fun _ _ => norm_nonneg _)
+   intro p _
+   exact (norm_sub_le _ _).trans (by
+     simpa using add_le_add_left (norm_character_prime_cpow_le χ p β) 1)
+@@ -291,7 +291,7 @@
+     (∏ p ∈ Q.primeFactors, (1 - (p : ℝ) ^ (-β))) ≤
+       ‖inductionEulerProduct χ Q (β : ℂ)‖ := by
+   rw [inductionEulerProduct, norm_prod]
+-  apply prod_le_prod
++  apply prod_le_prod₀
+     (fun p hp => sub_nonneg.mpr
+       (prime_rpow_neg_lt_one (Nat.prime_of_mem_primeFactors hp) hβ).le)
+   intro p _
+@@ -974,7 +974,8 @@
+     · exact twoCharacterCutoffError_isBigO_zero χ ψ _
+     · simp only [neg_re]; linarith
+   rw [MellinConvergent, cutoff_mellin_kernel,
+-    integrableOn_indicator_iff measurableSet_Ioi] at h
++    integrableOn_indicator_iff
++      (measurableSet_Ioi : MeasurableSet (Ioi (1 : ℝ))).nullMeasurableSet] at h
+   simpa only [Ioi_inter_Ioi, max_eq_left (show (0 : ℝ) ≤ 1 by norm_num)] using h
+ 
+ /-- The error integral is holomorphic on `Re s > 3/4`, since `E(t) = O(t^{3/4})`. -/
+--- a/ErdosStraus/BombieriVinogradov/Siegel/RealZero.lean
++++ b/ErdosStraus/BombieriVinogradov/Siegel/RealZero.lean
+@@ -660,7 +660,8 @@
+     IntegrableOn (quadraticConvolutionErrorKernel χ s) (Ioi (1 : ℝ)) := by
+   have h := IsPrimitive.mellinConvergent_quadraticConvolutionCutoffError χ hprim hχ hs
+   rw [MellinConvergent, cutoff_mellin_kernel,
+-    integrableOn_indicator_iff measurableSet_Ioi] at h
++    integrableOn_indicator_iff
++      (measurableSet_Ioi : MeasurableSet (Ioi (1 : ℝ))).nullMeasurableSet] at h
+   simpa only [Ioi_inter_Ioi, max_eq_left (show (0 : ℝ) ≤ 1 by norm_num)] using h
+ 
+ /-- The error integral is holomorphic for `Re s > 1/2`, being a Mellin transform of a
+--- a/ErdosStraus/BombieriVinogradov/SiegelWalfisz/NonQuadratic.lean
++++ b/ErdosStraus/BombieriVinogradov/SiegelWalfisz/NonQuadratic.lean
+@@ -888,7 +888,6 @@
+     rw [norm_div, norm_one, norm_mul, norm_mul, Complex.norm_ofNat,
+       Complex.norm_real, norm_I]
+     norm_num
+-    rw [abs_of_pos Real.pi_pos]
+     have hinv : Real.pi⁻¹ ≤ 1 :=
+       (inv_le_one₀ Real.pi_pos).2 (by linarith [Real.pi_gt_three])
+     nlinarith [inv_nonneg.mpr Real.pi_pos.le]
+--- a/ErdosStraus/BombieriVinogradov/SiegelWalfisz/Quadratic.lean
++++ b/ErdosStraus/BombieriVinogradov/SiegelWalfisz/Quadratic.lean
+@@ -268,7 +268,7 @@
+           dsimp only [dirichletLQuadraticConditionalFixedLeft, x, p, H, τ]
+           linarith) (le_refl 1) htlow htT
+       change 64 * H ^ 2 * x ≤ ‖χ.LFunction (1 + I * t)‖
+-      convert h using 1; push_cast; ring
++      convert h using 1 <;> push_cast <;> ring
+     have hdiff0 := norm_LFunction_sub_le_sixtyfour_mul_conductorHeightLogSq
+       χ hχ (σ₁ := 1) (σ₂ := σ) (t := t) (by norm_num) hnear1 hσone' hσtwo
+     have hdiff : ‖χ.LFunction (σ + I * t) - χ.LFunction (1 + I * t)‖ ≤

@@ -9,7 +9,7 @@
   "complete_paper_formalization": false,
   "complete_paper_formalization_note": "Not inferred from engineering verification; semantic scope is recorded independently.",
   "ready_for_requested_full_verification_upload": true,
-  "uploaded": false,
+  "uploaded": true,
   "full_audit_record": "lean/audit/audit_result.json",
   "release_verification_record": "RELEASE_VERIFICATION.md",
   "manuscript_alignment_record": "lean/docs/FULL_MANUSCRIPT_ALIGNMENT.md",
@@ -26,5 +26,9 @@
     "numbered_results": 11
   },
   "intended_open_hypothesis": "The displayed eventual reflected-core budget at the same fixed cutoff.",
-  "ai_contribution": "GPT and Claude carried out a substantial part of the mathematical derivations in this paper."
+  "ai_contribution": "GPT and Claude carried out a substantial part of the mathematical derivations in this paper.",
+  "publication_verified": true,
+  "published_branch": "main",
+  "published_on": "2026-12-04",
+  "published_source_commit": "ab3e4aac45c366c68bdd938706a9ee620e8cac9c"
 }

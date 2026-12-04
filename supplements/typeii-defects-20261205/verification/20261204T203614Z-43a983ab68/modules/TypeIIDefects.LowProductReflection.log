@@ -1,0 +1,21 @@
+'GoldbachChowla.TypeIIDefects.sum_lowProductDivisorActualSum_eq_canonical_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualLowCompleteQuotientBox_eq_canonical_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualLowProgressionCenter_full_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.lowProduct_hyperbola_row_eq_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualWeightedProgression_zero_of_not_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.sum_lowProductDivisorActualSum_eq_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualLowCompleteQuotientBox_eq_center_add_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

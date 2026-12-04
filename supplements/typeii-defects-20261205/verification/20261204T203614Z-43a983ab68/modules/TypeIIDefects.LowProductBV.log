@@ -1,0 +1,22 @@
+'GoldbachChowla.TypeIIDefects.lowProductPrimePowerPrefix_sub_eq_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.lowProductPrimePowerPrefix_sub_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.lowProductPrimePowerInterval_log_precision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualWeightedProgression_error_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualLogProgression_error_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualLowProgressionDefectSum_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualLowProgressionDefectSum_log_precision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualSource_logWeight_reflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

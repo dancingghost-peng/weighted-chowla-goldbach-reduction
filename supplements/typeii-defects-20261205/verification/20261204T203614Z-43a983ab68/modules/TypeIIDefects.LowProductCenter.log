@@ -1,0 +1,12 @@
+'GoldbachChowla.TypeIIDefects.lowProductCenterCoefficient_log_precision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.lowProductPrimePowerInterval_uniform_log_precision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.lowProductCoefficient_center_regroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.lowProductCoefficient_center_abs_le_of_interval_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

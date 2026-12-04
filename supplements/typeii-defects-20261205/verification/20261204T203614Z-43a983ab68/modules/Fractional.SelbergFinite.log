@@ -1,0 +1,18 @@
+'GoldbachChowla.PublicSupplement.Fractional.selberg_exact_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.PublicSupplement.Fractional.finite_selberg_main_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.PublicSupplement.Fractional.finite_lambda_squared_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.PublicSupplement.Fractional.candidateLambda_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.PublicSupplement.Fractional.candidateLambda_abs_le_three_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.PublicSupplement.Fractional.affine_product_root_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -6,15 +6,29 @@ import TypeIIDefects.ArithmeticKernel
 import TypeIIDefects.RoughCoefficient
 import TypeIIDefects.ActualTypeII
 import TypeIIDefects.HighProductKernel
+import TypeIIDefects.OneRootSieve
+import TypeIIDefects.OneRootHarmonic
+import TypeIIDefects.OneRootDenominator
+import TypeIIDefects.OneRootSchedule
+import TypeIIDefects.ActualSupportRectangle
+import TypeIIDefects.ActualSupportAsymptotic
+import TypeIIDefects.LowProductAggregation
+import TypeIIDefects.LowProductBV
+import TypeIIDefects.LowProductCenter
+import TypeIIDefects.LowProductReflection
+import TypeIIDefects.LowProductPrimeCorrection
+import TypeIIDefects.LowProductPayout
+import TypeIIDefects.LowProductDyadic
+import TypeIIDefects.ResidualTransfer
 import GoldbachChowla.Assembly.WeightedReflectionReduction
 
 /-!
 # Verified finite Type II supplement and its existing closure interface
 
-The imported complete-core theorem is unchanged. The new finite identities,
-actual-source definitions, and weighted projection do not prove its remaining
-arithmetic budget hypothesis. In particular, the support-count premise in
-`actualSignedTypeIIBox_main_scale_of_support_count` is explicit.
+The imported complete-core theorem is unchanged. The actual one-root sieve
+now supplies the support count for fixed-positive-power integer rectangles.
+The complete reflected-core numerical budget remains unproved. Residuals are
+handled only after bounding the original source and controlling the model.
 -/
 
 #check GoldbachChowla.goldbach_of_one_fifth_weighted_reflection_budget
@@ -24,3 +38,11 @@ arithmetic budget hypothesis. In particular, the support-count premise in
 #check GoldbachChowla.TypeIIDefects.actualWeightedCellCenter_minimizes
 #check GoldbachChowla.TypeIIDefects.actualSignedTypeIIBox_eq_low_add_high
 #check GoldbachChowla.TypeIIDefects.highProductTypeIISupport_subset_actual
+#check GoldbachChowla.TypeIIDefects.actualTypeIISupport_uniform_card
+#check GoldbachChowla.TypeIIDefects.actualSignedTypeIIBox_uniform_main_scale
+#check GoldbachChowla.TypeIIDefects.actualLowProgressionDefectSum_log_precision
+#check GoldbachChowla.TypeIIDefects.lowProductCenterCoefficient_log_precision
+#check GoldbachChowla.TypeIIDefects.actualLowCompleteQuotientBox_eq_center_add_defect
+#check GoldbachChowla.TypeIIDefects.actualLowCompleteQuotientBox_log_precision
+#check GoldbachChowla.TypeIIDefects.actualLowCompleteQuotientDyadic_log_precision
+#check GoldbachChowla.TypeIIDefects.residualTypeIIBox_le_of_original_and_model

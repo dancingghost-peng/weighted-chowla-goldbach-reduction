@@ -1,0 +1,7 @@
+'GoldbachChowla.TypeIIDefects.oneRoot_squarefree_harmonic_majorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.oneRoot_unrestricted_harmonic_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.oneRoot_unrestricted_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]

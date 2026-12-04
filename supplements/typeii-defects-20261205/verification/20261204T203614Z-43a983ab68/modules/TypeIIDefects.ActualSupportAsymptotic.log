@@ -1,0 +1,6 @@
+'GoldbachChowla.TypeIIDefects.actualTypeIISupport_uniform_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualSignedTypeIIBox_uniform_main_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

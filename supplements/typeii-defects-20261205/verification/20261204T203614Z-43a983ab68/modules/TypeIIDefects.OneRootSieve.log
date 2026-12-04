@@ -1,0 +1,17 @@
+TypeIIDefects/OneRootSieve.lean:140:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+TypeIIDefects/OneRootSieve.lean:276:20: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TypeIIDefects/OneRootSieve.lean:276:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'GoldbachChowla.TypeIIDefects.oneRoot_affine_interval_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.oneRoot_interval_sieve_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualSourceRow_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]

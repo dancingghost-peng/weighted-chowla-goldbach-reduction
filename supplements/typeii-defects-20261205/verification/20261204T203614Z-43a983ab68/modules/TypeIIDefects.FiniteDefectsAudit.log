@@ -1,0 +1,16 @@
+'GoldbachChowla.TypeIIDefects.ordered_lagrange_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.ordered_variance_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.cauchy_defect_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.variance_defect_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.sum_eq_sum_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.support_lagrange_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.support_cauchy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.support_defect_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.support_defect_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.one_sided_square_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.young_square_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.young_one_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.abs_sum_le_card_mul_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.abs_sum_mul_le_card_mul_of_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

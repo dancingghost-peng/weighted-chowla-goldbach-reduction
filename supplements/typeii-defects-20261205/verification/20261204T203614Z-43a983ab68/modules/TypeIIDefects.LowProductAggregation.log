@@ -1,0 +1,71 @@
+TypeIIDefects/LowProductAggregation.lean:208:38: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TypeIIDefects/LowProductAggregation.lean:208:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TypeIIDefects/LowProductAggregation.lean:246:47: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+TypeIIDefects/LowProductAggregation.lean:252:51: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+TypeIIDefects/LowProductAggregation.lean:302:19: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+TypeIIDefects/LowProductAggregation.lean:302:32: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+TypeIIDefects/LowProductAggregation.lean:302:44: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+TypeIIDefects/LowProductAggregation.lean:330:19: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+TypeIIDefects/LowProductAggregation.lean:330:32: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+TypeIIDefects/LowProductAggregation.lean:330:46: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+TypeIIDefects/LowProductAggregation.lean:307:14: warning: This simp argument is unused:
+  hcop
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [huN, hunit]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TypeIIDefects/LowProductAggregation.lean:337:14: warning: This simp argument is unused:
+  hcop
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hprod, hunit]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GoldbachChowla.TypeIIDefects.lowProduct_inv_totient_prime_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.lowProductPrimePowerPrefix_eq_gy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.lowProductCoefficient_abs_le_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.sum_divisors_reassociate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.lowProductQuotientCoefficient_eq_divisor_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.lowProductDivisorActualSum_eq_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.sum_lowProductDivisorActualSum_eq_hyperbola' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,10 @@
+Fractional/TauSixBound.lean:31:28: warning: This simp argument is unused:
+  ArithmeticFunction.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tauPower, hell.ne_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GoldbachChowla.PublicSupplement.Fractional.squarefree_sixPower_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

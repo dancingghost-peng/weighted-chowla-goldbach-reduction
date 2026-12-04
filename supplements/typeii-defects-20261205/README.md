@@ -1,16 +1,16 @@
-# Finite Type II identities, weighted projection and actual-source interfaces
+# Actual Type II support and low-product bridges
 
 Date: **2026-12-05** (Asia/Shanghai).
 
-This supplement records the finite formal part of the recent Type II research. It imports the existing arithmetic source and uses the same pinned Lean 4.35.0 / Mathlib environment as the published reduction. It does not establish the complete reflected-core budget.
+This supplement connects the earlier finite Type II identities to the actual arithmetic source. It proves an unconditional original-source support count on fixed-positive-power integer rectangles and the resulting signed single-box main-scale bound. It also supplies exact low-product regrouping, actual-source BV error transfer and GY control of the complete arithmetic center. The complete reflected-core numerical budget remains open.
 
-**Verification passed:** all nine modules were rebuilt in a fresh isolated directory. Lean audited all 160 owned declarations, including 127 theorems; no private declarations were present. Only `propext`, `Classical.choice` and `Quot.sound` occur in their axiom dependencies. The pinned base passed native Lake freshness, its 430 owned source files matched the published source bytes, and all guarded sources and artifacts of the 6063 external imported modules remained unchanged.
+Final verification: **23 TypeIIDefects modules**, all **432 owned declarations** including **368 theorems**, rebuilt and audited. The required **11 Fractional dependency modules** were also rebuilt from checked-in source in the same isolated output tree. Only `propext`, `Classical.choice` and `Quot.sound` occur in the audited axiom dependencies. See the [verification record](verification/verification.json), [source manifest](verification/source_manifest.json) and [scope audit](verification/FORMAL_SCOPE_AUDIT.md).
 
-The final verification inventory, full types and declaration audit are recorded in [verification.json](verification/verification.json); the [source manifest](verification/source_manifest.json) binds the checked source bytes. The [formal scope audit](verification/FORMAL_SCOPE_AUDIT.md) states which analytic applications remain outside the finite formalization.
+The earlier nine-module finite release is preserved at Git commit `23973ddc4dcc665535abce96b3c2539afe4231be`. Its historical audit remains separate from this expanded verification.
 
-## The unchanged Goldbach condition
+## The original Goldbach implication is unchanged
 
-The baseline theorem remains the public mathematical terminal:
+The baseline theorem `GoldbachChowla.goldbach_of_one_fifth_weighted_reflection_budget` still proves, at the same sufficiently large fixed cutoff,
 
 \[
 \mathcal C_H(N)\le\mathcal B_J(N)/5
@@ -20,134 +20,117 @@ R_{\mathbb P,J}(N)\ge\mathfrak S(N)|J_N|/30>0
 \quad\text{eventually for even }N.
 \]
 
-Here \(R_{\mathbb P,J}\) is the ordered logarithmically weighted `primePairMass`, not the unweighted representation count. The cutoff is chosen sufficiently large and then fixed before the limit. The imported theorem is `GoldbachChowla.goldbach_of_one_fifth_weighted_reflection_budget`. A complete all-even-integer Goldbach conclusion also requires the corresponding finite initial range. No new proof of the open complete-core inequality is claimed here.
+Here the prime-pair mass is logarithmically weighted. A conclusion for every even integer at least four also needs the finite initial range. This supplement does not prove the complete-core hypothesis, an effective common threshold, or the working remainder target `0.0733998821`.
 
-## Source and coefficient interface
+## The actual source and the exact coefficient
 
-The finite kernel is built from the existing `GoldbachChowla.actualSource`, rather than an independently specified model:
-
-\[
-b_V(v)=\sum_{\substack{e\mid v\\e>V}}\Lambda(e),\qquad
-a_{p,d,v}=\frac{b_V(v)}{\log(dv)}F_N(N-pdv).
-\]
-
-`ArithmeticKernel.lean` defines these arithmetic objects and proves
-\(0\le b_V(v)\le\log v\), actual shell/unit/range support, and the source-height bound through the existing source theorems. Natural-number subtraction is guarded by the actual source: a nonzero entry implies `p*d*v < N`. `ActualTypeII.lean` also exports rough-support inheritance for the actual finite support.
-
-`ActualTypeII.lean` includes the actual outer factors:
+The kernel retains the existing `GoldbachChowla.actualSource`, the true Moebius coefficient and the actual truncated Mangoldt sum:
 
 \[
-S_p=\sum_{d,v}\mu(d)a_{p,d,v},\qquad
-T=\frac1{\log N}\sum_p\log p\,S_p.
+b_V(v)=\sum_{\substack{e\mid v\\e>V}}\Lambda(e),\quad
+a_{p,d,v}=\frac{b_V(v)}{\log(dv)}F_N(N-pdv),\quad
+T=\frac1{\log N}\sum_p\log p\sum_{d,v}\mu(d)a_{p,d,v}.
 \]
 
-The finite sets specify the intended integer boxes and cutoffs. No primality, squarefreeness or pairwise-coprimality conditions are added to the intermediate Vaughan variables. A finite decomposition into a model and a residual is proved as an equality; no cancellation estimate for an arbitrary residual is assumed.
+Lean proves `0 <= b_V(v) <= log v`, the inherited shell/unit/range/rough support and the uniform source height
+\(H_g=(16/5)2^{16}\). Nonzero source entries guard natural-number subtraction. The intermediate Vaughan variables remain general integers.
 
-## The coefficient after removing a low-product strip
-
-Writing \(v=ew\), the low-product cutoff is on \(de\), rather than on \(dv\). Its exact complement is
+The low/high cutoff is on `d*e`, where `e` is a divisor of `v`. The exact high coefficient
 
 \[
-b_{\mathrm{high}}(d,v)
-=\sum_{\substack{e\mid v\\e>V,\ de>R}}\Lambda(e),\qquad
-b_{\mathrm{low}}(d,v)+b_{\mathrm{high}}(d,v)=b_V(v).
+b_{\rm high}(d,v)=\sum_{\substack{e\mid v\\e>V,\ de>R}}\Lambda(e)
 \]
 
-`HighProductKernel.lean` proves this finite split, nonnegativity, coefficient domination, and the corresponding exact decomposition of the actual signed inner and outer sums. Each high raw entry has absolute value at most its original raw entry, and its support is contained in the original actual support. This domination is entrywise; the signed sums retain the exact low/high decomposition.
+generally depends on both variables. Lean proves the exact low+high split of the coefficients and signed inner/outer sums, entrywise domination and support containment. Under `R < d*V`, the high coefficient equals the original column coefficient. The independent-column model is not transferred to a partially cut high-product box.
 
-In general, the high coefficient depends on both \(d,v\). The theorem with hypothesis \(R<dV\) recovers the independent column coefficient \(b_V(v)\), because the cutoff is then vacuous. The original column-weight model may be used on complete original boxes or boxes entirely untouched by the strip. This finite identity does not prove that the low term is analytically negligible, and the complete rough-divisor identity below must not be transferred to an arbitrary partially cut high term.
+## The support-cardinality premise is now discharged
 
-## Exact square defects
-
-`FiniteDefects.lean` proves the ordered identity
+For fixed \(\varepsilon>0\), put
 
 \[
-\sum_{i,j}(x_i a_j-x_j a_i)^2
-=2\left[\left(\sum_i x_i^2\right)\left(\sum_i a_i^2\right)
--\left(\sum_i x_i a_i\right)^2\right].
+\gamma=\min(\varepsilon,1/32),\qquad C_\varepsilon=32e/\gamma+1024.
 \]
 
-It also proves the support-restricted identity, the support-zero defect, and the unsquared one-sided square identity. `actualSignedTypeIIInner_support_identity` instantiates the Lagrange identity with the actual source and `muR`, retaining the support-inside square sum rather than discarding it.
-
-The finite amplitude/support estimate is proved for this same actual signed sum. In particular, the theorem
-
-```lean
-actualSignedTypeIIBox_main_scale_of_support_count
-```
-
-derives a finite main-scale bound from explicitly provided support-cardinality and outer-prime estimates. Its support-count hypothesis is an actual argument in the theorem type. The compiler does not prove that hypothesis merely because the implication compiles.
-
-The research argument supplies a single-box `O(N / log N)` estimate using a one-root integer sieve. Its complete uniform asymptotic support-count bridge is **not yet formalized by this supplement**. The earlier `N / sqrt(log N)` Frobenius bound was a weaker intermediate estimate; recovering the main scale does not establish a sufficiently small global budget constant.
-
-## The model uses both the source and the actual divisor weight
-
-For a finite product cell, use
+For each fixed shell, all sufficiently large \(N\), every prime \(p\), every \(V\), and all integer \(M,H\) with \(M\ge1\) and \(\varepsilon\log N\le\log H\), Lean proves
 
 \[
-w_{dv}=\frac{b_V(v)^2}{\log^2(dv)},\qquad
-m_C=\frac{\sum_{(d,v)\in C}w_{dv}F_N(N-pdv)}
-{\sum_{(d,v)\in C}w_{dv}}.
+\#\{(d,v)\in[M,2M)\times[H,2H):a_{p,d,v}\ne0\}
+\le C_\varepsilon\frac{MH}{\log N}.
 \]
 
-The mean is defined as zero at zero total weight. `WeightedProjection.lean` proves centering, exact Pythagoras, minimum weighted squared error, the exact decrease relative to any old center, and the amplitude bound, including zero-weight cells. On a partially cut high-product box, the sampling weight must instead use the actual two-variable high coefficient; the column-weight analytic application is not asserted for that box.
+The threshold is uniform in `p,V,M,H`. This is `actualTypeIISupport_uniform_card`; it has no sieve remainder or support-count hypothesis. It applies to all sufficiently large targets, and therefore to even targets.
 
-`actualWeightedCellCenter_minimizes` and the companion actual-source theorems instantiate these results with the true `b_V` and `actualSource`. This minimizes a specified finite weighted energy. It does not claim monotonicity of the actual signed correlation or a new logarithmic reduction of its analytic error.
-
-## Complete rough-quotient coefficients
-
-`RoughCoefficient.lean` defines the complete finite divisor coefficient, retaining both Vaughan guards:
+The proof uses the actual one-root affine row sieve. Primes dividing the affine coefficient are omitted, and non-unit source rows are proved empty. Exact interval residue counts have error at most one. The same optimizing weights give, for `A>0` and `R>=1`,
 
 \[
-C_{U,V}(q)=\sum_{\substack{d\mid q\\d>U,\ q/d>V}}
-\mu(d)b_V(q/d).
+G_A(R)=\sum_{\substack{1\le d\le R\\d\ \mathrm{squarefree},\ (d,A)=1}}\frac1{\varphi(d)},
+\qquad G_A(R)\ge\frac{\varphi(A)}{2A}\log R.
 \]
 
-For \(q>1\), \(U,V\ge1\), and every prime factor of \(q\) greater than \(\max(U,V)\), Lean proves
+The source's roughness excludes every sieve prime when `R^16 <= s.left*N`. A fixed-power schedule gives enough logarithmic depth and an error bounded by `1024*H/log^6 N`. The existing mean-totient theorem supplies
+\(\sum_{M\le d<2M}\kappa(pd)\le4eM\), without an extra logarithmic loss.
+
+On a dyadic prime block, `actualSignedTypeIIBox_uniform_main_scale` consequently proves
 
 \[
-C_{U,V}(q)=\Lambda(q)-\log q.
+|T_{P,M,H}|\le6C_\varepsilon H_g\frac{PMH}{\log N}.
 \]
 
-The prime, distinct-prime semiprime, and non-prime-power corollaries are included. The normalized non-prime-power coefficient is `-1`, and the fully aggregated actual-source contribution is exactly the negative actual source. This is an identity, not a new reflected-correlation bound. It must not be applied to an arbitrary selected dyadic sub-box.
+Thus `PMH <= K*N` gives a genuine single-box `O(N/log N)` theorem. The constants are coarse; this does not establish the small global signed budget or an estimate for arbitrary short rows.
 
-## Product-variable identities
+## The original source is bounded before the residual
 
-`ProductRelations.lean` formalizes the integer change of variables from the original pair of representations. It proves the affine parameterizations, shifted target identities, quotient recovery under nonzero-divisor hypotheses, the determinant identity
+Lean retains the exact Lagrange square defect, support-zero defect and one-sided square identities. The actual `b_V^2/log^2(dv)` weighted cell mean minimizes the specified finite squared error, including zero-weight cells.
+
+`ResidualTransfer.lean` proves the actual outer decomposition `T = model + residual`, and transfers an original-sum bound only after a separate model estimate. For example,
 
 \[
-u q'-(u-pr)q=Nr,
+T\le B,\quad |T_{\rm model}|\le E
+\quad\Longrightarrow\quad T_{\rm residual}\le B+E.
 \]
 
-and the two-parameter difference determinant \(-p^2\). It retains the distinction between a product variable and a true two-prime indicator. The algebra alone supplies no prime-distribution theorem.
+The residual can be dense. No original-source support-cardinality theorem is applied to `F_N-model`, and projection optimality alone supplies no analytic correlation saving.
 
-## Files and proof coverage
+## Actual low-product arithmetic and BV/GY bridges
 
-| Module | Checked mathematical content |
-| --- | --- |
-| [FiniteDefects](lean/TypeIIDefects/FiniteDefects.lean) | Lagrange/variance identities, support defects, one-sided identities and finite support bounds |
-| [WeightedProjection](lean/TypeIIDefects/WeightedProjection.lean) | Nonnegative weighted means, zero-mass case, Pythagoras, optimality and height |
-| [ProductRelations](lean/TypeIIDefects/ProductRelations.lean) | Integer product substitutions and affine/determinant identities |
-| [ArithmeticKernel](lean/TypeIIDefects/ArithmeticKernel.lean) | True truncated Mangoldt coefficient and old-source kernel/support/height |
-| [RoughCoefficient](lean/TypeIIDefects/RoughCoefficient.lean) | Complete rough divisor aggregation and its actual-source identity |
-| [ActualTypeII](lean/TypeIIDefects/ActualTypeII.lean) | Actual signed finite box, exact defect, weighted center and explicit support-count implication |
-| [HighProductKernel](lean/TypeIIDefects/HighProductKernel.lean) | Exact low/high divisor cutoff, actual signed decomposition, domination and support containment |
-| [FiniteDefectsAudit](lean/TypeIIDefects/FiniteDefectsAudit.lean) | Additional theorem/axiom probes |
-| [All](lean/TypeIIDefects/All.lean) | Aggregate imports and checks against the unchanged conditional Goldbach terminal |
+`LowProductAggregation.lean` proves the complete finite regrouping `r=d*e`, retains both Vaughan guards and establishes `|beta(r)| <= log r`. `LowProductReflection.lean` identifies the canonical original integer rectangle with the complete quotient sum and then with its literal finite source center plus the actual progression discrepancy. The center numerator sums the unmodified source over `1 <= n <= N-2*p`, with the actual reciprocal-log weight, and is divided by `phi(p*r)`; it is not the unit-`q` sample mean. The numerator can be extended to all `n<=N` under the separate shell-separation condition `2*p <= (1-s.right)*N`. That extra extension is not needed for the payout theorem. Non-unit progression samples are proved zero; the center is never replaced by a density or set to zero.
 
-No new global analytic axiom is declared. New analytic premises, where present, are visible function arguments. The allowed logical axioms are `propext`, `Classical.choice`, and `Quot.sound`.
+The canonical original rectangle is `d in Icc (U+1) (N/p)` and `v in Icc 1 (N/p)`, with the genuine low-product coefficient and actual source. It is not an arbitrary selected dyadic sub-rectangle.
 
-## Reproduce
+`LowProductBV.lean` applies finite Abel summation to the genuine reciprocal-log weight and proves arbitrary logarithmic precision for the aggregate BV error at the old modulus boundary. The bound retains the actual center, product multiplicities, cutoff endpoints and all outer logarithmic weights.
 
-First build the pinned baseline `lean/` project as described in the repository README. Then run, from the repository root:
+The shared outer-prime totient correction is exact. Prime-power prefixes retain the necessary `1/ell` correction and four genuine GY windows. `LowProductCenter.lean` proves, for every fixed `delta>0` and integer precision `A`, uniformly in `U,V,R` with `R<=N` and `N^delta<=U`,
+
+\[
+\left|\sum_{\substack{r\le R\\(r,N)=1}}\frac{\beta_{U,V}(r)}{\varphi(r)}\right|
+\le\frac{C_{\delta,A}}{\log^A N}
+\quad\text{eventually for even }N.
+\]
+
+The large-prime short-prefix correction is paid using its actual `1/ell` factor and the reciprocal-totient bound. There is no hypothesis asserting the desired center cancellation.
+
+`LowProductPayout.lean` combines that proved center cancellation with the actual-source BV defect and exact reflection. For fixed `delta,eta>0` and any integer precision `A`, it proves `|T_low| <= C*N/log^A N` for the complete canonical quotient/original rectangle, uniformly under `V>=1`, `1<=R<=N`, `N^delta<=U`, prime `p` in `[N^eta,N]`, `p*R<=Q<=sqrt(N)/log^b N`, and `2p<N`. The precision fixes `b` before the target and moving cutoffs. `LowProductDyadic.lean` proves the corresponding payout after summing any selected feasible dyadic indices in `range (Nat.log 2 N + 1)`, including the logarithmic counting cost. There is no caller-supplied center or error smallness premise. The old Type I payment is unchanged; a negligible strip is not consumed again as independent negative credit.
+
+The family theorem uses selected indices in `range (Nat.log 2 N + 1)` and verifies their counting cost. It does not define a particular paper's floor schedule or assert that `ps_i` is its dyadic prime interval. A concrete choice must still satisfy the displayed deterministic range conditions.
+
+The support and payout terminals are in [ActualSupportAsymptotic.lean](lean/TypeIIDefects/ActualSupportAsymptotic.lean), [LowProductPayout.lean](lean/TypeIIDefects/LowProductPayout.lean) and [LowProductDyadic.lean](lean/TypeIIDefects/LowProductDyadic.lean). The exact source/model ordering is in [ResidualTransfer.lean](lean/TypeIIDefects/ResidualTransfer.lean).
+
+The complete rough-quotient identity `Lambda(q)-log q` remains a separate full-divisor identity. It is not asserted for an arbitrary dyadic sub-box or a partially removed low/high strip.
+
+## Verification and reproduction
+
+Pinned versions are Lean 4.35.0 and Mathlib commit `56a005855ea17e0b0958f73ec801ae140b0a1679`. First build the repository's baseline `lean/` project. Then run from the repository root:
 
 ```sh
 python supplements/typeii-defects-20261205/lean/verify_typeii.py --base lean
 ```
 
-If the pinned compiler is not on `PATH`, pass `--lean-bin /path/to/lean`. A separately built base can be passed with `--base`; its mathematical source bytes must match the checked-in baseline. The verifier rebuilds the supplementary modules and audits their checked declarations, full types, standard-axiom dependencies and safety, while guarding the base and new source hashes. Build products remain outside the published source manifest.
+Pass `--lean-bin /path/to/lean` if needed. An external built baseline is accepted only when its 430 owned Lean source files match the checked-in baseline byte for byte. The verifier freshly compiles the required Fractional source dependency closure, then the TypeII modules; it never loads either supplement's development build cache.
 
-## Remaining analytic obligations
+The verifier audits every TypeII-owned checked declaration, including generated/private declarations, prints full types, checks transitive axioms and direct kernel safety, and guards selected sources and imported artifacts before and after. The baseline audit and the earlier 64-module Fractional audit retain their separate scopes.
 
-The actual rectangular support count, the complete new Vaughan low-product application, and local-model analytic cancellation have paper derivations whose complete Lean bridges are still needed. The last application also needs the matching small-modulus Moebius progression/Siegel-Walfisz interface. The final signed numerical residual budget remains unproved. The weighted projection and finite defect identities do not supply those estimates by themselves. The open research target `0.0733998821` is not proved by this supplement.
+## Remaining mathematical scope
 
-The [current research README](../../RESEARCH_README_20261205.md) describes the broader route. Mathematical development and Lean verification are reported separately.
+The optional local-model analytic cancellation still needs its exact small-modulus Moebius progression/Siegel-Walfisz interface. The final mixed signed residual and its explicit global numerical budget remain unproved. The new upper-bound prices derived in separate paper notes from nonnegative-source BV and a sieve density `1/(ell-1)` are not certified by this integer-row sieve, whose local density is `1/ell`.
+
+GPT and Claude contributed substantially to the mathematical development. Formal verification and outstanding arithmetic obligations are recorded separately.

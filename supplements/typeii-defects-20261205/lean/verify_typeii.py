@@ -1,9 +1,11 @@
-"""Always rebuild and audit the finite TypeIIDefects supplement.
+"""Always rebuild and audit the TypeIIDefects source and analytic bridges.
 
 Requires Python 3.9+, Lean 4.35.0, and the already-built pinned base.
-Only fresh supplementary objects are compiled. Native Lake checks the base
-without rebuilding it. This verifies finite declarations, not an unconditional
-support-cardinality theorem, a reflected-core budget, or Goldbach's conjecture.
+Only fresh supplementary objects and the required checked-in Fractional
+source dependency closure are compiled. Native Lake checks the base without
+rebuilding it. This checks the actual fixed-power support and signed-box
+theorems, the canonical low-product payout and its dyadic aggregation. It does
+not prove the final reflected-core budget or Goldbach's conjecture.
 """
 from pathlib import Path
 from datetime import datetime, timezone
@@ -22,8 +24,17 @@ TOOLCHAIN = "leanprover/lean4:v4.35.0"
 MATHLIB = "56a005855ea17e0b0958f73ec801ae140b0a1679"
 BASE_COUNT = 430
 OWNER = "TypeIIDefects"
+DEPENDENCY_OWNER = "Fractional"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 AUDIT_IMPORTS = ["Lean.Util.CollectAxioms", "Lean.Elab.Command"]
+REQUIRED_TERMINALS = {
+    "actual_support_count": "GoldbachChowla.TypeIIDefects.actualTypeIISupport_uniform_card",
+    "actual_signed_box": "GoldbachChowla.TypeIIDefects.actualSignedTypeIIBox_uniform_main_scale",
+    "low_product_bv_error": "GoldbachChowla.TypeIIDefects.actualLowProgressionDefectSum_log_precision",
+    "residual_order": "GoldbachChowla.TypeIIDefects.residualTypeIIBox_le_of_original_and_model",
+    "canonical_low_product_payout": "GoldbachChowla.TypeIIDefects.actualLowCompleteQuotientBox_log_precision",
+    "dyadic_low_product_payout": "GoldbachChowla.TypeIIDefects.actualLowCompleteQuotientDyadic_log_precision",
+}
 FORBIDDEN = re.compile(r"\b(?:sorry|admit|axiom|axioms|constant|constants|"
                        r"native_decide|unsafe|partial|extern|implemented_by)\b")
 BQ = chr(96)
@@ -155,13 +166,77 @@ def base_snapshot(base):
 
 
 def own_sources(root):
+    paths = list((root / OWNER).rglob("*.lean"))
+    if (root / (OWNER+".lean")).is_file():
+        paths.append(root / (OWNER+".lean"))
     return {p.relative_to(root).with_suffix("").as_posix().replace("/", "."): p
-            for p in sorted((root / OWNER).rglob("*.lean"))}
+            for p in sorted(paths)}
 
 
 def own_snapshot(root):
     paths = list(own_sources(root).values()) + [root / "lean-toolchain", root / "verify_typeii.py"]
     return {p.relative_to(root).as_posix(): sha(p) for p in sorted(paths)}
+
+
+def in_namespace(module, namespace):
+    return module == namespace or module.startswith(namespace+".")
+
+
+def fresh_namespace(module):
+    return in_namespace(module, OWNER) or in_namespace(module, DEPENDENCY_OWNER)
+
+
+def fresh_source_closure(root, dependency_root, source_hashes=None):
+    """All TypeII modules, and only the Fractional sources they require.
+
+    Resolve the source graph without consulting either supplement's cached
+    objects.  A missing source in either fresh namespace is an error, rather
+    than an invitation to load an old object from another library directory.
+    """
+    sources = own_sources(root)
+    if not sources:
+        raise VerificationError("No supplementary TypeIIDefects sources found.")
+    roots = {module: root for module in sources}
+    code, imports = {}, {}
+    pending = sorted(sources)
+    while pending:
+        module = pending.pop()
+        if module in code:
+            continue
+        source = sources[module]
+        raw = source.read_bytes()
+        code[module] = lean_code(raw.decode("utf-8-sig"))
+        if source_hashes is not None:
+            source_hashes[module] = hashlib.sha256(raw).hexdigest()
+        imports[module] = source_imports(code[module])
+        for dep in imports[module]:
+            if not fresh_namespace(dep):
+                continue
+            if dep not in sources:
+                source_root = root if in_namespace(dep, OWNER) else dependency_root
+                path = source_root / Path(*dep.split(".")).with_suffix(".lean")
+                if not path.is_file():
+                    raise VerificationError("Missing fresh supplementary source: "+dep)
+                sources[dep], roots[dep] = path, source_root
+            if dep not in code:
+                pending.append(dep)
+    return sources, roots, code, imports
+
+
+def selected_dependency_snapshot(dependency_root, sources):
+    paths = [path for module, path in sources.items()
+             if in_namespace(module, DEPENDENCY_OWNER)]
+    if paths:
+        paths.append(dependency_root / "lean-toolchain")
+    return {path.relative_to(dependency_root).as_posix(): sha(path) for path in sorted(paths)}
+
+
+def check_parsed_source_snapshot(sources, roots, source_hashes, snapshot):
+    for module, source in sources.items():
+        group = "supplement" if in_namespace(module, OWNER) else "fractional_dependency"
+        relative = source.relative_to(roots[module]).as_posix()
+        if source_hashes[module] != snapshot[group].get(relative):
+            raise VerificationError("Supplementary source changed during source discovery: "+module)
 
 
 def artifact_hashes(obj):
@@ -182,7 +257,7 @@ def compile_order(sources, imports):
             raise VerificationError("Missing supplementary source: " + module)
         active.add(module)
         for dep in imports[module]:
-            if dep == OWNER or dep.startswith(OWNER+"."):
+            if fresh_namespace(dep):
                 visit(dep)
         active.remove(module); done.add(module); order.append(module)
     for module in sorted(sources):
@@ -191,8 +266,10 @@ def compile_order(sources, imports):
 
 
 def audit_probe(modules, code):
-    lines = ["import " + ("all " if re.search(r"^\s*module\s*$", code[m], re.M) else "") + m
-             for m in modules]
+    # Keep this probe in legacy mode because the source closure mixes legacy
+    # and module-system files. Legacy imports load the full private environment
+    # transitively; `import all` is neither necessary nor legal in this mode.
+    lines = ["import " + m for m in modules]
     lines += ["import " + m for m in AUDIT_IMPORTS]
     lines += [
         "set_option maxHeartbeats 0", "set_option maxRecDepth 100000",
@@ -278,10 +355,13 @@ class Verifier:
         self.compiled, self.compiled_before = {}, {}
         self.result = {
             "status": "running", "started_utc": now(), "run_id": self.run_id,
-            "scope": "Finite TypeIIDefects supplement only; no unconditional support-cardinality estimate, reflected-core budget, or complete Goldbach proof.",
-            "finite_supplement_only": True, "unconditional_support_cardinality_proved": False,
+            "scope": "Actual original-source support and signed-box bounds on fixed-positive-power integer rectangles, canonical low-product payout and its dyadic aggregation; not the final reflected-core budget.",
+            "finite_supplement_only": False, "unconditional_support_cardinality_proved": False,
+            "signed_single_box_main_scale_proved": False, "low_product_bv_error_bridge_proved": False,
+            "complete_low_product_payout_proved": False, "model_analytic_cancellation_proved": False,
             "reflected_core_budget_proved": False, "complete_goldbach_proof": False,
-            "supplement_source_recompiled": False, "base_source_recompiled": False,
+            "supplement_source_recompiled": False, "dependency_source_recompiled": False,
+            "base_source_recompiled": False,
             "native_base_freshness_verified": False, "allowed_axioms": sorted(ALLOWED)}
 
     def label(self, value):
@@ -357,17 +437,22 @@ class Verifier:
         self.lean = executable(self.args.lean_bin, "lean", "Lean")
         self.lake = executable(self.args.lake_bin,
                                self.lean.parent / ("lake.exe" if os.name == "nt" else "lake"), "Lake")
+        self.dependency_root = (self.root.parent.parent / "fractional-marking-20261204" / "lean").resolve()
+        if not (self.dependency_root/DEPENDENCY_OWNER).is_dir():
+            raise VerificationError("Checked-in Fractional source dependency directory is missing.")
         build_parent = Path(self.args.build_dir).expanduser().resolve() if self.args.build_dir else self.root/"build"
         bad = [self.base/".lake", self.base/"GoldbachChowla", self.base/"ErdosStraus",
-               self.public/"GoldbachChowla", self.public/"ErdosStraus", self.root/OWNER]
-        if build_parent in [self.root, self.base, self.public] or any(beneath(build_parent, p) for p in bad):
+               self.public/"GoldbachChowla", self.public/"ErdosStraus", self.root/OWNER,
+               self.dependency_root/DEPENDENCY_OWNER]
+        if build_parent in [self.root, self.base, self.public, self.dependency_root] or any(beneath(build_parent, p) for p in bad):
             raise VerificationError("--build-dir must not overlap source or base library directories.")
         self.build = build_parent / ("verify-"+self.run_id)
         self.build.mkdir(parents=True, exist_ok=False)
         self.replacements += [(self.public, "public-base"), (self.base, "base"),
+                              (self.dependency_root, "fractional-dependency/lean"),
                               (self.build, "supplement-build"), (self.lean.parent, "toolchain/bin"),
                               (self.lake.parent, "lake-bin")]
-        for project in [self.root, self.public, self.base]:
+        for project in [self.root, self.public, self.base, self.dependency_root]:
             if (project/"lean-toolchain").read_text(encoding="utf-8-sig").strip() != TOOLCHAIN:
                 raise VerificationError("A lean-toolchain file differs from "+TOOLCHAIN+".")
         public_names = {p.relative_to(self.public).as_posix() for p in owned_base_sources(self.public)}
@@ -378,8 +463,14 @@ class Verifier:
                      if (self.public/n).read_bytes() != (self.base/n).read_bytes()]
         if different:
             raise VerificationError("Built base source bytes differ from public sources: "+", ".join(different))
+        parsed_hashes = {}
+        sources, source_roots, code, imports = fresh_source_closure(
+            self.root, self.dependency_root, parsed_hashes)
+        self.sources, self.source_roots = sources, source_roots
         self.guards = {"public_base": base_snapshot(self.public), "built_base": base_snapshot(self.base),
-                       "supplement": own_snapshot(self.root)}
+                       "supplement": own_snapshot(self.root),
+                       "fractional_dependency": selected_dependency_snapshot(self.dependency_root, sources)}
+        check_parsed_source_snapshot(sources, source_roots, parsed_hashes, self.guards)
         self.result["source_sha256_before"] = self.guards
         self.result["source_snapshot_sha256_before"] = digest(self.guards)
         self.result["base_source_comparison"] = {"checked_count": BASE_COUNT,
@@ -423,22 +514,23 @@ class Verifier:
         self.libs = [base_lib, *package_libs, builtin]
         self.env = dict(self.native_env)
         self.env["LEAN_PATH"] = os.pathsep.join(map(str, [self.build, *self.libs]))
-        sources = own_sources(self.root)
-        if not sources:
-            raise VerificationError("No supplementary TypeIIDefects sources found.")
-        code = {name: lean_code(p.read_text(encoding="utf-8-sig")) for name, p in sources.items()}
-        imports = {name: source_imports(value) for name, value in code.items()}
-        static = [{"file": sources[m].relative_to(self.root).as_posix(),
+        static = [{"module": m, "file": sources[m].relative_to(self.public.parent).as_posix(),
+                   "owner": OWNER if in_namespace(m, OWNER) else DEPENDENCY_OWNER,
                    "passed": not forbidden_tokens(code[m]), "forbidden_tokens": forbidden_tokens(code[m])}
                   for m in sorted(sources)]
         self.result["source_static_checks"] = static
         if any(not row["passed"] for row in static):
             raise VerificationError("A supplementary source contains a prohibited proof/execution token.")
         order = compile_order(sources, imports)
-        self.result["module_count"] = len(sources)
-        self.result["module_compile_order"] = order
+        owned_order = [m for m in order if in_namespace(m, OWNER)]
+        dependency_order = [m for m in order if in_namespace(m, DEPENDENCY_OWNER)]
+        self.result["module_count"] = len(owned_order)
+        self.result["dependency_module_count"] = len(dependency_order)
+        self.result["module_compile_order"] = owned_order
+        self.result["dependency_module_compile_order"] = dependency_order
+        self.result["fresh_module_compile_order"] = order
         external_direct = sorted(set(AUDIT_IMPORTS + [m for values in imports.values() for m in values
-                                  if not (m == OWNER or m.startswith(OWNER+"."))]))
+                                  if not fresh_namespace(m)]))
         probe = self.logs/"external-imports.lean"
         probe.write_text("\n".join(["import "+m for m in external_direct] +
             ["open Lean Elab Command", "run_cmd do", "  let env := ← getEnv",
@@ -447,7 +539,8 @@ class Verifier:
         output = self.run([self.lean, "-j1", "--root="+str(self.supplement), probe], self.root, self.env,
                           "external-imports.log", "External import probe failed.")
         ext_modules = sorted(set(re.findall(r"TYPEII_EXTERNAL_MODULE (\S+)", output)))
-        if not ext_modules or not set(external_direct) <= set(ext_modules):
+        if (not ext_modules or not set(external_direct) <= set(ext_modules)
+                or any(fresh_namespace(m) for m in ext_modules)):
             raise VerificationError("External import inventory is incomplete.")
         self.external = {m: self.object(m) for m in ext_modules}
         self.external_before = {m: artifact_hashes(p) for m, p in self.external.items()}
@@ -457,14 +550,17 @@ class Verifier:
         self.result["external_import_artifact_locations"] = {m: self.label(p) for m, p in self.external.items()}
         self.result["external_import_count"] = len(ext_modules)
         self.result["external_probe_sha256"] = sha(probe)
-        records = []
+        records, dependency_records = [], []
         for module in order:
             src = sources[module]
-            if sha(src) != self.guards["supplement"][src.relative_to(self.root).as_posix()]:
+            source_root = source_roots[module]
+            owner = OWNER if in_namespace(module, OWNER) else DEPENDENCY_OWNER
+            guard = "supplement" if owner == OWNER else "fractional_dependency"
+            if sha(src) != self.guards[guard][src.relative_to(source_root).as_posix()]:
                 raise VerificationError("Supplementary source changed before compilation: "+module)
             fingerprints = {}
             for imported in imports[module]:
-                obj = self.compiled.get(imported) if imported.startswith(OWNER+".") else self.external.get(imported)
+                obj = self.compiled.get(imported) if fresh_namespace(imported) else self.external.get(imported)
                 if obj is None:
                     raise VerificationError("Direct import was not guarded: "+imported)
                 fingerprints[imported] = artifact_hashes(obj)
@@ -472,8 +568,8 @@ class Verifier:
                     raise VerificationError("A direct-import artifact changed before "+module)
             obj = self.build / Path(*module.split(".")).with_suffix(".olean")
             obj.parent.mkdir(parents=True, exist_ok=True)
-            self.run([self.lean, "-j1", "-o", obj, src.relative_to(self.root).as_posix()],
-                     self.root, self.env, "modules/"+module+".log", "Source compilation failed: "+module)
+            self.run([self.lean, "-j1", "-o", obj, src.relative_to(source_root).as_posix()],
+                     source_root, self.env, "modules/"+module+".log", "Source compilation failed: "+module)
             generated = artifact_hashes(obj)
             required = {"olean"}
             if re.search(r"^\s*module\s*$", code[module], re.M):
@@ -481,12 +577,18 @@ class Verifier:
             if not required <= set(generated):
                 raise VerificationError("Incomplete fresh artifacts: "+module)
             self.compiled[module], self.compiled_before[module] = obj, generated
-            records.append({"module": module, "file": src.relative_to(self.root).as_posix(),
-                            "recompiled": True, "reused": False, "source_sha256": sha(src),
-                            "artifacts_sha256": generated, "direct_import_artifacts_sha256": fingerprints})
+            record = {"module": module, "owner": owner,
+                      "file": src.relative_to(source_root).as_posix(),
+                      "repository_file": src.relative_to(self.public.parent).as_posix(),
+                      "source_root": self.label(source_root),
+                      "recompiled": True, "reused": False, "source_sha256": sha(src),
+                      "artifacts_sha256": generated, "direct_import_artifacts_sha256": fingerprints}
+            (records if owner == OWNER else dependency_records).append(record)
             print(json.dumps({"module": module, "status": "recompiled"}), flush=True)
         self.result["compiled_modules"] = records
-        self.result["supplement_source_recompiled"] = len(records) == len(sources)
+        self.result["compiled_dependency_modules"] = dependency_records
+        self.result["supplement_source_recompiled"] = len(records) == len(owned_order)
+        self.result["dependency_source_recompiled"] = len(dependency_records) == len(dependency_order)
         audit_file = self.logs/"declaration-audit.lean"
         audit_file.write_text(audit_probe(order, code), encoding="utf-8")
         output = self.run([self.lean, "-j1", "--root="+str(self.supplement), audit_file], self.root, self.env,
@@ -521,6 +623,22 @@ class Verifier:
                               "private": private == "true", "type": types[name],
                               "axioms": axs[name], "safety": safety[name], "passed": True})
         self.result["declarations"] = inventory
+        if not set(REQUIRED_TERMINALS.values()) <= names:
+            raise VerificationError("A required source/analytic bridge terminal is missing from the audited inventory.")
+        self.result["required_terminal_names"] = REQUIRED_TERMINALS
+        self.result["unconditional_support_cardinality_proved"] = True
+        self.result["signed_single_box_main_scale_proved"] = True
+        self.result["low_product_bv_error_bridge_proved"] = True
+        self.result["complete_low_product_payout_proved"] = True
+        self.result["low_product_payout_scope"] = (
+            "Complete canonical quotient/original rectangles; fixed delta,eta>0, "
+            "N^delta<=U, V>=1, 1<=R<=N, prime p>=N^eta, p*R<=Q within "
+            "the old sqrt(N)/log^b(N) BV range and 2*p<N. Precision fixes b "
+            "before N and cutoffs. Includes selected logarithmically many dyadic indices.")
+        self.result["support_count_scope"] = (
+            "Original actualSource only; fixed epsilon>0, prime p, M>=1, "
+            "epsilon*log N<=log H in actual dyadic integer rectangles. "
+            "Threshold uniform in p,V,M,H; no residual sparsity assertion.")
         self.result["audited_declaration_count"] = len(inventory)
         self.result["private_declaration_count"] = sum(row["private"] for row in inventory)
         self.result["theorem_count"] = len(re.findall(r"TYPEII_ENV_THEOREM (\S+) (\S+)", output))
@@ -535,8 +653,13 @@ class Verifier:
 
     def finish(self):
         if self.guards:
+            parsed_hashes = {}
+            current_sources, current_roots, _, _ = fresh_source_closure(
+                self.root, self.dependency_root, parsed_hashes)
             after = {"public_base": base_snapshot(self.public), "built_base": base_snapshot(self.base),
-                     "supplement": own_snapshot(self.root)}
+                     "supplement": own_snapshot(self.root),
+                     "fractional_dependency": selected_dependency_snapshot(self.dependency_root, current_sources)}
+            check_parsed_source_snapshot(current_sources, current_roots, parsed_hashes, after)
             self.result["source_sha256_after"], self.result["source_unchanged"] = after, after == self.guards
             if after != self.guards:
                 raise VerificationError("A guarded source/configuration changed during verification.")
@@ -550,6 +673,11 @@ class Verifier:
             after = {m: artifact_hashes(p) for m, p in self.compiled.items()}
             self.result["fresh_supplement_artifacts_sha256_after"] = after
             self.result["fresh_supplement_artifacts_unchanged"] = after == self.compiled_before
+            dependency_after = {m: value for m, value in after.items()
+                                if in_namespace(m, DEPENDENCY_OWNER)}
+            self.result["fresh_dependency_artifacts_sha256_after"] = dependency_after
+            self.result["fresh_dependency_artifacts_unchanged"] = dependency_after == {
+                m: value for m, value in self.compiled_before.items() if in_namespace(m, DEPENDENCY_OWNER)}
             if after != self.compiled_before:
                 raise VerificationError("Fresh supplementary artifacts changed during audit.")
         if hasattr(self, "lean") and hasattr(self, "lake"):
@@ -567,19 +695,33 @@ class Verifier:
         public = getattr(self, "public", None)
         repo = public.parent if public is not None else self.root.parents[2]
         prefix = self.root.relative_to(repo).as_posix()
+        source_hashes = {prefix+"/"+name: value for name, value in current.items()}
+        dependency_hashes = {}
+        if hasattr(self, "sources"):
+            dependency_prefix = self.dependency_root.relative_to(repo).as_posix()
+            dependency_hashes = {dependency_prefix+"/"+name: value for name, value in
+                                 selected_dependency_snapshot(self.dependency_root, self.sources).items()}
+            source_hashes.update(dependency_hashes)
         manifest = {
             "date": "2026-12-05", "module_count": self.result.get("module_count", len(own_sources(self.root))),
+            "dependency_module_count": self.result.get("dependency_module_count", len([
+                m for m in getattr(self, "sources", {}) if in_namespace(m, DEPENDENCY_OWNER)])),
             "scope": self.result["scope"],
             "source_bytes_preserved_from_verified_snapshot":
                 self.result["status"] == "passed" and self.result.get("source_unchanged") is True,
-            "source_sha256": {prefix+"/"+name: value for name, value in current.items()},
+            "source_sha256": source_hashes,
+            "dependency_source_sha256": dependency_hashes,
             "verifier_sha256": sha(self.root/"verify_typeii.py"),
             "lean_version": self.result.get("lean_version"),
             "mathlib_revision": self.result.get("mathlib_revision", MATHLIB),
             "compiled_base_source_bytes_match_this_repository":
                 self.result.get("base_source_comparison", {}).get("byte_for_byte_equal", False),
             "verification_report": "supplements/typeii-defects-20261205/verification/verification.json",
-            "unconditional_support_cardinality_proved": False,
+            "unconditional_support_cardinality_proved": self.result.get("unconditional_support_cardinality_proved", False),
+            "signed_single_box_main_scale_proved": self.result.get("signed_single_box_main_scale_proved", False),
+            "support_count_scope": self.result.get("support_count_scope"),
+            "complete_low_product_payout_proved": self.result.get("complete_low_product_payout_proved", False),
+            "low_product_payout_scope": self.result.get("low_product_payout_scope"),
             "reflected_core_budget_proved": False,
         }
         self.write_json(self.verification/"source_manifest.json", manifest)
@@ -607,7 +749,8 @@ def main(argv=None):
             verifier.result["guard_failure"] = verifier.portable(str(guard))
     finally:
         verifier.save()
-    keys = ["status", "scope", "supplement_source_recompiled", "native_base_freshness_verified",
+    keys = ["status", "scope", "module_count", "dependency_module_count",
+            "supplement_source_recompiled", "dependency_source_recompiled", "native_base_freshness_verified",
             "audited_declaration_count", "private_declaration_count", "dependency_axiom_union",
             "failure_reason", "guard_failure", "verification_log_directory"]
     print(json.dumps({k: verifier.result[k] for k in keys if k in verifier.result},

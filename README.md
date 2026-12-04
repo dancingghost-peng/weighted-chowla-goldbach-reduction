@@ -8,9 +8,9 @@ This repository contains the Lean formalization and verification materials for a
 
 ## Current research route: 2026-12-05
 
-The [current technical README](RESEARCH_README_20261205.md) states the precise conditional Goldbach theorem, the interfaces to the existing proof, and the subsequent Type II research. It distinguishes finite Lean results from analytic applications awaiting formal bridges. Retaining the exact Cauchy square defect recovers a single-box `O(N / log N)` research bound; the required explicit global signed budget remains open.
+The [current technical README](RESEARCH_README_20261205.md) states the precise conditional Goldbach theorem, the interfaces to the existing proof, and the subsequent Type II research. It distinguishes verified actual-source bridges from the remaining arithmetic estimates. Retaining the exact Cauchy square defect recovers a single-box `O(N / log N)` bound, now connected to the actual source in Lean; the required explicit global signed budget remains open.
 
-The [finite Type II supplement](supplements/typeii-defects-20261205/README.md) contains nine Lean modules for exact square defects, weighted projection, genuine truncated Mangoldt coefficients, product identities, complete rough-divisor aggregation, the actual signed finite sum and its exact low/high product split. Its main-scale implication retains the support-cardinality estimate as an explicit hypothesis. The [separate verification record](supplements/typeii-defects-20261205/verification/verification.json) covers this finite scope; it does not establish the open `0.0733998821` remainder target.
+The [actual Type II bridge supplement](supplements/typeii-defects-20261205/README.md) now contains 23 verified Lean modules. The actual one-root sieve discharges the support-count premise on fixed-positive-power integer rectangles; the original signed single-box main-scale bound and the complete canonical low-product payout, including its dyadic aggregation, are proved. The [separate verification](supplements/typeii-defects-20261205/verification/verification.json) audits all 432 owned declarations. The final signed reflected-core budget and the `0.0733998821` research target remain open.
 
 ## Fractional prime marking supplement: 2026-12-04
 
@@ -62,7 +62,7 @@ python scripts/audit.py --build-report audit/official_lake_build.json
 python scripts/check_readme.py
 ```
 
-For an external runtime, the build accepts `--lean-bin` and `--lake-bin`; the audit accepts `--bin` pointing to its executable directory. The build uses the unmodified native Lake CLI, rebuilds stale modules in dependency order, and ends with an aggregate build and rehashed freshness check. It covers the 430 baseline sources, including vendored sources and the separate audit module. The fractional-marking [verification script](supplements/fractional-marking-20261204/lean/verify_fractional.py) and the finite Type II [verification script](supplements/typeii-defects-20261205/lean/verify_typeii.py) build their respective supplements; follow each technical README.
+For an external runtime, the build accepts `--lean-bin` and `--lake-bin`; the audit accepts `--bin` pointing to its executable directory. The build uses the unmodified native Lake CLI, rebuilds stale modules in dependency order, and ends with an aggregate build and rehashed freshness check. It covers the 430 baseline sources, including vendored sources and the separate audit module. The fractional-marking [verification script](supplements/fractional-marking-20261204/lean/verify_fractional.py) and the actual Type II bridge [verification script](supplements/typeii-defects-20261205/lean/verify_typeii.py) build their respective supplements; follow each technical README.
 
 The [audit method](lean/docs/AuditMethod.md) checks every project-owned declaration in the elaborated environment, including private and generated declarations, prints full types, and inspects axiom dependencies with Lean's public API. Only `propext`, `Classical.choice` and `Quot.sound` are permitted. Dependency revisions, tracked-source cleanliness and unchanged source hashes are checked.
 

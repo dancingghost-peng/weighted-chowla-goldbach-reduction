@@ -1,0 +1,6 @@
+'GoldbachChowla.TypeIIDefects.lowProductSharedPrimeCoefficient_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.sum_outer_prime_correction_weight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

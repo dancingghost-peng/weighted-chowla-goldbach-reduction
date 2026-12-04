@@ -1,0 +1,10 @@
+'GoldbachChowla.TypeIIDefects.oneRootFiniteDenominator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.oneRootFiniteDenominator_remove_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.oneRootFiniteDenominator_log_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.oneRootFiniteDenominator_inv_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -31,7 +31,7 @@
   "published_branch": "main",
   "published_on": "2026-12-04",
   "published_source_commit": "ab3e4aac45c366c68bdd938706a9ee620e8cac9c",
-  "verification_scope": "Historical baseline lean/ project only: 430 modules at source commit ab3e4aac45c366c68bdd938706a9ee620e8cac9c. The 64-module fractional supplement and the 9-module finite Type II supplement are independently verified.",
+  "verification_scope": "Historical baseline lean/ project: 430 modules at source commit ab3e4aac45c366c68bdd938706a9ee620e8cac9c; the Fractional supplement and actual Type II bridges are verified separately.",
   "verification_counts_scope": "Historical baseline declaration audit; excludes supplemental modules.",
   "publication_status_scope": "Existing published_* fields describe the baseline publication. Git history identifies the supplemental publication revision.",
   "supplementary_verification": {
@@ -51,12 +51,13 @@
     },
     "typeii_defects_20261205": {
       "status": "passed",
-      "module_count": 9,
+      "module_count": 23,
+      "fresh_dependency_module_count": 11,
       "clean_build": true,
       "complete_owned_declaration_audit": true,
-      "audited_declarations": 160,
+      "audited_declarations": 432,
       "private_declarations": 0,
-      "theorems": 127,
+      "theorems": 368,
       "axiom_union": [
         "Classical.choice",
         "Quot.sound",
@@ -64,16 +65,30 @@
       ],
       "verification_record": "supplements/typeii-defects-20261205/verification/verification.json",
       "source_manifest": "supplements/typeii-defects-20261205/verification/source_manifest.json",
-      "unconditional_support_cardinality_proved": false,
-      "complete_reflected_core_formalized": false
+      "unconditional_support_cardinality_proved": true,
+      "support_count_scope": "Original actualSource only; fixed epsilon>0, prime p, M>=1, epsilon*log N<=log H in actual dyadic integer rectangles. Threshold uniform in p,V,M,H; no residual sparsity assertion.",
+      "canonical_low_product_payout_proved": true,
+      "low_product_payout_scope": "Complete canonical quotient/original rectangles; fixed delta,eta>0, N^delta<=U, V>=1, 1<=R<=N, prime p>=N^eta, p*R<=Q within the old sqrt(N)/log^b(N) BV range and 2*p<N. Precision fixes b before N and cutoffs. Includes selected logarithmically many dyadic indices.",
+      "complete_reflected_core_formalized": false,
+      "historical_finite_release": {
+        "source_commit": "23973ddc4dcc665535abce96b3c2539afe4231be",
+        "verification_record": "supplements/typeii-defects-20261205/verification/20261204T184620Z-762a552a2a/result.json",
+        "modules": 9,
+        "declarations": 160,
+        "theorems": 127
+      }
     }
   },
   "research_update": {
     "date": "2026-12-05",
     "readme": "RESEARCH_README_20261205.md",
-    "new_typeii_formalization_status": "finite_modules_verified",
+    "new_typeii_formalization_status": "actual_support_and_low_product_bridges_verified",
     "new_analytic_applications_fully_formalized": false,
     "complete_reflected_core_proved": false,
-    "finite_supplement_readme": "supplements/typeii-defects-20261205/README.md"
+    "finite_supplement_readme": "supplements/typeii-defects-20261205/README.md",
+    "actual_support_bridge_formalized": true,
+    "canonical_low_product_bridge_formalized": true,
+    "dyadic_low_product_bridge_formalized": true,
+    "new_analytic_applications_note": "Support and canonical low-product bridges are verified; optional model cancellation and later source-BV price notes are separate."
   }
 }

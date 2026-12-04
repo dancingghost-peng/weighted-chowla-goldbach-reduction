@@ -1,0 +1,25 @@
+'GoldbachChowla.TypeIIDefects.lowProduct_inv_totient_row_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.lowProduct_actual_center_row_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.lowProduct_actual_center_row_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.sum_outer_prime_main_weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.sum_outer_prime_correction_weight_power_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.eventually_log_pow_le_fixed_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualLowProgressionCenterSum_abs_le_arithmetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualLowProgressionCenterSum_log_precision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualLowCompleteQuotientBox_log_precision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+'GoldbachChowla.PublicSupplement.Fractional.sieveLevel_uniform_log_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.PublicSupplement.Fractional.sieveLevel_error_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

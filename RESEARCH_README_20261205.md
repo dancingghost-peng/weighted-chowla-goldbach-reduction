@@ -2,7 +2,7 @@
 
 Date: **2026-12-05** (Asia/Shanghai).
 
-This note summarizes the published formal result and the subsequent research on the remaining reflected correlation. It distinguishes finite Lean theorems from mathematical derivations whose analytic formal integration remains incomplete. It does not assert an unconditional proof of the binary Goldbach conjecture.
+This note summarizes the published formal result and the subsequent research on the remaining reflected correlation. It distinguishes verified actual-source bridges from the remaining arithmetic proof obligations. It does not assert an unconditional proof of the binary Goldbach conjecture.
 
 ## What condition implies Goldbach?
 
@@ -93,7 +93,7 @@ b_V(v)=\sum_{\substack{e\mid v\\e>V}}\Lambda(e).
 
 Here \(d,v\) are integer variables in an exact identity. They must not be given new primality, squarefreeness or mutual-coprimality conditions. The full identity restores the original prime selector.
 
-The new research derivations are as follows. The [finite Type II supplement](supplements/typeii-defects-20261205/README.md) formalizes the finite identities and actual-source interfaces; the analytic applications are distinguished below.
+The [actual Type II bridge supplement](supplements/typeii-defects-20261205/README.md) formalizes the finite identities, original-source support count, signed single-box bound and complete canonical low-product payout described below. The final mixed signed budget remains a separate obligation.
 
 ### 1. A genuine Type II low-product region
 
@@ -110,7 +110,7 @@ For each prescribed logarithmic precision \(A\), choose a fixed sufficiently lar
 de\le\frac{\sqrt N}{2P(\log N)^B}
 \]
 
-can be paid using the original source BV theorem and the coprime coefficient cancellation, after retaining the actual finite center and all shared-prime corrections. This is a research-level analytic derivation at present; this README does not claim that the complete new analytic application has already been checked by Lean.
+can be paid using the original source BV theorem and the coprime coefficient cancellation, after retaining the actual finite center and all shared-prime corrections. The new Lean bridge proves the corresponding complete canonical low-product payout under explicit fixed-power cutoff and BV-range conditions. Its dyadic family theorem includes the logarithmic block count. The precision chooses the modulus loss before the target and moving cutoffs.
 
 The central block \(p\asymp N^{.46}\), \(d,v\asymp N^{.27}\) remains outside this region. After removing the strip, the exact coefficient is
 
@@ -155,13 +155,13 @@ retains information discarded by a coarse Cauchy estimate. For
 a_{p,d,v}=\frac{b_{V_P}(v)}{\log(dv)}F_N(N-pdv),
 \]
 
-the source's rough support controls the nonzero matrix entries. Support-zero pairs give an explicit part of the nonnegative square defect. The research derivation therefore gives a **single central-box** bound
+the source's rough support controls the nonzero matrix entries. Support-zero pairs give an explicit part of the nonnegative square defect. The actual support-count bridge now proves, on a **single fixed-positive-power integer box with fixed `PMH <= K*N`**, the bound
 
 \[
-|T|\ll_{g,\varepsilon}\frac{N}{\log N}.
+|T|\ll_{g,\varepsilon,K}\frac{N}{\log N}.
 \]
 
-This corrects the earlier, weaker \(N/\sqrt{\log N}\) Frobenius estimate. The implied constant is not the required small budget constant, and the estimate does not automatically pay the sum of every remaining box. The finite identities and actual signed interfaces are supplied separately; their main-scale theorem takes the support-count estimate as an explicit argument. The analytic support-count application must not be inferred from those identities alone.
+This corrects the earlier, weaker \(N/\sqrt{\log N}\) Frobenius estimate. The implied constant is not the required small budget constant, and the estimate does not automatically pay the sum of every remaining box. The original generic finite theorem still accepts a support estimate for arbitrary finite sets. The new specialized theorem `actualTypeIISupport_uniform_card` proves that estimate for the actual fixed-power integer rectangles; `actualSignedTypeIIBox_uniform_main_scale` assembles the original signed sum. These are actual-source terminals, not an inference from the finite identities alone. Residuals are treated only after separately bounding the model.
 
 ### 4. Complete rough-quotient aggregation
 
@@ -196,8 +196,9 @@ In particular, none of the following alone proves the missing bound: a positive 
 | --- | --- |
 | Original 430-module reduction | Published build and declaration-audit evidence |
 | Fractional-marking supplement | Published separate 64-module verification |
-| New weighted projection, square-defect and finite Type II interfaces | Verified: 9 freshly rebuilt modules, all 160 owned declarations audited, including 127 theorems |
-| New analytic low-product and single-box applications | Research derivations; full formal coverage not claimed |
+| Actual Type II support, finite identities and canonical low-product bridges | Verified: 23 freshly rebuilt modules; 432 owned declarations, including 368 theorems |
+| Original-source support and signed single-box bound; canonical low-product and dyadic payout | Proved in Lean under the stated fixed-power and BV-range geometry |
+| Optional local-model analytic cancellation and later nonnegative-source price improvements | Separate applications; full formal coverage not claimed |
 | Complete reflected-core budget and the working remainder target | Open |
 
 GPT and Claude contributed substantially to the mathematical development. Such contributions are distinguished from Lean compilation, axiom auditing and the remaining arithmetic proof obligations.

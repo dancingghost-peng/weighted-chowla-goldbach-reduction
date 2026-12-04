@@ -1,10 +1,14 @@
 # Binary Goldbach via a One-Sided Weighted Chowla Bound
 
-Updated: **2026-12-04**.
+Updated: **2026-12-05**.
 
 This repository contains the Lean formalization and verification materials for a conditional reduction of binary Goldbach to an explicit one-sided weighted reflected-correlation budget. Ordinary distribution, arithmetic mass and tail estimates are supplied internally by proved theorems. The reflected-core budget remains the stated open hypothesis.
 
 **Baseline verification: passed.** The original 430-module `lean/` project, including 46,047 public theorems and 47,566 owned declarations, retains its source-build, freshness and complete declaration-audit evidence. The new supplement is checked separately; the baseline audit does not cover its additional sources. See the [release verification](RELEASE_VERIFICATION.md).
+
+## Current research route: 2026-12-05
+
+The [current technical README](RESEARCH_README_20261205.md) states the precise conditional Goldbach theorem, the interfaces to the existing proof, and the subsequent Type II research. It distinguishes published Lean results from new analytic derivations and formalization in progress. Retaining the exact Cauchy square defect recovers a single-box `O(N / log N)` research bound; the required explicit global signed budget remains open.
 
 ## Fractional prime marking supplement: 2026-12-04
 

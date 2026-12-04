@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-05",
   "repository_name": "weighted-chowla-goldbach-reduction",
   "repository_url": "https://github.com/dancingghost-peng/weighted-chowla-goldbach-reduction",
   "publication_scope": "Lean code, supporting documentation and verification evidence; reviewed manuscript sources are not distributed.",
@@ -49,5 +49,12 @@
       "source_manifest": "supplements/fractional-marking-20261204/verification/source_manifest.json",
       "complete_reflected_core_formalized": false
     }
+  },
+  "research_update": {
+    "date": "2026-12-05",
+    "readme": "RESEARCH_README_20261205.md",
+    "new_typeii_formalization_status": "in_progress",
+    "new_analytic_applications_fully_formalized": false,
+    "complete_reflected_core_proved": false
   }
 }

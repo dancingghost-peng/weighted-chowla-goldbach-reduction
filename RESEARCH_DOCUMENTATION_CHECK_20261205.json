@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "date": "2026-12-05",
+  "scope": "English research documentation and local links only; no new Lean verification is asserted",
+  "documents": [
+    "README.md",
+    "RESEARCH_README_20261205.md"
+  ],
+  "checked_local_links": 20,
+  "issues": []
+}

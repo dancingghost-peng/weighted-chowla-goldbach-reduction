@@ -1,0 +1,15 @@
+{
+  "supplement_file": "Fractional/IntervalMod.lean",
+  "attribution": "Unchanged pinned Mathlib source, with the original copyright and Apache 2.0 license.",
+  "upstream_relative_path": "Mathlib/Data/Int/CardIntervalMod.lean",
+  "mathlib_git_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "upstream_url": "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Int/CardIntervalMod.lean",
+  "source_sha256": "d0f1fe6f4603ec82dfc786bff6bed1cd9ef88d423fba0d50c5dec357bdbaf535",
+  "license": "Apache License, Version 2.0",
+  "license_file": "Fractional/IntervalMod.mathlib-LICENSE",
+  "copyright": "Copyright (c) 2024 Jeremy Tan. All rights reserved.",
+  "authors": [
+    "Jeremy Tan"
+  ],
+  "reason_for_copy": "This pinned Mathlib module has no cached olean locally. Compiling the exact source under Fractional avoids a partial Mathlib namespace overlay shadowing cached modules."
+}

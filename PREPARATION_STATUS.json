@@ -30,5 +30,24 @@
   "publication_verified": true,
   "published_branch": "main",
   "published_on": "2026-12-04",
-  "published_source_commit": "ab3e4aac45c366c68bdd938706a9ee620e8cac9c"
+  "published_source_commit": "ab3e4aac45c366c68bdd938706a9ee620e8cac9c",
+  "verification_scope": "Historical baseline lean/ project only: 430 modules at source commit ab3e4aac45c366c68bdd938706a9ee620e8cac9c. The 64-module supplement is independently verified.",
+  "verification_counts_scope": "Historical baseline declaration audit; excludes supplemental modules.",
+  "publication_status_scope": "Existing published_* fields describe the baseline publication. Git history identifies the supplemental publication revision.",
+  "supplementary_verification": {
+    "fractional_marking_20261204": {
+      "status": "passed",
+      "module_count": 64,
+      "clean_build": true,
+      "printed_declarations": 176,
+      "axiom_union": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verification_record": "supplements/fractional-marking-20261204/verification/verification.json",
+      "source_manifest": "supplements/fractional-marking-20261204/verification/source_manifest.json",
+      "complete_reflected_core_formalized": false
+    }
+  }
 }

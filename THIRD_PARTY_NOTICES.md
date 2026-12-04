@@ -25,7 +25,7 @@ The [independent build record](lean/third_party/BombieriVinogradov/BUILD_VERIFIC
 and [terminal output](lean/third_party/BombieriVinogradov/terminal.log)
 record the successful 41-module compatibility check and the terminal
 theorem's three standard foundational axioms. This independent check does
-not establish estimates for the explicit weighted source by itself. Historical integration flags describe that independent check's original snapshot. The current actual-source integration is documented in the [full manuscript alignment](lean/docs/FULL_MANUSCRIPT_ALIGNMENT.md) and [whole-project audit](lean/audit/audit_result.json).
+not establish estimates for the explicit weighted source by itself. Historical integration flags describe that independent check's original snapshot. The current actual-source integration is documented in the [full manuscript alignment](lean/docs/FULL_MANUSCRIPT_ALIGNMENT.md) and [baseline declaration audit](lean/audit/audit_result.json).
 
 The elementary prime Mertens proofs and the parameter-free reciprocal-prime
 window proof in four modules, from
@@ -37,6 +37,18 @@ needed for the pinned Mathlib are recorded in
 [`PrimeMertens/PROVENANCE.json`](lean/third_party/PrimeMertens/PROVENANCE.json).
 No unverified upstream commit is asserted for that archive.
 Its [Apache License 2.0](lean/third_party/PrimeMertens/LICENSE) is retained.
-The [current whole-project audit](lean/audit/audit_result.json) includes
+The [baseline declaration audit](lean/audit/audit_result.json) includes
 these modules under Lean 4.35. The frozen Bombieri–Vinogradov
 vendor sources were not modified for this adaptation.
+
+## Fractional marking: integer interval residue counts
+
+The supplement retains Jeremy Tan's 2024 Mathlib source
+[`IntervalMod.lean`](supplements/fractional-marking-20261204/lean/Fractional/IntervalMod.lean)
+byte for byte from `Mathlib/Data/Int/CardIntervalMod.lean`, at Mathlib commit
+`56a005855ea17e0b0958f73ec801ae140b0a1679`.
+Its [provenance record](supplements/fractional-marking-20261204/lean/Fractional/IntervalMod.provenance.json)
+includes the upstream URL and source hash. The original copyright header and
+the full [Apache License 2.0](supplements/fractional-marking-20261204/lean/Fractional/IntervalMod.mathlib-LICENSE)
+are retained. This unchanged upstream source is compiled under a separate
+module path to reuse the pinned library without modifying its cached files.

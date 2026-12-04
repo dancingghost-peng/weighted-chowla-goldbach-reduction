@@ -2,7 +2,7 @@
 
 Updated: **2026-12-04**.
 
-The native Lean 4.35.0 Lake build, rehashed artifact freshness check and complete checked-environment declaration audit passed for this code snapshot. Every source hash in the [full audit](lean/audit/audit_result.json) matches a file distributed here. The [native build report](lean/audit/official_lake_build.json) covers all 430 project and vendored modules.
+The native Lean 4.35.0 Lake build, rehashed artifact freshness check and complete checked-environment declaration audit passed for the original baseline `lean/` project. Every source hash in the [full audit](lean/audit/audit_result.json) matches a file distributed here. The [native build report](lean/audit/official_lake_build.json) covers its 430 project and vendored modules. The counts in the following table refer to that baseline, rather than the subsequently added supplement.
 
 | Checked scope | Count |
 | --- | ---: |
@@ -21,8 +21,14 @@ The final declarations use one fixed proportional dyadic interior shell, actual 
 
 The complete reflected-core budget remains an explicit open hypothesis. These are conditional Goldbach reductions.
 
+## Supplemental verification: fractional prime marking
+
+The [December 4 technical README](supplements/fractional-marking-20261204/README.md) explains the method and the local arithmetic result. Its [separate verification record](supplements/fractional-marking-20261204/verification/verification.json) covers 64 supplemental Lean modules, including the actual-cost terminal theorems with the fixed coefficient `0.0998957933` and the exact certificate plus arbitrary positive epsilon. The kernel recomputes the 4096-cell rational certificate.
+
+This supplementary check is a source compilation, artifact/dependency freshness check, forbidden-placeholder scan, and transitive axiom check for the printed declarations. It is distinct from the baseline's complete inventory of every owned declaration. Its allowed axiom set is also `propext`, `Classical.choice` and `Quot.sound`. No combined whole-repository declaration count is inferred from these two different audits. The supplemental verifier builds all 64 modules from a separate output directory and preserves Lean 4.35 module sidecars.
+
 **GPT and Claude carried out a substantial part of the mathematical derivations in this paper.** This contribution concerns the mathematical development and is acknowledged separately from the formal verification evidence.
 
 Published evidence has undergone only transparent presentation changes: host-specific locations were replaced by repository-relative paths or standard executable names, and unpublished-manuscript file inventories were omitted. Mathematical source bytes, source hashes, module/declaration inventories, theorem results and pass/fail values are preserved. Hashes of normalized logs and their containing reports were recomputed. [PUBLIC_EXPORT.json](PUBLIC_EXPORT.json) records both original and published digests for transformed evidence, without host locations.
 
-The [README check](lean/audit/readme_review.json) and [public reference check](PUBLIC_REFERENCE_CHECK.json) verify repository-contained references. The [file manifest](FILES_SHA256.json) binds every distributed file except itself. Git attributes preserve exact bytes. [Third-party notices](THIRD_PARTY_NOTICES.md) retain upstream URLs and licenses. Lean, Lake and locked dependencies are standard reproducibility requirements; their build caches and installed runtimes are not bundled.
+The [baseline README check](lean/audit/readme_review.json) retains its original snapshot. The [current documentation check](supplements/fractional-marking-20261204/verification/documentation_check.json) and [public reference check](PUBLIC_REFERENCE_CHECK.json) verify the updated English documentation and repository-contained references. The [file manifest](FILES_SHA256.json) binds every distributed file except itself. Git attributes preserve exact bytes. [Third-party notices](THIRD_PARTY_NOTICES.md) retain upstream URLs and licenses. Lean, Lake and locked dependencies are standard reproducibility requirements; their build caches and installed runtimes are not bundled.

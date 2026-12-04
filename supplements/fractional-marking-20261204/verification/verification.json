@@ -1,0 +1,3180 @@
+{
+  "checked_utc": "2026-12-04T14:54:21.796505+00:00",
+  "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "status": "passed",
+  "module_count": 64,
+  "requested_module_count": 64,
+  "modules": [
+    {
+      "module": "Marking",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:39:16.579528+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/Marking.olean",
+        "Fractional/Marking.lean"
+      ],
+      "elapsed_seconds": 32.06200000003446,
+      "source_sha256": "f431b80b3e6399d51c0e924b1d66482307bb2db1070acf6e6397acd4ec90d085",
+      "olean_sha256": "a0d3287c737a6ff229e77948acec047621a82613689665d8ceb0fd5bce19e8cc",
+      "artifact_sha256": {
+        "olean": "a0d3287c737a6ff229e77948acec047621a82613689665d8ceb0fd5bce19e8cc"
+      },
+      "import_olean_sha256": {},
+      "import_artifacts_sha256": {
+        "Mathlib.Basic.Real.Basic": {
+          "olean": "f366e79ea30b1e4b2b34e9f057fe4d2bd7cd72e3fc05ce50267ea1738c5c2073",
+          "olean.server": "6b5326e5148b55f0087f8d5fec3304436959a31034b29493cc11f8d313bb95e8",
+          "olean.private": "ef57e0d306ce70ef81512dd431f58b9cf1a9c89a3fe6642ed46f73261d1dda12",
+          "ir": "5cc379c7fc0154f8f402fa62c1d8805b0eeb335ed33bea1a2e8dd625adfcb96f",
+          "ir.sig": "d287c4c6de70e0a8984c4e2c09e7af777435eb170f0438ced6c6a45d7de959d3"
+        },
+        "Mathlib.Tactic.Linarith": {
+          "olean": "ff06a7dd7e1dad7f0b361e2d9a3ed46d9444c1be90cd656130cc8e41db0fdadb",
+          "olean.server": "42d3ee9b5c551c586c25f9f935814a6dddf0877b59606c78da13abf15fcee511",
+          "olean.private": "56a68d487fbce18c05ab717ff6ae5e7a48a1de040ff56b87af030de973b7bb86",
+          "ir": "6d164d6205d36c7528b697daef497ecfce957ce3d999c3955e436481f4c9f56d",
+          "ir.sig": "5c2fd4abe5b4baf0d08a2188ad41eb931abc5a96869355fa8c92f359ace6cd68"
+        },
+        "Mathlib.Tactic.NormNum": {
+          "olean": "237296d90fb725e34c25c0d55c847e088390519130318c09a73fd7cda6ca5120",
+          "olean.server": "db7f80de9966033f8317f6301242f97a8f275fb11a5209cb5b917b6baf735f7d",
+          "olean.private": "786c50b1b1098b5a1aa13aa7488116ade5bc7aaec625dba7cd7414ecc0ee7c6d",
+          "ir": "b4ff6366f53938ad5dcb7d573fa268f8de64c658e87301af371145bb652a6f63",
+          "ir.sig": "1af04cca5a39fcbbb0ded0fe70a0d0fe18444d9b530cddcb908f8439c3f735f3"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.hingeWeight_three_cover' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.simple_hinge_three_cover' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.tight_hinge_three_cover' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 3
+    },
+    {
+      "module": "ActualCost",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:40:09.679000+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ActualCost.olean",
+        "Fractional/ActualCost.lean"
+      ],
+      "elapsed_seconds": 53.09400000004098,
+      "source_sha256": "e4f90cf9fa03f00b6b13e67fc27c08714ec8486f42d2be567b836c0b4808d32c",
+      "olean_sha256": "4fef8264160a06613c05f339634e4a50dc74ead13f3d4a0e34743adc670030ee",
+      "artifact_sha256": {
+        "olean": "4fef8264160a06613c05f339634e4a50dc74ead13f3d4a0e34743adc670030ee"
+      },
+      "import_olean_sha256": {
+        "Marking": "a0d3287c737a6ff229e77948acec047621a82613689665d8ceb0fd5bce19e8cc"
+      },
+      "import_artifacts_sha256": {
+        "GoldbachChowla.Basic.Parameters": {
+          "olean": "61a3ae9fd23683ecffeb0d99ed40abaa26ddc647fbf83333831627d2b5197796"
+        },
+        "Mathlib.Tactic": {
+          "olean": "589150e06f904bce5b615763147d60460598bee3ed3c5307ea6f7217d1944ce2",
+          "olean.server": "63861f1d3feac8f000cdf5440c0c41a2feecf535bd699e10cc6ab010497629f6",
+          "olean.private": "7a583cf2dcb428edc2a2feef8e1255f28ffd1a1eeb962a8fb839220b9863bfae",
+          "ir": "d2acca549ca6ac52892c11fc6bd81d362afd993c56a8f0e54f42e150958d11e4",
+          "ir.sig": "b4749cc1cf17ff3865786028c842f042afaacee0923d6825cf1645a9538003a5"
+        },
+        "Fractional.Marking": {
+          "olean": "a0d3287c737a6ff229e77948acec047621a82613689665d8ceb0fd5bce19e8cc"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.actual_prime_triple_marking_cover' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "ActualMarking",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:41:01.112601+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ActualMarking.olean",
+        "Fractional/ActualMarking.lean"
+      ],
+      "elapsed_seconds": 51.40599999995902,
+      "source_sha256": "488b1eb5e4c9c7660e584b18b58be7b1427de29465fb64bf0a1e6e868be785ba",
+      "olean_sha256": "33a320a9f978d1fd69eb585ec5a2b22dc4f8ea426894c5d7cb166b9acb2ca7d1",
+      "artifact_sha256": {
+        "olean": "33a320a9f978d1fd69eb585ec5a2b22dc4f8ea426894c5d7cb166b9acb2ca7d1"
+      },
+      "import_olean_sha256": {
+        "ActualCost": "4fef8264160a06613c05f339634e4a50dc74ead13f3d4a0e34743adc670030ee"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ActualCost": {
+          "olean": "4fef8264160a06613c05f339634e4a50dc74ead13f3d4a0e34743adc670030ee"
+        },
+        "Mathlib.Data.Nat.PrimeFin": {
+          "olean": "fca6badc0dab6896e7e0cef36d430f330be8e65ea7be10236aa5d5e53dfe5a61",
+          "olean.server": "98d9232d6205255314b96b8e90f9f25bd3c6d64907c9c2620ca2c282a105ada8",
+          "olean.private": "42fafae168942fc4b9a5af1d2e87a92c4e0fd7677e5bb922f2492a04d5fdc870",
+          "ir": "f1890cbaeb883de0e97fe198bfd5f3b14664fef181ac8bd957f4e2b64efb605c",
+          "ir.sig": "61b839ed43f10d1dbd49ce2ab139478aacf4528aecd01e4790f344190c795d48"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/ActualMarking.lean:25:8: warning: This simp argument is unused:\n  or_assoc\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'GoldbachChowla.PublicSupplement.Fractional.actualTripleCost_le_marked_sum' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "ActualFibers",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:41:51.895443+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ActualFibers.olean",
+        "Fractional/ActualFibers.lean"
+      ],
+      "elapsed_seconds": 50.76599999994505,
+      "source_sha256": "43278c1051ecc867c7aad6fac6548685b0973d5324de029e8fa2b4454fe789a4",
+      "olean_sha256": "74210ca98b66dff1c980fbcd0aee1e3ef2aeb3e0b4e3234d37dcb31a93df0f21",
+      "artifact_sha256": {
+        "olean": "74210ca98b66dff1c980fbcd0aee1e3ef2aeb3e0b4e3234d37dcb31a93df0f21"
+      },
+      "import_olean_sha256": {
+        "ActualMarking": "33a320a9f978d1fd69eb585ec5a2b22dc4f8ea426894c5d7cb166b9acb2ca7d1"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ActualMarking": {
+          "olean": "33a320a9f978d1fd69eb585ec5a2b22dc4f8ea426894c5d7cb166b9acb2ca7d1"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.actualMarkedSum_eq_weighted_fibers' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.actualTripleCost_le_weighted_fibers' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "ActualFiberSupport",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:42:42.044773+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ActualFiberSupport.olean",
+        "Fractional/ActualFiberSupport.lean"
+      ],
+      "elapsed_seconds": 50.14100000006147,
+      "source_sha256": "8c1c27e672934dabe61379d96fd023033afdc0682a254d556bb44bf01afaa5cb",
+      "olean_sha256": "56670e5a6be83f4c8e45d92a7a8fa684932c90a52da917755595237c615850ff",
+      "artifact_sha256": {
+        "olean": "56670e5a6be83f4c8e45d92a7a8fa684932c90a52da917755595237c615850ff"
+      },
+      "import_olean_sha256": {
+        "ActualFibers": "74210ca98b66dff1c980fbcd0aee1e3ef2aeb3e0b4e3234d37dcb31a93df0f21"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ActualFibers": {
+          "olean": "74210ca98b66dff1c980fbcd0aee1e3ef2aeb3e0b4e3234d37dcb31a93df0f21"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.actualFiber_primes_admissible' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.actualFiber_rough_lower' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "ActualAffineParameters",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:43:34.414120+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ActualAffineParameters.olean",
+        "Fractional/ActualAffineParameters.lean"
+      ],
+      "elapsed_seconds": 52.35900000005495,
+      "source_sha256": "88a04717bb62fb444dc23a53ba38a3cedfc731aa166471a83347e1040f6b9a77",
+      "olean_sha256": "bb0798f8af035c093e3a95613899a0fa881bab906323cc72e7a205f6df27b10c",
+      "artifact_sha256": {
+        "olean": "bb0798f8af035c093e3a95613899a0fa881bab906323cc72e7a205f6df27b10c"
+      },
+      "import_olean_sha256": {
+        "ActualFiberSupport": "56670e5a6be83f4c8e45d92a7a8fa684932c90a52da917755595237c615850ff"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ActualFiberSupport": {
+          "olean": "56670e5a6be83f4c8e45d92a7a8fa684932c90a52da917755595237c615850ff"
+        },
+        "Mathlib.RingTheory.Coprime.Lemmas": {
+          "olean": "275281d5fb7392439227108e55df2f8f90cec4ffb4382162764165089cabb41a",
+          "olean.server": "44ff5f4eff650905ce8e3d4a8a21fb6f99a3c70cd7e5e48377f02ad74b141f24",
+          "olean.private": "dd4b168d932e3f461d0bee45253958e928bfd831f5e70b7a4a170e6196058160",
+          "ir": "aa6c5edc37ab66086e87218bfdc1ce6e76f958f761056bf16f9c9768da6ec923",
+          "ir.sig": "26deedd73caccfb94456b51e0f6d80c55903959fdfab15ab5919f64b5b52ef81"
+        },
+        "Mathlib.Data.Int.GCD": {
+          "olean": "7ffa5b37bfd1eaae7297b4b85215f9184869fb830e683963009fdcb6787454a3",
+          "olean.server": "82dcd47cfa9dd20ccb4ec95b842725e1a0b1346d7603c7daa9ca9bdc60a5f6b2",
+          "olean.private": "bb1294c72272d2649b4a3257c03648f8aa135d91a830ea388132cc2ef08d70ac",
+          "ir": "6430e07ef778f660748ea45e6a473a9993f52058eddebf225d69b4f1759f6e71",
+          "ir.sig": "9f5a7384c8e5df02823ee441c6f9af63d6c861876f99d6956a918b1b4df544a1"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/ActualAffineParameters.lean:72:5: warning: Variable name `hN` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hN\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n",
+      "stderr": "",
+      "printed_declarations": 0
+    },
+    {
+      "module": "Kernel",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:39:40.532003+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/Kernel.olean",
+        "Fractional/Kernel.lean"
+      ],
+      "elapsed_seconds": 56.03099999995902,
+      "source_sha256": "dbca4687fc35d66fd49b013f03970a223029145e05ae9f691fa0c5b355866dbf",
+      "olean_sha256": "6253de427a79db3674c91f883b40c4fdc173c4eb8ea7015f2cfd9da47652914d",
+      "artifact_sha256": {
+        "olean": "6253de427a79db3674c91f883b40c4fdc173c4eb8ea7015f2cfd9da47652914d"
+      },
+      "import_olean_sha256": {},
+      "import_artifacts_sha256": {
+        "Mathlib.Tactic": {
+          "olean": "589150e06f904bce5b615763147d60460598bee3ed3c5307ea6f7217d1944ce2",
+          "olean.server": "63861f1d3feac8f000cdf5440c0c41a2feecf535bd699e10cc6ab010497629f6",
+          "olean.private": "7a583cf2dcb428edc2a2feef8e1255f28ffd1a1eeb962a8fb839220b9863bfae",
+          "ir": "d2acca549ca6ac52892c11fc6bd81d362afd993c56a8f0e54f42e150958d11e4",
+          "ir.sig": "b4749cc1cf17ff3865786028c842f042afaacee0923d6825cf1645a9538003a5"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/Kernel.lean:38:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/Kernel.lean:38:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nFractional/Kernel.lean:53:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/Kernel.lean:53:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nFractional/Kernel.lean:95:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/Kernel.lean:95:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'GoldbachChowla.PublicSupplement.Fractional.kernel_rectangle_chord' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "ChordIntegral",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:40:36.210081+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ChordIntegral.olean",
+        "Fractional/ChordIntegral.lean"
+      ],
+      "elapsed_seconds": 55.65599999995902,
+      "source_sha256": "e803049056cf91b75f9154ff07f8eb56f5f03a2191a9ed1510a8892a816f4010",
+      "olean_sha256": "e9bd2161e1be4d71a0caf23a70a06e7ce25d76f91289e2cb5e7d037bb986d9ad",
+      "artifact_sha256": {
+        "olean": "e9bd2161e1be4d71a0caf23a70a06e7ce25d76f91289e2cb5e7d037bb986d9ad"
+      },
+      "import_olean_sha256": {
+        "Kernel": "6253de427a79db3674c91f883b40c4fdc173c4eb8ea7015f2cfd9da47652914d"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.Kernel": {
+          "olean": "6253de427a79db3674c91f883b40c4fdc173c4eb8ea7015f2cfd9da47652914d"
+        },
+        "Mathlib.Analysis.SpecialFunctions.Integrals.Basic": {
+          "olean": "3a0a7fca3e11f2875911839fe6cea2f07314f6d5be6e35f7cc865812cbad85c7",
+          "olean.server": "5f1cff34b9e8a09942b22c78fbd98446ac81843c3e314f358bf195780a6e241d",
+          "olean.private": "6b69e3b73a3b9e1b74a0c901a0166dce2a12e831cbc0a4124056029dd4b59359",
+          "ir": "f4c15d508f24d1d577b49ca4fdd199e4ae2cc0479c297488b0fbef83a1f45083",
+          "ir.sig": "3306913c56a41cb0c8db360abab40e568b53832ea377051430f445d5e32fba2b"
+        },
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus": {
+          "olean": "cb82ad2e4a2ce93abc3eb16b9fc17c6e80d6018cd81c1fe69683b17339115ff0",
+          "olean.server": "402beb46b8c427253dfb998c07ac1386b2e0fc53a0a599540ee1d4e86eb563ac",
+          "olean.private": "032e7e262b1b1e27228b0cff8c512c3ab2d27f25bdbd635f909fda2e7112aaaf",
+          "ir": "f5c4ceb9166dbae55f58b4e94c28acb79d019bf1979afa9257c66e5c725f4bbf",
+          "ir.sig": "ac373c890845e3c3fc33b49688be02df75230b2b4af997af87d67f05e73fee00"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/ChordIntegral.lean:49:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/ChordIntegral.lean:49:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'GoldbachChowla.PublicSupplement.Fractional.integral_weighted_rectangle_chord' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "ConstantData",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:39:15.561073+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ConstantData.olean",
+        "Fractional/ConstantData.lean"
+      ],
+      "elapsed_seconds": 31.04700000002049,
+      "source_sha256": "186c47e87cab991b400e18d4254997fed4575fa0438ab55f4887bca60bd453cb",
+      "olean_sha256": "a42c43b968bd2904890af1ce0119c1f1cc93533c7a3ea88d5451c4cb4aa87a8d",
+      "artifact_sha256": {
+        "olean": "a42c43b968bd2904890af1ce0119c1f1cc93533c7a3ea88d5451c4cb4aa87a8d"
+      },
+      "import_olean_sha256": {},
+      "import_artifacts_sha256": {
+        "Mathlib.Data.Rat.Defs": {
+          "olean": "0647676582073d642891af0cc166ad532299e10046e394297f9dad8c8f6256a2",
+          "olean.server": "c37268d4f1b59d98b63080c2c45d585ead7c35e95c725afbfed57f6d26cbdd74",
+          "olean.private": "1694d134536673babd40b135e20a3917da801d7f76bb5e8d86ea468cb0963375",
+          "ir": "3e7789d62c918a84abbf7db475760d65507dd93edc10c71b8b5eb3f01e0dc814",
+          "ir.sig": "e37c3451f869f29e70ed6d5b147287ef0b456550c6ac97869c0fb7cd6b702e60"
+        },
+        "Mathlib.Tactic.NormNum": {
+          "olean": "237296d90fb725e34c25c0d55c847e088390519130318c09a73fd7cda6ca5120",
+          "olean.server": "db7f80de9966033f8317f6301242f97a8f275fb11a5209cb5b917b6baf735f7d",
+          "olean.private": "786c50b1b1098b5a1aa13aa7488116ade5bc7aaec625dba7cd7414ecc0ee7c6d",
+          "ir": "b4ff6366f53938ad5dcb7d573fa268f8de64c658e87301af371145bb652a6f63",
+          "ir.sig": "1af04cca5a39fcbbb0ded0fe70a0d0fe18444d9b530cddcb908f8439c3f735f3"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.scale_factor_exact' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.certifiedUpper_lt' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "ConstantRows00",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:39:44.295351+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ConstantRows00.olean",
+        "Fractional/ConstantRows00.lean"
+      ],
+      "elapsed_seconds": 28.719000000040978,
+      "source_sha256": "fad3356e302e347d22148e182d8253260cde29b7ab3be9ae514562b622928a80",
+      "olean_sha256": "17aa37c3637868cbe3cff74e231808898ce57ccd1ecb41d61725ee5e46d6bf99",
+      "artifact_sha256": {
+        "olean": "17aa37c3637868cbe3cff74e231808898ce57ccd1ecb41d61725ee5e46d6bf99"
+      },
+      "import_olean_sha256": {
+        "ConstantData": "a42c43b968bd2904890af1ce0119c1f1cc93533c7a3ea88d5451c4cb4aa87a8d"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ConstantData": {
+          "olean": "a42c43b968bd2904890af1ce0119c1f1cc93533c7a3ea88d5451c4cb4aa87a8d"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.rowCharge_00' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_01' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_02' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_03' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_04' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_05' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_06' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_07' depends on axioms: [propext]\n",
+      "stderr": "",
+      "printed_declarations": 8
+    },
+    {
+      "module": "ConstantRows",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:40:13.642358+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ConstantRows.olean",
+        "Fractional/ConstantRows.lean"
+      ],
+      "elapsed_seconds": 29.32799999997951,
+      "source_sha256": "fb35d5643f3c13898d0b877fd24db9258a030d3539d2b05976f2124a3fc262f7",
+      "olean_sha256": "8b35b37a691de271f9c7e26437e6126b3117263d0168f0ed48501fd222b455d9",
+      "artifact_sha256": {
+        "olean": "8b35b37a691de271f9c7e26437e6126b3117263d0168f0ed48501fd222b455d9"
+      },
+      "import_olean_sha256": {
+        "ConstantRows00": "17aa37c3637868cbe3cff74e231808898ce57ccd1ecb41d61725ee5e46d6bf99"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ConstantRows00": {
+          "olean": "17aa37c3637868cbe3cff74e231808898ce57ccd1ecb41d61725ee5e46d6bf99"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.rowCharge_08' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_09' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_10' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_11' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_12' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_13' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_14' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_15' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_16' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_17' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_18' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_19' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_20' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_21' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_22' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_23' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_24' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_25' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_26' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_27' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_28' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_29' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_30' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_31' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_32' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_33' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_34' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_35' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_36' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_37' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_38' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_39' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_40' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_41' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_42' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_43' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_44' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_45' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_46' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_47' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_48' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_49' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_50' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_51' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_52' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_53' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_54' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_55' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_56' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_57' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_58' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_59' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_60' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_61' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_62' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.rowCharge_63' depends on axioms: [propext]\n",
+      "stderr": "",
+      "printed_declarations": 56
+    },
+    {
+      "module": "Constants",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:40:41.715494+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/Constants.olean",
+        "Fractional/Constants.lean"
+      ],
+      "elapsed_seconds": 28.06299999996554,
+      "source_sha256": "054120a501c1a7629dac9c61416c9f5f1555271299c2c715677f3a66fb97768b",
+      "olean_sha256": "7d6c0d48fe37102948b292e6ab7009123fd54eb7b041f2ab9d33986c7f54b0bf",
+      "artifact_sha256": {
+        "olean": "7d6c0d48fe37102948b292e6ab7009123fd54eb7b041f2ab9d33986c7f54b0bf"
+      },
+      "import_olean_sha256": {
+        "ConstantRows": "8b35b37a691de271f9c7e26437e6126b3117263d0168f0ed48501fd222b455d9"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ConstantRows": {
+          "olean": "8b35b37a691de271f9c7e26437e6126b3117263d0168f0ed48501fd222b455d9"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.totalCharge_exact' depends on axioms: [propext]\n'GoldbachChowla.PublicSupplement.Fractional.totalCharge_ratio_exact' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.totalCharge_ratio_lt' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 3
+    },
+    {
+      "module": "ConstantBridge",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:41:32.723126+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ConstantBridge.olean",
+        "Fractional/ConstantBridge.lean"
+      ],
+      "elapsed_seconds": 50.98499999998603,
+      "source_sha256": "e882676be0d3d391ec67f42d5e9ab47c18556577d15cc7a9af05d32ec5f6c82b",
+      "olean_sha256": "0d75d253b9ece7ab3446d6c944a1e6d970ebf13fdd062f1cdf01bcb3db21041c",
+      "artifact_sha256": {
+        "olean": "0d75d253b9ece7ab3446d6c944a1e6d970ebf13fdd062f1cdf01bcb3db21041c"
+      },
+      "import_olean_sha256": {
+        "Constants": "7d6c0d48fe37102948b292e6ab7009123fd54eb7b041f2ab9d33986c7f54b0bf"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.Constants": {
+          "olean": "7d6c0d48fe37102948b292e6ab7009123fd54eb7b041f2ab9d33986c7f54b0bf"
+        },
+        "Mathlib.Tactic": {
+          "olean": "589150e06f904bce5b615763147d60460598bee3ed3c5307ea6f7217d1944ce2",
+          "olean.server": "63861f1d3feac8f000cdf5440c0c41a2feecf535bd699e10cc6ab010497629f6",
+          "olean.private": "7a583cf2dcb428edc2a2feef8e1255f28ffd1a1eeb962a8fb839220b9863bfae",
+          "ir": "d2acca549ca6ac52892c11fc6bd81d362afd993c56a8f0e54f42e150958d11e4",
+          "ir.sig": "b4749cc1cf17ff3865786028c842f042afaacee0923d6825cf1645a9538003a5"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.cellRational_le_charge' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.cellRational_eq_fourCorner' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "ConstantSum",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:42:22.588212+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ConstantSum.olean",
+        "Fractional/ConstantSum.lean"
+      ],
+      "elapsed_seconds": 49.85999999998603,
+      "source_sha256": "6a9381d6d6c6a14bee3d168dc240c0c6dc0b996915fa28c424dae8e6e0d5d62c",
+      "olean_sha256": "3a4e8107c777bc99809b372c6b0b9675c27ee32453403115e7c450a8d936958c",
+      "artifact_sha256": {
+        "olean": "3a4e8107c777bc99809b372c6b0b9675c27ee32453403115e7c450a8d936958c"
+      },
+      "import_olean_sha256": {
+        "ConstantBridge": "0d75d253b9ece7ab3446d6c944a1e6d970ebf13fdd062f1cdf01bcb3db21041c"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ConstantBridge": {
+          "olean": "0d75d253b9ece7ab3446d6c944a1e6d970ebf13fdd062f1cdf01bcb3db21041c"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.cellRationalSum_le' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.cellRationalSum_lt' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "QuadratureData",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:43:14.045332+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/QuadratureData.olean",
+        "Fractional/QuadratureData.lean"
+      ],
+      "elapsed_seconds": 51.453000000095926,
+      "source_sha256": "c0162ad7d10862fb9b653d95ca9a6ec4f070968d82fcf8e35d32f6e61e24d5a7",
+      "olean_sha256": "919566f2c79f92fc37491f4d9639e633ce947507eb6bf64381e369199d9d1de8",
+      "artifact_sha256": {
+        "olean": "919566f2c79f92fc37491f4d9639e633ce947507eb6bf64381e369199d9d1de8"
+      },
+      "import_olean_sha256": {
+        "ConstantSum": "3a4e8107c777bc99809b372c6b0b9675c27ee32453403115e7c450a8d936958c"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ConstantSum": {
+          "olean": "3a4e8107c777bc99809b372c6b0b9675c27ee32453403115e7c450a8d936958c"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.weightedCellQ_eq_cellRational' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.weightedCellQ_sum_lt' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "MarkingQuadrature",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:44:05.039039+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/MarkingQuadrature.olean",
+        "Fractional/MarkingQuadrature.lean"
+      ],
+      "elapsed_seconds": 50.98400000005495,
+      "source_sha256": "3b635098361691cbb7df8c49c286eae6a1477d02915400609de7117780d15523",
+      "olean_sha256": "0fcf9f2765169a9d86b3c456702e8bf79dbd3722c8ecd6ce910fcfbecb87c34c",
+      "artifact_sha256": {
+        "olean": "0fcf9f2765169a9d86b3c456702e8bf79dbd3722c8ecd6ce910fcfbecb87c34c"
+      },
+      "import_olean_sha256": {
+        "Marking": "a0d3287c737a6ff229e77948acec047621a82613689665d8ceb0fd5bce19e8cc",
+        "QuadratureData": "919566f2c79f92fc37491f4d9639e633ce947507eb6bf64381e369199d9d1de8"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.Marking": {
+          "olean": "a0d3287c737a6ff229e77948acec047621a82613689665d8ceb0fd5bce19e8cc"
+        },
+        "Fractional.QuadratureData": {
+          "olean": "919566f2c79f92fc37491f4d9639e633ce947507eb6bf64381e369199d9d1de8"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.tight_node_hingeWeight' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "ExactWeightedBound",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:44:55.527345+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ExactWeightedBound.olean",
+        "Fractional/ExactWeightedBound.lean"
+      ],
+      "elapsed_seconds": 50.48399999993853,
+      "source_sha256": "eb2d1921a3a7dde2e5c57b63c4b21f4a7227cf0be2796fd4ab950967b707309e",
+      "olean_sha256": "9f7caeb42999f569fa967d787a4f6318b40517710374a6aa26d54fe93af9f162",
+      "artifact_sha256": {
+        "olean": "9f7caeb42999f569fa967d787a4f6318b40517710374a6aa26d54fe93af9f162"
+      },
+      "import_olean_sha256": {
+        "MarkingQuadrature": "0fcf9f2765169a9d86b3c456702e8bf79dbd3722c8ecd6ce910fcfbecb87c34c"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.MarkingQuadrature": {
+          "olean": "0fcf9f2765169a9d86b3c456702e8bf79dbd3722c8ecd6ce910fcfbecb87c34c"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/ExactWeightedBound.lean:29:20: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/ExactWeightedBound.lean:29:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'GoldbachChowla.PublicSupplement.Fractional.weightedCellQ_sum_le_exact' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.weightedCellQ_sum_real_le_exact' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "RealQuadrature",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:45:49.821261+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/RealQuadrature.olean",
+        "Fractional/RealQuadrature.lean"
+      ],
+      "elapsed_seconds": 54.28099999995902,
+      "source_sha256": "1763c4073efe414f830112dd7feba3d3165c848f17aa600da0c5df6529979d69",
+      "olean_sha256": "2e07bca3b67f516408554e29096b1c629ea2a635cd16b1443bdf804b8629cafe",
+      "artifact_sha256": {
+        "olean": "2e07bca3b67f516408554e29096b1c629ea2a635cd16b1443bdf804b8629cafe"
+      },
+      "import_olean_sha256": {
+        "ChordIntegral": "e9bd2161e1be4d71a0caf23a70a06e7ce25d76f91289e2cb5e7d037bb986d9ad",
+        "ExactWeightedBound": "9f7caeb42999f569fa967d787a4f6318b40517710374a6aa26d54fe93af9f162"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ChordIntegral": {
+          "olean": "e9bd2161e1be4d71a0caf23a70a06e7ce25d76f91289e2cb5e7d037bb986d9ad"
+        },
+        "Fractional.ExactWeightedBound": {
+          "olean": "9f7caeb42999f569fa967d787a4f6318b40517710374a6aa26d54fe93af9f162"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.realChordCellIntegral_eq' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.realChordCellIntegral_sum_le' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.realChordCellIntegral_sum_lt' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 3
+    },
+    {
+      "module": "KernelIntegral",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:41:30.613782+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/KernelIntegral.olean",
+        "Fractional/KernelIntegral.lean"
+      ],
+      "elapsed_seconds": 54.375,
+      "source_sha256": "7430aa7608decf252feeed95a8aa6ffa339aa09a59a36a09bf3e6419a2a694ca",
+      "olean_sha256": "8e8a5b6c14cca3db96349b9ba79168bdb90de2c57c0648f200fa1683e5d6088c",
+      "artifact_sha256": {
+        "olean": "8e8a5b6c14cca3db96349b9ba79168bdb90de2c57c0648f200fa1683e5d6088c"
+      },
+      "import_olean_sha256": {
+        "ChordIntegral": "e9bd2161e1be4d71a0caf23a70a06e7ce25d76f91289e2cb5e7d037bb986d9ad"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ChordIntegral": {
+          "olean": "e9bd2161e1be4d71a0caf23a70a06e7ce25d76f91289e2cb5e7d037bb986d9ad"
+        },
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence": {
+          "olean": "571a31e17ea62476899a06feae94dc5a460a91e597abf2b6bfdc4c71488c5ac3",
+          "olean.server": "66fbdb23ff87a77b2dcd3472b6e6337f0aebdff259bd80a69749cce19751e120",
+          "olean.private": "167e5da6545bb681f71d8b833a3a2ffd26020b9694d91ec858560c6e6351c69b",
+          "ir": "ef1bd3dac7489a847644c7617028022159fc779a6351cd391cf9d81a72ec5d1f",
+          "ir.sig": "39dfb89876777671133d8874c3e45521c9f90fcca0f3a06263eb55f52252227b"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.integral_weightedKernel_le_chord' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "GlobalIntegral",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:46:44.532266+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/GlobalIntegral.olean",
+        "Fractional/GlobalIntegral.lean"
+      ],
+      "elapsed_seconds": 54.70299999997951,
+      "source_sha256": "01c644802886ebaf012f2fe529a37e42bedaf259da867f507792813807369a82",
+      "olean_sha256": "25342c7240cc1952f4356d0ee7cd159260e04550b564bbd81ba4899976338898",
+      "artifact_sha256": {
+        "olean": "25342c7240cc1952f4356d0ee7cd159260e04550b564bbd81ba4899976338898"
+      },
+      "import_olean_sha256": {
+        "RealQuadrature": "2e07bca3b67f516408554e29096b1c629ea2a635cd16b1443bdf804b8629cafe",
+        "KernelIntegral": "8e8a5b6c14cca3db96349b9ba79168bdb90de2c57c0648f200fa1683e5d6088c"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.RealQuadrature": {
+          "olean": "2e07bca3b67f516408554e29096b1c629ea2a635cd16b1443bdf804b8629cafe"
+        },
+        "Fractional.KernelIntegral": {
+          "olean": "8e8a5b6c14cca3db96349b9ba79168bdb90de2c57c0648f200fa1683e5d6088c"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.globalIntegral_partition' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.globalIntegral_le_certificate' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.globalIntegral_lt' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.globalHingeIntegral_le_certificate' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.globalHingeIntegral_lt' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.globalHingeIntegral_lt_displayed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 6
+    },
+    {
+      "module": "PrimeQuadratureLimit",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:47:42.240804+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/PrimeQuadratureLimit.olean",
+        "Fractional/PrimeQuadratureLimit.lean"
+      ],
+      "elapsed_seconds": 57.70299999997951,
+      "source_sha256": "df5adbfee62fbf222de81bae72933d11a8e8e38556e46c464649ebb5db78418d",
+      "olean_sha256": "5c53798b706d29cf5df4d6472d8ceebe20d51815bbbb4a4f96d86577922f7508",
+      "artifact_sha256": {
+        "olean": "5c53798b706d29cf5df4d6472d8ceebe20d51815bbbb4a4f96d86577922f7508"
+      },
+      "import_olean_sha256": {
+        "GlobalIntegral": "25342c7240cc1952f4356d0ee7cd159260e04550b564bbd81ba4899976338898"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.GlobalIntegral": {
+          "olean": "25342c7240cc1952f4356d0ee7cd159260e04550b564bbd81ba4899976338898"
+        },
+        "GoldbachChowla.Analytic.PrimeLogHarmonicBoxes": {
+          "olean": "2d601e71c7e3c1ac04781b6b28db2f3140dad268a98f76d6dd3ecd8fb9aa4c56"
+        },
+        "Mathlib.Topology.UniformSpace.HeineCantor": {
+          "olean": "2613110a95285c91e22db83dbb2e6e228229b68870fdd9ba8dee384fe50ad6b4",
+          "olean.server": "1ca1be501573d887db2b9a41c4acee801ea1ca69b2bad91beb24cea127c7c989",
+          "olean.private": "4833a31123d21694111e2330cc5e40756231cf0992035d2fe1126946ecd99bae",
+          "ir": "68fda7f4c006b2dd7ecbf85bdc04a9d056178ffa2475267e7cee0825078ae0f2",
+          "ir.sig": "5d488a07e3a5dd0f4c6b009fb2cd4272bc12d1147bf57e8313a545f95af5fb04"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/PrimeQuadratureLimit.lean:283:41: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\n'GoldbachChowla.PublicSupplement.Fractional.continuousPrimeLogSum_eventually_le' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.continuousTightKernel_double_integral' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.primeWeightedKernelSum_eventually_le' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.primeWeightedKernelSum_limsup_le' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.primeWeightedKernelSum_eventually_lt_displayed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 5
+    },
+    {
+      "module": "PrimeEndpoint",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:48:42.866425+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/PrimeEndpoint.olean",
+        "Fractional/PrimeEndpoint.lean"
+      ],
+      "elapsed_seconds": 60.625,
+      "source_sha256": "dfc0103d70008a222885748d33f541c61abafe21df42ed825bf390608b1e2438",
+      "olean_sha256": "1afcb416741638c7ae3db2e8a5c72687189e5e0b9f8de6ec38904428700dc9ad",
+      "artifact_sha256": {
+        "olean": "1afcb416741638c7ae3db2e8a5c72687189e5e0b9f8de6ec38904428700dc9ad"
+      },
+      "import_olean_sha256": {
+        "PrimeQuadratureLimit": "5c53798b706d29cf5df4d6472d8ceebe20d51815bbbb4a4f96d86577922f7508"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.PrimeQuadratureLimit": {
+          "olean": "5c53798b706d29cf5df4d6472d8ceebe20d51815bbbb4a4f96d86577922f7508"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.primeWeightedKernelSumFrom_eventually_le' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.hingeKernelSquareIntegral_tendsto_alpha' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.primeWeightedKernelSumFrom_near_alpha_eventually_le' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.exists_lower_endpoint_primeSum_lt_displayed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.primeWeightedKernelSumFrom_near_alpha_eventually_le_above' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.exists_lower_endpoint_primeSum_lt_displayed_above' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.exists_lower_endpoint_primeSum_le_budget' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 7
+    },
+    {
+      "module": "PrimeReciprocal",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:49:36.891793+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/PrimeReciprocal.olean",
+        "Fractional/PrimeReciprocal.lean"
+      ],
+      "elapsed_seconds": 54.01599999994505,
+      "source_sha256": "719e45e2bf634f8041750ee38b5ad2e8071977f86b4e6a3983f97a1695253108",
+      "olean_sha256": "f116738053b530c33eb4259e7c3de2054d5df14c47a5fbf04a98083979a28fdd",
+      "artifact_sha256": {
+        "olean": "f116738053b530c33eb4259e7c3de2054d5df14c47a5fbf04a98083979a28fdd"
+      },
+      "import_olean_sha256": {
+        "PrimeEndpoint": "1afcb416741638c7ae3db2e8a5c72687189e5e0b9f8de6ec38904428700dc9ad"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.PrimeEndpoint": {
+          "olean": "1afcb416741638c7ae3db2e8a5c72687189e5e0b9f8de6ec38904428700dc9ad"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/PrimeReciprocal.lean:21:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/PrimeReciprocal.lean:21:8: warning: Unused tactic linter: `ring` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/PrimeReciprocal.lean:21:8: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'GoldbachChowla.PublicSupplement.Fractional.actualTightKernel_logWeight_cancel' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.primeWeightedKernelSumFrom_eq_reciprocal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.reciprocalPrimeKernelSumFrom_eventually_le' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.exists_lower_endpoint_reciprocalSum_lt_displayed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.exists_lower_endpoint_reciprocalSum_lt_displayed_above' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.exists_lower_endpoint_reciprocalSum_le_budget' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 6
+    },
+    {
+      "module": "ActualOuterSupport",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:43:35.206674+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ActualOuterSupport.olean",
+        "Fractional/ActualOuterSupport.lean"
+      ],
+      "elapsed_seconds": 51.73400000005495,
+      "source_sha256": "066917dcdb7839ed13067c38ab623c3600d5d00dbc361da6fc09a3e798cfbd7d",
+      "olean_sha256": "465a13576a427fdf61eff7e060603848809ec1f604f5c07cdfc63c9c933699be",
+      "artifact_sha256": {
+        "olean": "465a13576a427fdf61eff7e060603848809ec1f604f5c07cdfc63c9c933699be"
+      },
+      "import_olean_sha256": {
+        "ActualFiberSupport": "56670e5a6be83f4c8e45d92a7a8fa684932c90a52da917755595237c615850ff"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ActualFiberSupport": {
+          "olean": "56670e5a6be83f4c8e45d92a7a8fa684932c90a52da917755595237c615850ff"
+        },
+        "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics": {
+          "olean": "3989c3259c3222a180184a092324ad97fd6bec1f487d7cdddba7b2d3ba9603c3",
+          "olean.server": "b612f80b72e3a67ae330fd906a3776b355210ad7bf34ba5c68f1cc458b999a2f",
+          "olean.private": "ce48169efd65fb9b5f3f22ce5ac524008918f66b590fb9e14948cd49d293e7f8",
+          "ir": "76aff05446b1fb7da2f75a278d3ead212cbbc188203dd3209badcfcb80db227a",
+          "ir.sig": "e65702edc5d62732b66cb82c4b6e2e2cfc1fb1bd7e91baaa037ec34deef9e65e"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.actualFiber_lower_coordinates_eventually' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "ActualPrimeBox",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:50:29.871129+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ActualPrimeBox.olean",
+        "Fractional/ActualPrimeBox.lean"
+      ],
+      "elapsed_seconds": 52.96900000004098,
+      "source_sha256": "13eb90e07e0a630a3dd6056f0bba8ff618066229c578d78de49ba60cb0ccea56",
+      "olean_sha256": "42b51cd4235a10b5b277253792ed118197c2015d9869d90d4e624f65f8bbd4c7",
+      "artifact_sha256": {
+        "olean": "42b51cd4235a10b5b277253792ed118197c2015d9869d90d4e624f65f8bbd4c7"
+      },
+      "import_olean_sha256": {
+        "PrimeReciprocal": "f116738053b530c33eb4259e7c3de2054d5df14c47a5fbf04a98083979a28fdd",
+        "ActualOuterSupport": "465a13576a427fdf61eff7e060603848809ec1f604f5c07cdfc63c9c933699be"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.PrimeReciprocal": {
+          "olean": "f116738053b530c33eb4259e7c3de2054d5df14c47a5fbf04a98083979a28fdd"
+        },
+        "Fractional.ActualOuterSupport": {
+          "olean": "465a13576a427fdf61eff7e060603848809ec1f604f5c07cdfc63c9c933699be"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.sum_outerPrimes_eq_primeBox' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.actualWeightedFibers_eq_primeBox_eventually' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "ActualRoughCoprime",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:44:05.643385+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ActualRoughCoprime.olean",
+        "Fractional/ActualRoughCoprime.lean"
+      ],
+      "elapsed_seconds": 51.34399999992456,
+      "source_sha256": "80c3d2d9fca008ddd0cc798121f614d2412f92241a075fd6210ac4530ea43540",
+      "olean_sha256": "36e15ee98a7a9ac817af77e4dd6fdc9168796bfb81f1848aedb4cc5bf8d42bff",
+      "artifact_sha256": {
+        "olean": "36e15ee98a7a9ac817af77e4dd6fdc9168796bfb81f1848aedb4cc5bf8d42bff"
+      },
+      "import_olean_sha256": {
+        "ActualFiberSupport": "56670e5a6be83f4c8e45d92a7a8fa684932c90a52da917755595237c615850ff"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ActualFiberSupport": {
+          "olean": "56670e5a6be83f4c8e45d92a7a8fa684932c90a52da917755595237c615850ff"
+        },
+        "Mathlib.NumberTheory.Primorial": {
+          "olean": "5bfa1a781d73dfef8e2e8829c754b78438237eec57ef4698a689ca3a6b3ebde1",
+          "olean.server": "7ed52633c0a1fed21763f2bd31bcc183bbf75e7409fae7f8dd24529d937c873a",
+          "olean.private": "f1d0f77b3fbd3a474e99ce147e4055ed0d2f255c343cbdbe9f99bd2ef342d7c1",
+          "ir": "5217f7bd58d66794caaa170adafb70a05a6b1c7cd6c0f9ac9933c803c5826ecb",
+          "ir.sig": "ba6ff1a0e639c3a44fc21c05cf65e2f31847ad4dae2b62664f843340b1375311"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [],
+      "forbidden_axioms": [],
+      "stdout": "",
+      "stderr": "",
+      "printed_declarations": 0
+    },
+    {
+      "module": "IntervalMod",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:39:16.647165+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/IntervalMod.olean",
+        "Fractional/IntervalMod.lean"
+      ],
+      "elapsed_seconds": 32.14000000001397,
+      "source_sha256": "d0f1fe6f4603ec82dfc786bff6bed1cd9ef88d423fba0d50c5dec357bdbaf535",
+      "olean_sha256": "09add6e5b0f23d70e5139404de6637184f4d8c57dd32ae25895c80f22309ebc7",
+      "artifact_sha256": {
+        "olean": "09add6e5b0f23d70e5139404de6637184f4d8c57dd32ae25895c80f22309ebc7",
+        "olean.server": "088dac5553fcdc88588ffd82ecec8585b730eea960ca5f50ed77689b440ac68b",
+        "olean.private": "65f27f6e02e19d7da3167782e0794e17e4fa5ee4aa36aeebbfbff6aac28b575e",
+        "ir": "92e58693626944b7badaa40c7e66a31604ac2356bb6756f39ad914a1537f3c00",
+        "ir.sig": "8be8c1b54dd3a43fbacd23b0c2879f4224ba7c3299631c03a68ce88fc6bee705"
+      },
+      "import_olean_sha256": {},
+      "import_artifacts_sha256": {
+        "Mathlib.Data.Int.Interval": {
+          "olean": "cf232d5ae06de4d9e64abd62882ef5b4d0f3b52324bc06150fa8f65fbd9d6387",
+          "olean.server": "788cc9e004f29ae2c474f92aa00a5259a18700b327dd8cee006a2b157316ba11",
+          "olean.private": "de932d2bd762ffbbf3e506f5aef82f151308babf9749b6d33ec68969a919259f",
+          "ir": "1d8c8e47ba1c534cc42aec5b3a8371ee24332bcca2c756680cb791d91c5dcf63",
+          "ir.sig": "bee3ae3a8a431eee6a881e137e842a23f7275dd2f04dbb23418f56f2d84daff3"
+        },
+        "Mathlib.Data.Int.ModEq": {
+          "olean": "53b0e22987e8cdcec95050297eb18b3c83dd935f710e1d982d5b7ce71156201d",
+          "olean.server": "b1cf561f36ab23c1a90845f5bd7269ebb7ba1219960ae63ea82eeb329dd4d242",
+          "olean.private": "ffb9767278c707847cfa313807a206ea7b24d94353cd51210511625145662bd7",
+          "ir": "e26a982237587717ac1fc53a876a979f47da0dbb077fab1a6daefa5caee4defd",
+          "ir.sig": "5c23d2bcbfbbc146ccb409683ae06bb7d806dbdc7f0d61aa981c87aa5fd29b47"
+        },
+        "Mathlib.Data.Nat.Count": {
+          "olean": "014520135d3756f4897f949b055bb96afa22317019e621bacba4f9b38129139e",
+          "olean.server": "48d64de67bf5e7a46b091b1bac262925c5bbe7ba6738f517ad81acba2b9d0dc8",
+          "olean.private": "715ebbc0e0263ea03871170edf11915958efd55209a845dedb97464f9c6879c1",
+          "ir": "03d9b4e880d7d5a25a01219e9bbba9de511c483c5cbd65401546eca32d4ea9f4",
+          "ir.sig": "a24b1ba2e775a8156fdad7994df52290df20ed89b5bd1b03d27e321da76efe32"
+        },
+        "Mathlib.Data.Rat.Floor": {
+          "olean": "2933b1ea0deb175763f4634eb35d8312a6478b45bfc017bdd02d014d2abf7a03",
+          "olean.server": "d1862efe82a7a5cfe7216a4115b9d1b72fbe99efa05ad57c6e7a1cf6493daf69",
+          "olean.private": "aed9b7480895ff0bcd6fc6f464fdcb6dec937472d9420ccf0abdbd68d7608dc7",
+          "ir": "9ea217e31b0e5a06484fadc2437217517c0c425adc8dca4699c99137c5a5c23e",
+          "ir.sig": "a688d76f837d224284076d078691c087a830f7c25bd2601f48d3e364a91edc9f"
+        },
+        "Mathlib.Order.Interval.Finset.Nat": {
+          "olean": "14c498640703aff2ba083207e25711eaa2f2373cd3c405e8b017eaaccaf299c1",
+          "olean.server": "1306b4fcc3dfd7e4792e495e75c13e771809998464ba3e5b1741ada487702b19",
+          "olean.private": "ba87c0fec7ffa8b527be3fe4e5747d000e67843792877111bda67419d731ede9",
+          "ir": "9c12d319e7839e0124087c4a0b187180bb711ffc9c37cde0df94be675f6b2e8f",
+          "ir.sig": "10e27d05449018e397923da96365f9a3fd6bbed20211c3c65fb5cbbb0d067d3d"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [],
+      "forbidden_axioms": [],
+      "stdout": "",
+      "stderr": "",
+      "printed_declarations": 0
+    },
+    {
+      "module": "IntervalResidueError",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:40:10.043876+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/IntervalResidueError.olean",
+        "Fractional/IntervalResidueError.lean"
+      ],
+      "elapsed_seconds": 53.375,
+      "source_sha256": "99e2fc7ac4086c0fa3e8d4392538dc65c8fe7762c4f5cc92ff8522e3b86d8ff4",
+      "olean_sha256": "5fb490b6f05b0fae6eae506362f09a92332f1f0f6e35179ad5b15ff68dbbd53b",
+      "artifact_sha256": {
+        "olean": "5fb490b6f05b0fae6eae506362f09a92332f1f0f6e35179ad5b15ff68dbbd53b"
+      },
+      "import_olean_sha256": {
+        "IntervalMod": "09add6e5b0f23d70e5139404de6637184f4d8c57dd32ae25895c80f22309ebc7"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.IntervalMod": {
+          "olean": "09add6e5b0f23d70e5139404de6637184f4d8c57dd32ae25895c80f22309ebc7",
+          "olean.server": "088dac5553fcdc88588ffd82ecec8585b730eea960ca5f50ed77689b440ac68b",
+          "olean.private": "65f27f6e02e19d7da3167782e0794e17e4fa5ee4aa36aeebbfbff6aac28b575e",
+          "ir": "92e58693626944b7badaa40c7e66a31604ac2356bb6756f39ad914a1537f3c00",
+          "ir.sig": "8be8c1b54dd3a43fbacd23b0c2879f4224ba7c3299631c03a68ce88fc6bee705"
+        },
+        "Mathlib.Data.ZMod.Basic": {
+          "olean": "184e41a946bee128b6f25075800c65c7306082fdfc1db11f3c6353cf08174d59",
+          "olean.server": "74a654770da02b846d0ef5f38cb08044d44d4ace2eb35f62ba001ea60db25d90",
+          "olean.private": "26fe686f6a1ea91fd9c978e022f18b70165a3d8f7912dbb7fd52a051d5116385",
+          "ir": "bb11c19a8d6469b14637eae130abd71e69b5c16009b39cd695a88bfe8ed65c9b",
+          "ir.sig": "6774ef52bc07c2f84bd56b275a34d9564478c1b1e3df6b27faf4a9b96c636009"
+        },
+        "Mathlib.Tactic": {
+          "olean": "589150e06f904bce5b615763147d60460598bee3ed3c5307ea6f7217d1944ce2",
+          "olean.server": "63861f1d3feac8f000cdf5440c0c41a2feecf535bd699e10cc6ab010497629f6",
+          "olean.private": "7a583cf2dcb428edc2a2feef8e1255f28ffd1a1eeb962a8fb839220b9863bfae",
+          "ir": "d2acca549ca6ac52892c11fc6bd81d362afd993c56a8f0e54f42e150958d11e4",
+          "ir.sig": "b4749cc1cf17ff3865786028c842f042afaacee0923d6825cf1645a9538003a5"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.integer_interval_residue_error' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.integer_interval_zmod_residue_error' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "SelbergFinite",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:41:02.304492+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/SelbergFinite.olean",
+        "Fractional/SelbergFinite.lean"
+      ],
+      "elapsed_seconds": 52.23499999998603,
+      "source_sha256": "d75480b4ead5913fa8cdedff064e150ae16bf25b91b78a16234b1e84f4addd9b",
+      "olean_sha256": "cacaaa2154388acb62267e722f9921fa6d087c5414e10a308c40f613d830aa8c",
+      "artifact_sha256": {
+        "olean": "cacaaa2154388acb62267e722f9921fa6d087c5414e10a308c40f613d830aa8c"
+      },
+      "import_olean_sha256": {},
+      "import_artifacts_sha256": {
+        "Mathlib.NumberTheory.SelbergSieve": {
+          "olean": "4714b6646077ffd7f5df039fc0ed10d7a981f95015a9f7e59127d790231f7628",
+          "olean.server": "a31294d1c6f8a25d00346d20270fb07d3f14bb2f7f5ecd4b67883fe14be4bf4b",
+          "olean.private": "b75140fb8b8704b3f67c16d54b93aa502e3a03b66c89c5620decdc286a363c9f",
+          "ir": "36b8b44d559a9c968200c98bbbb6c154c716c32ff3c2a9cbaa72eaa3707484b0",
+          "ir.sig": "f3a5c3e7268c5fbd83dfd0f787e1bd04e6944c3f675d16b673dbfe252568aacb"
+        },
+        "Mathlib.Algebra.Order.BigOperators.Ring.Finset": {
+          "olean": "6de80dfa4f4e538aee856075f970980f846186e11fdb72e2f633bfedca4ac140",
+          "olean.server": "e487414adeb21952fd4c4a131c384132ac1e67d96e5782c7a3391f7f0c77b0d7",
+          "olean.private": "c85b99308d72aad8bbce9a3e0ea9d655ed92eb3383f1b348167906242a867ae7",
+          "ir": "a771e5b67dc4c00bf7b2892ec9796b60636c27c110fd36e471453ecae6360f54",
+          "ir.sig": "c702d607df0ac9e20905b8a0272f7d06d654e8eba28d4e68018ac3ee88363d3b"
+        },
+        "GoldbachChowla.Analytic.SquareExpansion": {
+          "olean": "a623009ce0707d537924044a2cb51eb0ca7f31fb9c81fbe9e70e144e8059f1c9"
+        },
+        "Mathlib.Tactic": {
+          "olean": "589150e06f904bce5b615763147d60460598bee3ed3c5307ea6f7217d1944ce2",
+          "olean.server": "63861f1d3feac8f000cdf5440c0c41a2feecf535bd699e10cc6ab010497629f6",
+          "olean.private": "7a583cf2dcb428edc2a2feef8e1255f28ffd1a1eeb962a8fb839220b9863bfae",
+          "ir": "d2acca549ca6ac52892c11fc6bd81d362afd993c56a8f0e54f42e150958d11e4",
+          "ir.sig": "b4749cc1cf17ff3865786028c842f042afaacee0923d6825cf1645a9538003a5"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.selberg_exact_diagonal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.finite_selberg_main_lower' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.finite_lambda_squared_upper' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.candidateLambda_one' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.candidateLambda_abs_le_three_pow' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.affine_product_root_count' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 6
+    },
+    {
+      "module": "AffineCRT",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:41:53.288542+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/AffineCRT.olean",
+        "Fractional/AffineCRT.lean"
+      ],
+      "elapsed_seconds": 50.96900000004098,
+      "source_sha256": "0f6f37ba315d8649e2d1f1e8ebadb28764f2ff29374132821f3ee9d3552665da",
+      "olean_sha256": "5b7e33240b3784d507463f672a3673204085d9fb0287bf527d1e5511510b640e",
+      "artifact_sha256": {
+        "olean": "5b7e33240b3784d507463f672a3673204085d9fb0287bf527d1e5511510b640e"
+      },
+      "import_olean_sha256": {
+        "SelbergFinite": "cacaaa2154388acb62267e722f9921fa6d087c5414e10a308c40f613d830aa8c"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.SelbergFinite": {
+          "olean": "cacaaa2154388acb62267e722f9921fa6d087c5414e10a308c40f613d830aa8c"
+        },
+        "Mathlib.Data.ZMod.Basic": {
+          "olean": "184e41a946bee128b6f25075800c65c7306082fdfc1db11f3c6353cf08174d59",
+          "olean.server": "74a654770da02b846d0ef5f38cb08044d44d4ace2eb35f62ba001ea60db25d90",
+          "olean.private": "26fe686f6a1ea91fd9c978e022f18b70165a3d8f7912dbb7fd52a051d5116385",
+          "ir": "bb11c19a8d6469b14637eae130abd71e69b5c16009b39cd695a88bfe8ed65c9b",
+          "ir.sig": "6774ef52bc07c2f84bd56b275a34d9564478c1b1e3df6b27faf4a9b96c636009"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/AffineCRT.lean:59:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n'GoldbachChowla.PublicSupplement.Fractional.affineRoots_card_crt' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.affineRoots_prime_card' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "UniformSieve",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:42:26.069985+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/UniformSieve.olean",
+        "Fractional/UniformSieve.lean"
+      ],
+      "elapsed_seconds": 55.42200000002049,
+      "source_sha256": "5e78300693e82f40b869f02ea070a95a87a4fd60f3c59d40713077c01b3bb7ae",
+      "olean_sha256": "f118ffb76efdcd026ca269c206dc51fc709532be242c38117bfb80a0163a2be1",
+      "artifact_sha256": {
+        "olean": "f118ffb76efdcd026ca269c206dc51fc709532be242c38117bfb80a0163a2be1"
+      },
+      "import_olean_sha256": {},
+      "import_artifacts_sha256": {
+        "GoldbachChowla.Analytic.GYKernelEulerConstant": {
+          "olean": "d73de1bd45621aad35b2ce02dcabc5d831dbd9f61a3ecede60f0d6ff649fab7a"
+        },
+        "GoldbachChowla.Analytic.SingularSeriesPositive": {
+          "olean": "51756be5cca6ca1324b70bf1d1b9ae805965ded01315a891953d037b4c24be4c"
+        },
+        "GoldbachChowla.Analytic.PrimeHarmonicBoxes": {
+          "olean": "2211f98dfcbcc9333419d22f5837df2fe12c4a4f37b70ad518b0a3f9cbe95705"
+        },
+        "GoldbachChowla.Analytic.PrimeLogHarmonicBoxes": {
+          "olean": "2d601e71c7e3c1ac04781b6b28db2f3140dad268a98f76d6dd3ecd8fb9aa4c56"
+        },
+        "GoldbachChowla.Analytic.DirichletPartialConvolution": {
+          "olean": "ec8502de868df6c9e6a8c39f45bfbda0b11510f5b717be839270910066187d57"
+        },
+        "GoldbachChowla.Analytic.GYKernelPrimePowers": {
+          "olean": "3ec55897b282e614f0d27157580d9b6eaaa3844b862d8f28460442481b4b10be"
+        },
+        "GoldbachChowla.Analytic.DivisorSecondMoment": {
+          "olean": "7bf569523186a1ccbe154b325c20b1900eff97ee42113bb3ffacae1df692f6d3"
+        },
+        "Mathlib.NumberTheory.Harmonic.Bounds": {
+          "olean": "7d9bc3e046555b3fb98cceb2b145b57a946243a307762ff47a3f11d9567aed27",
+          "olean.server": "16f15c0652f1ca8add808cbabbbdcd0ab6b0f95d7a6f30607454bf7ada11cc82",
+          "olean.private": "ddea9b4df64aa9190c9ad068d031947afffd7da651851bd013b29d92bfca6519",
+          "ir": "4d1d91adebe9399e1e0d8bb4c9a661603b8773b9d507507ab4247653cc5f9325",
+          "ir.sig": "38df6a662ef7b323abbafd9d49eac067ca478c393b0939024c3ff75074fd446b"
+        },
+        "Mathlib.Topology.Algebra.InfiniteSum.Group": {
+          "olean": "59aeabe5f4b0608db5a71384f1f6aa4c78382dba47c750fb198a4fd252c4aa30",
+          "olean.server": "ceb6e82f27b5e8fb097027fc7a480471247137f86118a6a2cd1f581d0f25a750",
+          "olean.private": "9c34e9aecf4a0d6d504f5b58da95ca4791e15e706965576e49307797aa30d30d",
+          "ir": "5a918183abbca7d6587631b801980598b86dbb000156b12e6be4525063b29301",
+          "ir.sig": "5af68a2665505f479aa70161bb0815b2f263c9006bd4b37d14ebdffc8f44a5da"
+        },
+        "Mathlib.Tactic": {
+          "olean": "589150e06f904bce5b615763147d60460598bee3ed3c5307ea6f7217d1944ce2",
+          "olean.server": "63861f1d3feac8f000cdf5440c0c41a2feecf535bd699e10cc6ab010497629f6",
+          "olean.private": "7a583cf2dcb428edc2a2feef8e1255f28ffd1a1eeb962a8fb839220b9863bfae",
+          "ir": "d2acca549ca6ac52892c11fc6bd81d362afd993c56a8f0e54f42e150958d11e4",
+          "ir.sig": "b4749cc1cf17ff3865786028c842f042afaacee0923d6825cf1645a9538003a5"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/UniformSieve.lean:126:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/UniformSieve.lean:129:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/UniformSieve.lean:126:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nFractional/UniformSieve.lean:129:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nFractional/UniformSieve.lean:147:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/UniformSieve.lean:150:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/UniformSieve.lean:147:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nFractional/UniformSieve.lean:150:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nFractional/UniformSieve.lean:166:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/UniformSieve.lean:180:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/UniformSieve.lean:166:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nFractional/UniformSieve.lean:180:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n",
+      "stderr": "",
+      "printed_declarations": 0
+    },
+    {
+      "module": "SelbergInversion",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:42:43.453780+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/SelbergInversion.olean",
+        "Fractional/SelbergInversion.lean"
+      ],
+      "elapsed_seconds": 50.15599999995902,
+      "source_sha256": "e4ae8c81a2e0bf7f686aae4c8d802059c457f77621122038658c7936fd08f619",
+      "olean_sha256": "684d038ddcd62a1eb0378c9d5ef3e80a36e42d4ce519363228ee074adf1d461c",
+      "artifact_sha256": {
+        "olean": "684d038ddcd62a1eb0378c9d5ef3e80a36e42d4ce519363228ee074adf1d461c"
+      },
+      "import_olean_sha256": {
+        "SelbergFinite": "cacaaa2154388acb62267e722f9921fa6d087c5414e10a308c40f613d830aa8c"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.SelbergFinite": {
+          "olean": "cacaaa2154388acb62267e722f9921fa6d087c5414e10a308c40f613d830aa8c"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.upward_mobius_interval' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.selbergTransform_inverse' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "SelbergOptimal",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:44:25.362807+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/SelbergOptimal.olean",
+        "Fractional/SelbergOptimal.lean"
+      ],
+      "elapsed_seconds": 50.936999999918044,
+      "source_sha256": "c917d59ba4f15dba43d479b70d1823feeca2c28bff96a1752aa7b348cc9c4894",
+      "olean_sha256": "308e906cacfa3708c99cf558f46d6dc7a36fe95a034399e31a232e211353c54e",
+      "artifact_sha256": {
+        "olean": "308e906cacfa3708c99cf558f46d6dc7a36fe95a034399e31a232e211353c54e"
+      },
+      "import_olean_sha256": {
+        "SelbergInversion": "684d038ddcd62a1eb0378c9d5ef3e80a36e42d4ce519363228ee074adf1d461c"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.SelbergInversion": {
+          "olean": "684d038ddcd62a1eb0378c9d5ef3e80a36e42d4ce519363228ee074adf1d461c"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.minimizingWeight_main' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.siftedSum_le_optimized_finite' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "IndexedSieve",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:45:15.306847+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/IndexedSieve.olean",
+        "Fractional/IndexedSieve.lean"
+      ],
+      "elapsed_seconds": 49.93799999996554,
+      "source_sha256": "281981f21413e878a1bca4f631e4a69da1ed8a008bf675fc8a5d6240031115d9",
+      "olean_sha256": "e5aca4ea7a345ab21e9e10ec9f64e083ba2857d235dcab552b131f9c47f65d38",
+      "artifact_sha256": {
+        "olean": "e5aca4ea7a345ab21e9e10ec9f64e083ba2857d235dcab552b131f9c47f65d38"
+      },
+      "import_olean_sha256": {
+        "SelbergOptimal": "308e906cacfa3708c99cf558f46d6dc7a36fe95a034399e31a232e211353c54e"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.SelbergOptimal": {
+          "olean": "308e906cacfa3708c99cf558f46d6dc7a36fe95a034399e31a232e211353c54e"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.indexed_observable' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.optimized_indexed_upper' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.affine_parameter_sieve_upper' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 3
+    },
+    {
+      "module": "AffineRootProduct",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:46:10.293773+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/AffineRootProduct.olean",
+        "Fractional/AffineRootProduct.lean"
+      ],
+      "elapsed_seconds": 54.96900000004098,
+      "source_sha256": "d8661a80f4f100da642c769ff5ff0ae0acf005e1bb9d0fcfcda515cbda8969d3",
+      "olean_sha256": "d55581f2bd96d4807f7b9c861146ad2fa8835fa9b5d2e21c1305587cae8cf8cc",
+      "artifact_sha256": {
+        "olean": "d55581f2bd96d4807f7b9c861146ad2fa8835fa9b5d2e21c1305587cae8cf8cc"
+      },
+      "import_olean_sha256": {
+        "AffineCRT": "5b7e33240b3784d507463f672a3673204085d9fb0287bf527d1e5511510b640e",
+        "UniformSieve": "f118ffb76efdcd026ca269c206dc51fc709532be242c38117bfb80a0163a2be1",
+        "IndexedSieve": "e5aca4ea7a345ab21e9e10ec9f64e083ba2857d235dcab552b131f9c47f65d38"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.AffineCRT": {
+          "olean": "5b7e33240b3784d507463f672a3673204085d9fb0287bf527d1e5511510b640e"
+        },
+        "Fractional.UniformSieve": {
+          "olean": "f118ffb76efdcd026ca269c206dc51fc709532be242c38117bfb80a0163a2be1"
+        },
+        "Fractional.IndexedSieve": {
+          "olean": "e5aca4ea7a345ab21e9e10ec9f64e083ba2857d235dcab552b131f9c47f65d38"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/AffineRootProduct.lean:40:4: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nFractional/AffineRootProduct.lean:41:4: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nFractional/AffineRootProduct.lean:63:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n'GoldbachChowla.PublicSupplement.Fractional.affineRootCount_eq_twoRootProduct' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.affineProductValue_dvd_iff_root' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "IntervalRootError",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:47:04.321250+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/IntervalRootError.olean",
+        "Fractional/IntervalRootError.lean"
+      ],
+      "elapsed_seconds": 54.01500000001397,
+      "source_sha256": "dc55e2e46e0a0eda2c7a96999e40c5c33fb0194898a72198b653a7df27d217c7",
+      "olean_sha256": "2c85feb79778411e7280040b869da7689103038d51767298304608a2624c1175",
+      "artifact_sha256": {
+        "olean": "2c85feb79778411e7280040b869da7689103038d51767298304608a2624c1175"
+      },
+      "import_olean_sha256": {
+        "IntervalResidueError": "5fb490b6f05b0fae6eae506362f09a92332f1f0f6e35179ad5b15ff68dbbd53b",
+        "AffineRootProduct": "d55581f2bd96d4807f7b9c861146ad2fa8835fa9b5d2e21c1305587cae8cf8cc"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.IntervalResidueError": {
+          "olean": "5fb490b6f05b0fae6eae506362f09a92332f1f0f6e35179ad5b15ff68dbbd53b"
+        },
+        "Fractional.AffineRootProduct": {
+          "olean": "d55581f2bd96d4807f7b9c861146ad2fa8835fa9b5d2e21c1305587cae8cf8cc"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/IntervalRootError.lean:67:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n'GoldbachChowla.PublicSupplement.Fractional.affine_interval_count_error' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.affine_interval_twoRoot_error' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "SelbergWeightBound",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:45:21.126748+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/SelbergWeightBound.olean",
+        "Fractional/SelbergWeightBound.lean"
+      ],
+      "elapsed_seconds": 50.46900000004098,
+      "source_sha256": "998ea0bf26d1cd0675c0f5341cc4b23f56c7396e7ea29a1d251a975a850fc8ce",
+      "olean_sha256": "e9694ced8234debbe3cc02226fe637bc7602dd4445ae0c5f3a05a02ba345f933",
+      "artifact_sha256": {
+        "olean": "e9694ced8234debbe3cc02226fe637bc7602dd4445ae0c5f3a05a02ba345f933"
+      },
+      "import_olean_sha256": {
+        "SelbergOptimal": "308e906cacfa3708c99cf558f46d6dc7a36fe95a034399e31a232e211353c54e"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.SelbergOptimal": {
+          "olean": "308e906cacfa3708c99cf558f46d6dc7a36fe95a034399e31a232e211353c54e"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.minimizingWeight_abs_le_three_pow' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.finite_selberg_optimal_weights' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "TwoRootFiniteSieve",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:48:03.601204+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/TwoRootFiniteSieve.olean",
+        "Fractional/TwoRootFiniteSieve.lean"
+      ],
+      "elapsed_seconds": 59.26500000001397,
+      "source_sha256": "536fcc577706b50d6f92d6923fcf205de875eb2980944a52a1225221aa89c295",
+      "olean_sha256": "cc1d3ed32a075ea09ec90b4af7c76163a47573590495052f87af6df6a900ffba",
+      "artifact_sha256": {
+        "olean": "cc1d3ed32a075ea09ec90b4af7c76163a47573590495052f87af6df6a900ffba"
+      },
+      "import_olean_sha256": {
+        "IntervalRootError": "2c85feb79778411e7280040b869da7689103038d51767298304608a2624c1175",
+        "SelbergWeightBound": "e9694ced8234debbe3cc02226fe637bc7602dd4445ae0c5f3a05a02ba345f933"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.IntervalRootError": {
+          "olean": "2c85feb79778411e7280040b869da7689103038d51767298304608a2624c1175"
+        },
+        "Fractional.SelbergWeightBound": {
+          "olean": "e9694ced8234debbe3cc02226fe637bc7602dd4445ae0c5f3a05a02ba345f933"
+        },
+        "Mathlib.NumberTheory.Primorial": {
+          "olean": "5bfa1a781d73dfef8e2e8829c754b78438237eec57ef4698a689ca3a6b3ebde1",
+          "olean.server": "7ed52633c0a1fed21763f2bd31bcc183bbf75e7409fae7f8dd24529d937c873a",
+          "olean.private": "f1d0f77b3fbd3a474e99ce147e4055ed0d2f255c343cbdbe9f99bd2ef342d7c1",
+          "ir": "5217f7bd58d66794caaa170adafb70a05a6b1c7cd6c0f9ac9933c803c5826ecb",
+          "ir.sig": "ba6ff1a0e639c3a44fc21c05cf65e2f31847ad4dae2b62664f843340b1375311"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/TwoRootFiniteSieve.lean:62:33: warning: `if_true` has been deprecated: Use `ite_true` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲\nFractional/TwoRootFiniteSieve.lean:69:33: warning: `if_false` has been deprecated: Use `ite_false` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲\nFractional/TwoRootFiniteSieve.lean:77:60: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nFractional/TwoRootFiniteSieve.lean:116:37: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\n'GoldbachChowla.PublicSupplement.Fractional.twoRootSieve_denominator' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.twoRootSieve_local_weight_bound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "SelbergError",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:46:12.416356+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/SelbergError.olean",
+        "Fractional/SelbergError.lean"
+      ],
+      "elapsed_seconds": 51.28100000007544,
+      "source_sha256": "7f93d8d08587534d783ab761ae338473c14597747d1d5c735f8cc55ebd1abb6a",
+      "olean_sha256": "0d4a647cc4115b2e22f7dcf2716964e674b4fbffe0223ee2c6c844ded23a4452",
+      "artifact_sha256": {
+        "olean": "0d4a647cc4115b2e22f7dcf2716964e674b4fbffe0223ee2c6c844ded23a4452"
+      },
+      "import_olean_sha256": {
+        "SelbergWeightBound": "e9694ced8234debbe3cc02226fe637bc7602dd4445ae0c5f3a05a02ba345f933"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.SelbergWeightBound": {
+          "olean": "e9694ced8234debbe3cc02226fe637bc7602dd4445ae0c5f3a05a02ba345f933"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/SelbergError.lean:89:47: warning: `if_true` has been deprecated: Use `ite_true` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲\n'GoldbachChowla.PublicSupplement.Fractional.errSum_le_double' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.selberg_error_le_sixPower' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "TauSixBound",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:43:14.277534+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/TauSixBound.olean",
+        "Fractional/TauSixBound.lean"
+      ],
+      "elapsed_seconds": 48.20299999997951,
+      "source_sha256": "0281db56b73944e4f58f2af748aece5ea646d44efcb5447fef722e47259df6f8",
+      "olean_sha256": "f6f012e7612448c02fa4dbc3216b317a8dc3a0b8fd727113189f48952de80a16",
+      "artifact_sha256": {
+        "olean": "f6f012e7612448c02fa4dbc3216b317a8dc3a0b8fd727113189f48952de80a16"
+      },
+      "import_olean_sha256": {},
+      "import_artifacts_sha256": {
+        "GoldbachChowla.Analytic.DivisorCubeHarmonic": {
+          "olean": "502d678e8bae36b4e4cd9bde13208c9041f1530650cc969135d3eedf6b7e1355"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/TauSixBound.lean:31:28: warning: This simp argument is unused:\n  ArithmeticFunction.one_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [tauPower, hell.ne_one]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'GoldbachChowla.PublicSupplement.Fractional.squarefree_sixPower_sum' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "AffineSieveApplication",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:49:01.257456+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/AffineSieveApplication.olean",
+        "Fractional/AffineSieveApplication.lean"
+      ],
+      "elapsed_seconds": 57.64099999994505,
+      "source_sha256": "708d42c8640e58bfb7a6a14e63425046cd6b8c7f544fabe54ea77ff9d4b6f1cb",
+      "olean_sha256": "7a5566a53ce99120e5d4a164e1c5a2f560d3e2d301812392b3832eed558f4f62",
+      "artifact_sha256": {
+        "olean": "7a5566a53ce99120e5d4a164e1c5a2f560d3e2d301812392b3832eed558f4f62"
+      },
+      "import_olean_sha256": {
+        "TwoRootFiniteSieve": "cc1d3ed32a075ea09ec90b4af7c76163a47573590495052f87af6df6a900ffba",
+        "SelbergError": "0d4a647cc4115b2e22f7dcf2716964e674b4fbffe0223ee2c6c844ded23a4452",
+        "TauSixBound": "f6f012e7612448c02fa4dbc3216b317a8dc3a0b8fd727113189f48952de80a16"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.TwoRootFiniteSieve": {
+          "olean": "cc1d3ed32a075ea09ec90b4af7c76163a47573590495052f87af6df6a900ffba"
+        },
+        "Fractional.SelbergError": {
+          "olean": "0d4a647cc4115b2e22f7dcf2716964e674b4fbffe0223ee2c6c844ded23a4452"
+        },
+        "Fractional.TauSixBound": {
+          "olean": "f6f012e7612448c02fa4dbc3216b317a8dc3a0b8fd727113189f48952de80a16"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.affine_interval_sieve_upper' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "ActualSieveFiber",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:49:55.439622+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ActualSieveFiber.olean",
+        "Fractional/ActualSieveFiber.lean"
+      ],
+      "elapsed_seconds": 54.17200000002049,
+      "source_sha256": "3f8844807a69a800f9ece706ce865b3002d16389118c1cf0b88b864323643849",
+      "olean_sha256": "267e0fd64914e91c1a344d5cee123e94e786c6b26380bfb78957b90c436af096",
+      "artifact_sha256": {
+        "olean": "267e0fd64914e91c1a344d5cee123e94e786c6b26380bfb78957b90c436af096"
+      },
+      "import_olean_sha256": {
+        "ActualAffineParameters": "bb0798f8af035c093e3a95613899a0fa881bab906323cc72e7a205f6df27b10c",
+        "ActualRoughCoprime": "36e15ee98a7a9ac817af77e4dd6fdc9168796bfb81f1848aedb4cc5bf8d42bff",
+        "AffineSieveApplication": "7a5566a53ce99120e5d4a164e1c5a2f560d3e2d301812392b3832eed558f4f62"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ActualAffineParameters": {
+          "olean": "bb0798f8af035c093e3a95613899a0fa881bab906323cc72e7a205f6df27b10c"
+        },
+        "Fractional.ActualRoughCoprime": {
+          "olean": "36e15ee98a7a9ac817af77e4dd6fdc9168796bfb81f1848aedb4cc5bf8d42bff"
+        },
+        "Fractional.AffineSieveApplication": {
+          "olean": "7a5566a53ce99120e5d4a164e1c5a2f560d3e2d301812392b3832eed558f4f62"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.actualFiberCount_sieve_upper' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.actualFiberCount_sieve_upper_absorbed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "EulerCorrection",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:44:30.649530+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/EulerCorrection.olean",
+        "Fractional/EulerCorrection.lean"
+      ],
+      "elapsed_seconds": 55.43700000003446,
+      "source_sha256": "c6bc2f6bbdc09a4bf595bdb96f7e26f38b1792e165085ab61ecede74a8a4af77",
+      "olean_sha256": "cde87529455c64175bc4cecd0b4b814eb72c66243aa2265cf9b300a979632cc6",
+      "artifact_sha256": {
+        "olean": "cde87529455c64175bc4cecd0b4b814eb72c66243aa2265cf9b300a979632cc6"
+      },
+      "import_olean_sha256": {
+        "UniformSieve": "f118ffb76efdcd026ca269c206dc51fc709532be242c38117bfb80a0163a2be1"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.UniformSieve": {
+          "olean": "f118ffb76efdcd026ca269c206dc51fc709532be242c38117bfb80a0163a2be1"
+        },
+        "Mathlib.Tactic": {
+          "olean": "589150e06f904bce5b615763147d60460598bee3ed3c5307ea6f7217d1944ce2",
+          "olean.server": "63861f1d3feac8f000cdf5440c0c41a2feecf535bd699e10cc6ab010497629f6",
+          "olean.private": "7a583cf2dcb428edc2a2feef8e1255f28ffd1a1eeb962a8fb839220b9863bfae",
+          "ir": "d2acca549ca6ac52892c11fc6bd81d362afd993c56a8f0e54f42e150958d11e4",
+          "ir.sig": "b4749cc1cf17ff3865786028c842f042afaacee0923d6825cf1645a9538003a5"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [],
+      "forbidden_axioms": [],
+      "stdout": "",
+      "stderr": "",
+      "printed_declarations": 0
+    },
+    {
+      "module": "CorrectionSummability",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:45:57.794538+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/CorrectionSummability.olean",
+        "Fractional/CorrectionSummability.lean"
+      ],
+      "elapsed_seconds": 56.125,
+      "source_sha256": "a85841150010397913c22c86b42a627bf30a243148db97fef07e8e3247c03fd2",
+      "olean_sha256": "6517f67c1a7d975855efaa92e2947c2dc6c763f4f5a1c3b3850b63b5d94894ee",
+      "artifact_sha256": {
+        "olean": "6517f67c1a7d975855efaa92e2947c2dc6c763f4f5a1c3b3850b63b5d94894ee"
+      },
+      "import_olean_sha256": {
+        "EulerCorrection": "cde87529455c64175bc4cecd0b4b814eb72c66243aa2265cf9b300a979632cc6"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.EulerCorrection": {
+          "olean": "cde87529455c64175bc4cecd0b4b814eb72c66243aa2265cf9b300a979632cc6"
+        },
+        "GoldbachChowla.Analytic.NonnegativeEulerProducts": {
+          "olean": "03096294527fe147e230cc50b57cff10b24a5e067604c129175f5cb9f0313102"
+        },
+        "Mathlib.NumberTheory.EulerProduct.Basic": {
+          "olean": "fd56026d1b27fde71449cf5bd73dfae2a456c8e1476765cb26d8328d6fd708dd",
+          "olean.server": "4a9171ab0f13c70bfb7376fc382be87e98cdbabd725bbdca2f96ae3130031fbd",
+          "olean.private": "25df41d1183f191757e8aa8eaf5642b21417cd6e64493f2a125e8d864694401b",
+          "ir": "32d1af91c39866bd49066f99253012079eb62f5cee374c3e73c77c537e99d735",
+          "ir.sig": "d3caa0a4ea4287f8dd163240c1f150cf38e19cca144725d171b6aeb61ce7dca7"
+        },
+        "Mathlib.Analysis.PSeries": {
+          "olean": "3097a2b67c1655e2b13dc39eced22aada25184b48ddcdcc1869066a4e9d23b05",
+          "olean.server": "c1203e9f297f3db9bf89e5d17cd0e681f42d260c345f73ff7b9f8c6e128a0bae",
+          "olean.private": "211b76c42f6fc35a7aeb29dfe82367a51009f0fbde0242cba66290874c6132d6",
+          "ir": "2486ba1f536045342fc34081b169238b33506c91d94603f49c03154e2cf8bea9",
+          "ir.sig": "b36e687b16c7af8f02f090e0b0e0061cbf56104c065bb3135bc9836f2d5d6964"
+        },
+        "Mathlib.Tactic": {
+          "olean": "589150e06f904bce5b615763147d60460598bee3ed3c5307ea6f7217d1944ce2",
+          "olean.server": "63861f1d3feac8f000cdf5440c0c41a2feecf535bd699e10cc6ab010497629f6",
+          "olean.private": "7a583cf2dcb428edc2a2feef8e1255f28ffd1a1eeb962a8fb839220b9863bfae",
+          "ir": "d2acca549ca6ac52892c11fc6bd81d362afd993c56a8f0e54f42e150958d11e4",
+          "ir.sig": "b4749cc1cf17ff3865786028c842f042afaacee0923d6825cf1645a9538003a5"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [],
+      "forbidden_axioms": [],
+      "stdout": "",
+      "stderr": "",
+      "printed_declarations": 0
+    },
+    {
+      "module": "EulerLogMoment",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:47:16.014872+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/EulerLogMoment.olean",
+        "Fractional/EulerLogMoment.lean"
+      ],
+      "elapsed_seconds": 78.20299999997951,
+      "source_sha256": "ef68e8f6a2be7d907d0ac537aac9e64c29194e6b9d2c6f45eca8eccbd925e4e1",
+      "olean_sha256": "ab936a93b1cf979e5fc82cd5eb889b3e39bea99866694f08108795b8e1b34eb0",
+      "artifact_sha256": {
+        "olean": "ab936a93b1cf979e5fc82cd5eb889b3e39bea99866694f08108795b8e1b34eb0"
+      },
+      "import_olean_sha256": {
+        "CorrectionSummability": "6517f67c1a7d975855efaa92e2947c2dc6c763f4f5a1c3b3850b63b5d94894ee"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.CorrectionSummability": {
+          "olean": "6517f67c1a7d975855efaa92e2947c2dc6c763f4f5a1c3b3850b63b5d94894ee"
+        },
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic": {
+          "olean": "922c2259bce64cc031337c6bdfab418f507f76743ab48874caeb483d2652efdf",
+          "olean.server": "8902454b2866bbe4e7aaec6567eea6216c82345149ba59d148b4359002b7b661",
+          "olean.private": "f042009e8cfd12a26e75e224a83f8a48778ed7321adf57588aa5cf23e19941cd",
+          "ir": "00123b50ba9bf76b74e950ad8697a01340d2201c841cba8453c9901d3be8041d",
+          "ir.sig": "b05f2ef8a7b935fe489c4a753f5648c6fe5c86450458ab97a79174b9ae7bf7fb"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/EulerLogMoment.lean:40:6: warning: Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nFractional/EulerLogMoment.lean:78:42: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nFractional/EulerLogMoment.lean:90:64: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\n",
+      "stderr": "",
+      "printed_declarations": 0
+    },
+    {
+      "module": "CorrectionLogLocal",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:47:09.809793+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/CorrectionLogLocal.olean",
+        "Fractional/CorrectionLogLocal.lean"
+      ],
+      "elapsed_seconds": 57.39099999994505,
+      "source_sha256": "b233f6f62fbfe030db10635d40d2f60735cf812e7e1033b597d091b18f85f88d",
+      "olean_sha256": "ff2869d12e61d5310f0bea7bdc7308bbcd38d68f219a63608b2ad3c764add00d",
+      "artifact_sha256": {
+        "olean": "ff2869d12e61d5310f0bea7bdc7308bbcd38d68f219a63608b2ad3c764add00d"
+      },
+      "import_olean_sha256": {
+        "CorrectionSummability": "6517f67c1a7d975855efaa92e2947c2dc6c763f4f5a1c3b3850b63b5d94894ee"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.CorrectionSummability": {
+          "olean": "6517f67c1a7d975855efaa92e2947c2dc6c763f4f5a1c3b3850b63b5d94894ee"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/CorrectionLogLocal.lean:34:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/CorrectionLogLocal.lean:34:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nFractional/CorrectionLogLocal.lean:53:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/CorrectionLogLocal.lean:53:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nFractional/CorrectionLogLocal.lean:119:22: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/CorrectionLogLocal.lean:119:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n",
+      "stderr": "",
+      "printed_declarations": 0
+    },
+    {
+      "module": "CorrectionUniformBounds",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:45:01.638952+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/CorrectionUniformBounds.olean",
+        "Fractional/CorrectionUniformBounds.lean"
+      ],
+      "elapsed_seconds": 55.96899999992456,
+      "source_sha256": "0dc6de30d43e49cef6988956c7596ed8b32e8fc874c30797542ff7ccf621c266",
+      "olean_sha256": "7021b77e141c62c5920a22d55f024d615f8f1d062521f81fb10b216f10cfd453",
+      "artifact_sha256": {
+        "olean": "7021b77e141c62c5920a22d55f024d615f8f1d062521f81fb10b216f10cfd453"
+      },
+      "import_olean_sha256": {},
+      "import_artifacts_sha256": {
+        "GoldbachChowla.Analytic.PrimeMertensSecond": {
+          "olean": "2495f4e14b9178aa1d62ad8921eb974fc15732210d5b617df04e9def6b8cf22b"
+        },
+        "GoldbachChowla.Analytic.PrimeFactorCardBound": {
+          "olean": "e6ea9a755ab04c9e3db4264e5bc55b77babd7bc81fb483238aa595adf1f24443"
+        },
+        "Mathlib.Tactic": {
+          "olean": "589150e06f904bce5b615763147d60460598bee3ed3c5307ea6f7217d1944ce2",
+          "olean.server": "63861f1d3feac8f000cdf5440c0c41a2feecf535bd699e10cc6ab010497629f6",
+          "olean.private": "7a583cf2dcb428edc2a2feef8e1255f28ffd1a1eeb962a8fb839220b9863bfae",
+          "ir": "d2acca549ca6ac52892c11fc6bd81d362afd993c56a8f0e54f42e150958d11e4",
+          "ir.sig": "b4749cc1cf17ff3865786028c842f042afaacee0923d6825cf1645a9538003a5"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.primeFactors_uniform_loglog_bounds' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "CorrectionMomentBounds",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:48:17.345898+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/CorrectionMomentBounds.olean",
+        "Fractional/CorrectionMomentBounds.lean"
+      ],
+      "elapsed_seconds": 61.31299999996554,
+      "source_sha256": "4056aa613c92f9cd6b5439f6eca7a85bec236b8544c63dd1ffd6013ab8c6ed4f",
+      "olean_sha256": "fbb50c82eec4dd3c634dca90c57061d05a452055b9b24590e3719fec6bdc92f6",
+      "artifact_sha256": {
+        "olean": "fbb50c82eec4dd3c634dca90c57061d05a452055b9b24590e3719fec6bdc92f6"
+      },
+      "import_olean_sha256": {
+        "EulerLogMoment": "ab936a93b1cf979e5fc82cd5eb889b3e39bea99866694f08108795b8e1b34eb0",
+        "CorrectionLogLocal": "ff2869d12e61d5310f0bea7bdc7308bbcd38d68f219a63608b2ad3c764add00d",
+        "CorrectionUniformBounds": "7021b77e141c62c5920a22d55f024d615f8f1d062521f81fb10b216f10cfd453"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.EulerLogMoment": {
+          "olean": "ab936a93b1cf979e5fc82cd5eb889b3e39bea99866694f08108795b8e1b34eb0"
+        },
+        "Fractional.CorrectionLogLocal": {
+          "olean": "ff2869d12e61d5310f0bea7bdc7308bbcd38d68f219a63608b2ad3c764add00d"
+        },
+        "Fractional.CorrectionUniformBounds": {
+          "olean": "7021b77e141c62c5920a22d55f024d615f8f1d062521f81fb10b216f10cfd453"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [],
+      "forbidden_axioms": [],
+      "stdout": "",
+      "stderr": "",
+      "printed_declarations": 0
+    },
+    {
+      "module": "ReciprocalTau",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:48:11.040668+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ReciprocalTau.olean",
+        "Fractional/ReciprocalTau.lean"
+      ],
+      "elapsed_seconds": 61.203000000095926,
+      "source_sha256": "29bff191e9d60dc19b6e2de6e5c86a7ac9b8380662860d27bcb94ca3ab4c3b31",
+      "olean_sha256": "4f04e27d798cb0e6f47c56093657c9b84155cc45b5c7b811e9d1de378d2fd645",
+      "artifact_sha256": {
+        "olean": "4f04e27d798cb0e6f47c56093657c9b84155cc45b5c7b811e9d1de378d2fd645"
+      },
+      "import_olean_sha256": {
+        "UniformSieve": "f118ffb76efdcd026ca269c206dc51fc709532be242c38117bfb80a0163a2be1"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.UniformSieve": {
+          "olean": "f118ffb76efdcd026ca269c206dc51fc709532be242c38117bfb80a0163a2be1"
+        },
+        "GoldbachChowla.Analytic.GYKernelUniform": {
+          "olean": "42b4b77d6950cbe6c35c1734573ef769a018b1ec134850385d7c365da749577f"
+        },
+        "Mathlib.Analysis.SumIntegralComparisons": {
+          "olean": "d6104c29a58bfd54bab4036aec00acbf057b636f39a25c626ff56d003f8c5e1c",
+          "olean.server": "1ebf74ab957d28522409902961a0a7ac07de5390358a2e622b3ca3a4a185ca5e",
+          "olean.private": "5fe51c003c0fd3fb41895430b2653712d68d8e34d03a531636a1f9db46d5b59c",
+          "ir": "775b51472a9b0f5fc2b3d37097d3ff3afd4393fb74849d57abf98caa794f5473",
+          "ir.sig": "ef0eb00c26783b65d5d438a15aebc46bf4e2eb4646fd31999b1b3f14789b88d6"
+        },
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus": {
+          "olean": "cb82ad2e4a2ce93abc3eb16b9fc17c6e80d6018cd81c1fe69683b17339115ff0",
+          "olean.server": "402beb46b8c427253dfb998c07ac1386b2e0fc53a0a599540ee1d4e86eb563ac",
+          "olean.private": "032e7e262b1b1e27228b0cff8c512c3ab2d27f25bdbd635f909fda2e7112aaaf",
+          "ir": "f5c4ceb9166dbae55f58b4e94c28acb79d019bf1979afa9257c66e5c725f4bbf",
+          "ir.sig": "ac373c890845e3c3fc33b49688be02df75230b2b4af997af87d67f05e73fee00"
+        },
+        "Mathlib.Tactic": {
+          "olean": "589150e06f904bce5b615763147d60460598bee3ed3c5307ea6f7217d1944ce2",
+          "olean.server": "63861f1d3feac8f000cdf5440c0c41a2feecf535bd699e10cc6ab010497629f6",
+          "olean.private": "7a583cf2dcb428edc2a2feef8e1255f28ffd1a1eeb962a8fb839220b9863bfae",
+          "ir": "d2acca549ca6ac52892c11fc6bd81d362afd993c56a8f0e54f42e150958d11e4",
+          "ir.sig": "b4749cc1cf17ff3865786028c842f042afaacee0923d6825cf1645a9538003a5"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [],
+      "forbidden_axioms": [],
+      "stdout": "",
+      "stderr": "",
+      "printed_declarations": 0
+    },
+    {
+      "module": "ConvolutionError",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:49:10.397454+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ConvolutionError.olean",
+        "Fractional/ConvolutionError.lean"
+      ],
+      "elapsed_seconds": 59.34299999999348,
+      "source_sha256": "6e1b64644f19e9af1d6d136f61231afd4308e6637ded4e0f2a5e8272b7604bcb",
+      "olean_sha256": "07ce8a792947f8fc130f44c7ec9aa1e70139ee3474a468f4b0a24b2b415cbe33",
+      "artifact_sha256": {
+        "olean": "07ce8a792947f8fc130f44c7ec9aa1e70139ee3474a468f4b0a24b2b415cbe33"
+      },
+      "import_olean_sha256": {
+        "ReciprocalTau": "4f04e27d798cb0e6f47c56093657c9b84155cc45b5c7b811e9d1de378d2fd645"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ReciprocalTau": {
+          "olean": "4f04e27d798cb0e6f47c56093657c9b84155cc45b5c7b811e9d1de378d2fd645"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.reciprocalTauPrefix_real_error' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.twoRootSelbergDenominator_prefix_error' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "MomentCompletion",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:50:05.104862+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/MomentCompletion.olean",
+        "Fractional/MomentCompletion.lean"
+      ],
+      "elapsed_seconds": 54.686999999918044,
+      "source_sha256": "b37ad3b8d1bb4dfe3e8afcbea862616fbfe885f5735e37d77c76a3eb8cdd1aaf",
+      "olean_sha256": "8f7cec2c02de3e9be283882b720d0aeef46654ae552f0c0a988658bec97a4723",
+      "artifact_sha256": {
+        "olean": "8f7cec2c02de3e9be283882b720d0aeef46654ae552f0c0a988658bec97a4723"
+      },
+      "import_olean_sha256": {
+        "ConvolutionError": "07ce8a792947f8fc130f44c7ec9aa1e70139ee3474a468f4b0a24b2b415cbe33",
+        "CorrectionSummability": "6517f67c1a7d975855efaa92e2947c2dc6c763f4f5a1c3b3850b63b5d94894ee"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ConvolutionError": {
+          "olean": "07ce8a792947f8fc130f44c7ec9aa1e70139ee3474a468f4b0a24b2b415cbe33"
+        },
+        "Fractional.CorrectionSummability": {
+          "olean": "6517f67c1a7d975855efaa92e2947c2dc6c763f4f5a1c3b3850b63b5d94894ee"
+        },
+        "Mathlib.Analysis.Normed.Group.InfiniteSum": {
+          "olean": "0a81c82fd89cbe221b042b9a4113d677fed570639b2e5cfcb6ad1fd6e12d4dae",
+          "olean.server": "36c9922cc0ee70dc5acf3f93ea78dd6abbe87fbdda06ebca061d36e440c3ce57",
+          "olean.private": "23d7210b82888d789aa86ea5ee769a0fa6e45fe7db01b73230662be714e8c5f2",
+          "ir": "35500d31f74eb9eb59bc225f92b6259cb17c1d83fd3e9a800e564554271d0695",
+          "ir.sig": "6bb6c8086d6519c507fa365f57ce25dce9c0e4c4c0f1b3a1970c96e40ec3aa58"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.twoRootSelbergDenominator_moment_error' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "UniformSingular",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:49:14.107538+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/UniformSingular.olean",
+        "Fractional/UniformSingular.lean"
+      ],
+      "elapsed_seconds": 56.75,
+      "source_sha256": "b8b69aba25f910539b892d2c8117df4f4e88a8c0844cba02a7989698964d6b75",
+      "olean_sha256": "0810db72d814c3542e3a6294414f9815811ab2c99f0b62f8507fd616c6a2eeb7",
+      "artifact_sha256": {
+        "olean": "0810db72d814c3542e3a6294414f9815811ab2c99f0b62f8507fd616c6a2eeb7"
+      },
+      "import_olean_sha256": {
+        "CorrectionUniformBounds": "7021b77e141c62c5920a22d55f024d615f8f1d062521f81fb10b216f10cfd453"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.CorrectionUniformBounds": {
+          "olean": "7021b77e141c62c5920a22d55f024d615f8f1d062521f81fb10b216f10cfd453"
+        },
+        "GoldbachChowla.Analytic.SingularSeriesPositive": {
+          "olean": "51756be5cca6ca1324b70bf1d1b9ae805965ded01315a891953d037b4c24be4c"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.singularSeries_uniform_loglog_cube' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "UniformDenominator",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:50:59.884958+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/UniformDenominator.olean",
+        "Fractional/UniformDenominator.lean"
+      ],
+      "elapsed_seconds": 54.76599999994505,
+      "source_sha256": "1efecdaef122dee37bc2af06e22d92c048150a9de3869255a30506d6d3a48151",
+      "olean_sha256": "203e323baeb3c5fe1ff3baef3f36268d476447ec3e178b40e4806555b3676889",
+      "artifact_sha256": {
+        "olean": "203e323baeb3c5fe1ff3baef3f36268d476447ec3e178b40e4806555b3676889"
+      },
+      "import_olean_sha256": {
+        "CorrectionMomentBounds": "fbb50c82eec4dd3c634dca90c57061d05a452055b9b24590e3719fec6bdc92f6",
+        "MomentCompletion": "8f7cec2c02de3e9be283882b720d0aeef46654ae552f0c0a988658bec97a4723",
+        "UniformSingular": "0810db72d814c3542e3a6294414f9815811ab2c99f0b62f8507fd616c6a2eeb7"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.CorrectionMomentBounds": {
+          "olean": "fbb50c82eec4dd3c634dca90c57061d05a452055b9b24590e3719fec6bdc92f6"
+        },
+        "Fractional.MomentCompletion": {
+          "olean": "8f7cec2c02de3e9be283882b720d0aeef46654ae552f0c0a988658bec97a4723"
+        },
+        "Fractional.UniformSingular": {
+          "olean": "0810db72d814c3542e3a6294414f9815811ab2c99f0b62f8507fd616c6a2eeb7"
+        },
+        "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics": {
+          "olean": "3989c3259c3222a180184a092324ad97fd6bec1f487d7cdddba7b2d3ba9603c3",
+          "olean.server": "b612f80b72e3a67ae330fd906a3776b355210ad7bf34ba5c68f1cc458b999a2f",
+          "olean.private": "ce48169efd65fb9b5f3f22ce5ac524008918f66b590fb9e14948cd49d293e7f8",
+          "ir": "76aff05446b1fb7da2f75a278d3ead212cbbc188203dd3209badcfcb80db227a",
+          "ir.sig": "e65702edc5d62732b66cb82c4b6e2e2cfc1fb1bd7e91baaa037ec34deef9e65e"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/UniformDenominator.lean:19:16: warning: Variable name `hD` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hD\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'GoldbachChowla.PublicSupplement.Fractional.twoRootSelbergDenominator_uniform_relative' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "SieveLevelSchedule",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:50:07.143956+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/SieveLevelSchedule.olean",
+        "Fractional/SieveLevelSchedule.lean"
+      ],
+      "elapsed_seconds": 53.01599999994505,
+      "source_sha256": "a8dfc70b10c984a7505e40621dd4ad495a1c2f0b67ced798d0222a50da1921bb",
+      "olean_sha256": "1d2b1880ac98abdf24c39fcc953290cac5b0e03589cffeee8cfed9a1c7131f46",
+      "artifact_sha256": {
+        "olean": "1d2b1880ac98abdf24c39fcc953290cac5b0e03589cffeee8cfed9a1c7131f46"
+      },
+      "import_olean_sha256": {},
+      "import_artifacts_sha256": {
+        "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics": {
+          "olean": "3989c3259c3222a180184a092324ad97fd6bec1f487d7cdddba7b2d3ba9603c3",
+          "olean.server": "b612f80b72e3a67ae330fd906a3776b355210ad7bf34ba5c68f1cc458b999a2f",
+          "olean.private": "ce48169efd65fb9b5f3f22ce5ac524008918f66b590fb9e14948cd49d293e7f8",
+          "ir": "76aff05446b1fb7da2f75a278d3ead212cbbc188203dd3209badcfcb80db227a",
+          "ir.sig": "e65702edc5d62732b66cb82c4b6e2e2cfc1fb1bd7e91baaa037ec34deef9e65e"
+        },
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic": {
+          "olean": "922c2259bce64cc031337c6bdfab418f507f76743ab48874caeb483d2652efdf",
+          "olean.server": "8902454b2866bbe4e7aaec6567eea6216c82345149ba59d148b4359002b7b661",
+          "olean.private": "f042009e8cfd12a26e75e224a83f8a48778ed7321adf57588aa5cf23e19941cd",
+          "ir": "00123b50ba9bf76b74e950ad8697a01340d2201c841cba8453c9901d3be8041d",
+          "ir.sig": "b05f2ef8a7b935fe489c4a753f5648c6fe5c86450458ab97a79174b9ae7bf7fb"
+        },
+        "Mathlib.Tactic": {
+          "olean": "589150e06f904bce5b615763147d60460598bee3ed3c5307ea6f7217d1944ce2",
+          "olean.server": "63861f1d3feac8f000cdf5440c0c41a2feecf535bd699e10cc6ab010497629f6",
+          "olean.private": "7a583cf2dcb428edc2a2feef8e1255f28ffd1a1eeb962a8fb839220b9863bfae",
+          "ir": "d2acca549ca6ac52892c11fc6bd81d362afd993c56a8f0e54f42e150958d11e4",
+          "ir.sig": "b4749cc1cf17ff3865786028c842f042afaacee0923d6825cf1645a9538003a5"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.sieveLevel_uniform_log_schedule' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.sieveLevel_error_budget' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "FiberAnalyticMain",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:51:50.902208+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/FiberAnalyticMain.olean",
+        "Fractional/FiberAnalyticMain.lean"
+      ],
+      "elapsed_seconds": 51.0,
+      "source_sha256": "2376b18496fbfac05692a9d7996d22eab260ab8f19063b9cb96db2e6e2be533e",
+      "olean_sha256": "b92c4bbf5e859e7c4df5400f09cde4064750cc6d7da16457e988cf9f1419a1bb",
+      "artifact_sha256": {
+        "olean": "b92c4bbf5e859e7c4df5400f09cde4064750cc6d7da16457e988cf9f1419a1bb"
+      },
+      "import_olean_sha256": {
+        "UniformDenominator": "203e323baeb3c5fe1ff3baef3f36268d476447ec3e178b40e4806555b3676889",
+        "SieveLevelSchedule": "1d2b1880ac98abdf24c39fcc953290cac5b0e03589cffeee8cfed9a1c7131f46"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.UniformDenominator": {
+          "olean": "203e323baeb3c5fe1ff3baef3f36268d476447ec3e178b40e4806555b3676889"
+        },
+        "Fractional.SieveLevelSchedule": {
+          "olean": "1d2b1880ac98abdf24c39fcc953290cac5b0e03589cffeee8cfed9a1c7131f46"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/FiberAnalyticMain.lean:13:5: warning: Variable name `hS` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hS\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nFractional/FiberAnalyticMain.lean:14:5: warning: Variable name `ht` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _ht\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'GoldbachChowla.PublicSupplement.Fractional.affine_sieve_reciprocal_uniform' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "SieveLevelRough",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:50:56.979075+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/SieveLevelRough.olean",
+        "Fractional/SieveLevelRough.lean"
+      ],
+      "elapsed_seconds": 49.82799999997951,
+      "source_sha256": "8e04cb2fd1b5cfa123459769a0f701c6b5aa8f8d7f921bf019f7f7dc31019d0c",
+      "olean_sha256": "f3c31d4a18a3c3be4a8d0600b2bd5ffa7754ce0d693c4c46832a323ad16b5612",
+      "artifact_sha256": {
+        "olean": "f3c31d4a18a3c3be4a8d0600b2bd5ffa7754ce0d693c4c46832a323ad16b5612"
+      },
+      "import_olean_sha256": {
+        "SieveLevelSchedule": "1d2b1880ac98abdf24c39fcc953290cac5b0e03589cffeee8cfed9a1c7131f46"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.SieveLevelSchedule": {
+          "olean": "1d2b1880ac98abdf24c39fcc953290cac5b0e03589cffeee8cfed9a1c7131f46"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.affineSieveLevel_below_rough' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "ActualFiberAnalytic",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:52:44.679991+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ActualFiberAnalytic.olean",
+        "Fractional/ActualFiberAnalytic.lean"
+      ],
+      "elapsed_seconds": 53.76599999994505,
+      "source_sha256": "a404f82a1ba736f894f03bd5be7f91aeb7ec385675b66ca83b980e8bf78e4afe",
+      "olean_sha256": "5122c585791120546d52a10d524772c61b7283f26a2d717a58092ed6261ecf5a",
+      "artifact_sha256": {
+        "olean": "5122c585791120546d52a10d524772c61b7283f26a2d717a58092ed6261ecf5a"
+      },
+      "import_olean_sha256": {
+        "ActualSieveFiber": "267e0fd64914e91c1a344d5cee123e94e786c6b26380bfb78957b90c436af096",
+        "FiberAnalyticMain": "b92c4bbf5e859e7c4df5400f09cde4064750cc6d7da16457e988cf9f1419a1bb",
+        "SieveLevelRough": "f3c31d4a18a3c3be4a8d0600b2bd5ffa7754ce0d693c4c46832a323ad16b5612"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ActualSieveFiber": {
+          "olean": "267e0fd64914e91c1a344d5cee123e94e786c6b26380bfb78957b90c436af096"
+        },
+        "Fractional.FiberAnalyticMain": {
+          "olean": "b92c4bbf5e859e7c4df5400f09cde4064750cc6d7da16457e988cf9f1419a1bb"
+        },
+        "Fractional.SieveLevelRough": {
+          "olean": "f3c31d4a18a3c3be4a8d0600b2bd5ffa7754ce0d693c4c46832a323ad16b5612"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/ActualFiberAnalytic.lean:28:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/ActualFiberAnalytic.lean:28:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nFractional/ActualFiberAnalytic.lean:31:46: warning: Variable name `ha` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _ha\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nFractional/ActualFiberAnalytic.lean:105:6: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/ActualFiberAnalytic.lean:105:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'GoldbachChowla.PublicSupplement.Fractional.actualFiberCount_uniform_primeBox' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "PrimeOuterRemainder",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:50:49.244737+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/PrimeOuterRemainder.olean",
+        "Fractional/PrimeOuterRemainder.lean"
+      ],
+      "elapsed_seconds": 53.79700000002049,
+      "source_sha256": "6f248c4b156604403d287f71079e71058811f185330e6c96d526d5a2988e0b46",
+      "olean_sha256": "87980edee786def28c2248f8854d891e702d1adc0820d46f25df41fde92f55be",
+      "artifact_sha256": {
+        "olean": "87980edee786def28c2248f8854d891e702d1adc0820d46f25df41fde92f55be"
+      },
+      "import_olean_sha256": {
+        "PrimeReciprocal": "f116738053b530c33eb4259e7c3de2054d5df14c47a5fbf04a98083979a28fdd"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.PrimeReciprocal": {
+          "olean": "f116738053b530c33eb4259e7c3de2054d5df14c47a5fbf04a98083979a28fdd"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/PrimeOuterRemainder.lean:54:21: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/PrimeOuterRemainder.lean:54:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'GoldbachChowla.PublicSupplement.Fractional.reciprocalMarkMassFrom_le_kernel' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "ActualOuterEstimate",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:53:30.645065+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ActualOuterEstimate.olean",
+        "Fractional/ActualOuterEstimate.lean"
+      ],
+      "elapsed_seconds": 45.95299999997951,
+      "source_sha256": "ce7a9ef37462a62d2c00afc50612ec2f6a0e414185c947955f92142f8d12aa50",
+      "olean_sha256": "32247d2c5d2c091f89230f0170b4470102cab7fe53306ac393c934d00f4da31c",
+      "artifact_sha256": {
+        "olean": "32247d2c5d2c091f89230f0170b4470102cab7fe53306ac393c934d00f4da31c"
+      },
+      "import_olean_sha256": {
+        "ActualPrimeBox": "42b51cd4235a10b5b277253792ed118197c2015d9869d90d4e624f65f8bbd4c7",
+        "ActualFiberAnalytic": "5122c585791120546d52a10d524772c61b7283f26a2d717a58092ed6261ecf5a",
+        "PrimeOuterRemainder": "87980edee786def28c2248f8854d891e702d1adc0820d46f25df41fde92f55be"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ActualPrimeBox": {
+          "olean": "42b51cd4235a10b5b277253792ed118197c2015d9869d90d4e624f65f8bbd4c7"
+        },
+        "Fractional.ActualFiberAnalytic": {
+          "olean": "5122c585791120546d52a10d524772c61b7283f26a2d717a58092ed6261ecf5a"
+        },
+        "Fractional.PrimeOuterRemainder": {
+          "olean": "87980edee786def28c2248f8854d891e702d1adc0820d46f25df41fde92f55be"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/ActualOuterEstimate.lean:22:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/ActualOuterEstimate.lean:22:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nFractional/ActualOuterEstimate.lean:86:28: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/ActualOuterEstimate.lean:110:25: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/ActualOuterEstimate.lean:86:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nFractional/ActualOuterEstimate.lean:110:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'GoldbachChowla.PublicSupplement.Fractional.actualTripleCost_le_reciprocal_prime_sum_eventually' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "CostBudgetNormalization",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:51:22.682269+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/CostBudgetNormalization.olean",
+        "Fractional/CostBudgetNormalization.lean"
+      ],
+      "elapsed_seconds": 52.79700000002049,
+      "source_sha256": "60bf0e9507778f14c8d8f324a2b2bea9c37ff6ab5af9626e3ea080e06a64ed46",
+      "olean_sha256": "ad35e96a5b14e409272bc56ca0d1e80c4cfafeb6d050184af8b03ccf1c0e3f0f",
+      "artifact_sha256": {
+        "olean": "ad35e96a5b14e409272bc56ca0d1e80c4cfafeb6d050184af8b03ccf1c0e3f0f"
+      },
+      "import_olean_sha256": {
+        "PrimeReciprocal": "f116738053b530c33eb4259e7c3de2054d5df14c47a5fbf04a98083979a28fdd"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.PrimeReciprocal": {
+          "olean": "f116738053b530c33eb4259e7c3de2054d5df14c47a5fbf04a98083979a28fdd"
+        },
+        "GoldbachChowla.Analytic.SingularSeriesPositive": {
+          "olean": "51756be5cca6ca1324b70bf1d1b9ae805965ded01315a891953d037b4c24be4c"
+        },
+        "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics": {
+          "olean": "3989c3259c3222a180184a092324ad97fd6bec1f487d7cdddba7b2d3ba9603c3",
+          "olean.server": "b612f80b72e3a67ae330fd906a3776b355210ad7bf34ba5c68f1cc458b999a2f",
+          "olean.private": "ce48169efd65fb9b5f3f22ce5ac524008918f66b590fb9e14948cd49d293e7f8",
+          "ir": "76aff05446b1fb7da2f75a278d3ead212cbbc188203dd3209badcfcb80db227a",
+          "ir.sig": "e65702edc5d62732b66cb82c4b6e2e2cfc1fb1bd7e91baaa037ec34deef9e65e"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.native_sieve_error_eventually_le' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "ActualCostAsymptotic",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:54:21.641328+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ActualCostAsymptotic.olean",
+        "Fractional/ActualCostAsymptotic.lean"
+      ],
+      "elapsed_seconds": 50.98499999998603,
+      "source_sha256": "5a89d02bf5847d4a24c0040c8b44b9f437a40310d832ae581209835d8faf218a",
+      "olean_sha256": "1954c329fcecb210c56b5e40dc5f0a4ed51b3cd24d822c5e9d50e5a96219dc03",
+      "artifact_sha256": {
+        "olean": "1954c329fcecb210c56b5e40dc5f0a4ed51b3cd24d822c5e9d50e5a96219dc03"
+      },
+      "import_olean_sha256": {
+        "ActualOuterEstimate": "32247d2c5d2c091f89230f0170b4470102cab7fe53306ac393c934d00f4da31c",
+        "CostBudgetNormalization": "ad35e96a5b14e409272bc56ca0d1e80c4cfafeb6d050184af8b03ccf1c0e3f0f"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ActualOuterEstimate": {
+          "olean": "32247d2c5d2c091f89230f0170b4470102cab7fe53306ac393c934d00f4da31c"
+        },
+        "Fractional.CostBudgetNormalization": {
+          "olean": "ad35e96a5b14e409272bc56ca0d1e80c4cfafeb6d050184af8b03ccf1c0e3f0f"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "Fractional/ActualCostAsymptotic.lean:81:71: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFractional/ActualCostAsymptotic.lean:81:71: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'GoldbachChowla.PublicSupplement.Fractional.actualTripleCost_eventually_le_certificate_add' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.actualTripleCost_kappa64_native_bound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 2
+    },
+    {
+      "module": "ActualCostFinal",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:54:21.368399+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/ActualCostFinal.olean",
+        "Fractional/ActualCostFinal.lean"
+      ],
+      "elapsed_seconds": 50.71900000004098,
+      "source_sha256": "a765ca2bba51ddd0eeda80b2339ef9b56ed54f66ab18c5b23fa57308a5fb79ec",
+      "olean_sha256": "a829ce784f6aefe4843e4897a3af9a6e12bd6eedbbb215bb6120db4e965c25cb",
+      "artifact_sha256": {
+        "olean": "a829ce784f6aefe4843e4897a3af9a6e12bd6eedbbb215bb6120db4e965c25cb"
+      },
+      "import_olean_sha256": {
+        "ActualOuterEstimate": "32247d2c5d2c091f89230f0170b4470102cab7fe53306ac393c934d00f4da31c",
+        "CostBudgetNormalization": "ad35e96a5b14e409272bc56ca0d1e80c4cfafeb6d050184af8b03ccf1c0e3f0f"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.ActualOuterEstimate": {
+          "olean": "32247d2c5d2c091f89230f0170b4470102cab7fe53306ac393c934d00f4da31c"
+        },
+        "Fractional.CostBudgetNormalization": {
+          "olean": "ad35e96a5b14e409272bc56ca0d1e80c4cfafeb6d050184af8b03ccf1c0e3f0f"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.actualTripleCost_eventually_le_displayed' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.actualTripleCost_eventually_le_one_tenth' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.actualTripleCost_displayed_native_bound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 3
+    },
+    {
+      "module": "AffineAnalyticSieve",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:52:42.767137+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/AffineAnalyticSieve.olean",
+        "Fractional/AffineAnalyticSieve.lean"
+      ],
+      "elapsed_seconds": 51.84399999992456,
+      "source_sha256": "d84fadec9010295e1a141abfdce6a1115ded94d830e4436e809842cdfc6a2e44",
+      "olean_sha256": "a7e729391bfc93f8820720c56d1814cad28936586b5bb1d19d4d3772da07e464",
+      "artifact_sha256": {
+        "olean": "a7e729391bfc93f8820720c56d1814cad28936586b5bb1d19d4d3772da07e464"
+      },
+      "import_olean_sha256": {
+        "FiberAnalyticMain": "b92c4bbf5e859e7c4df5400f09cde4064750cc6d7da16457e988cf9f1419a1bb",
+        "AffineSieveApplication": "7a5566a53ce99120e5d4a164e1c5a2f560d3e2d301812392b3832eed558f4f62"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.FiberAnalyticMain": {
+          "olean": "b92c4bbf5e859e7c4df5400f09cde4064750cc6d7da16457e988cf9f1419a1bb"
+        },
+        "Fractional.AffineSieveApplication": {
+          "olean": "7a5566a53ce99120e5d4a164e1c5a2f560d3e2d301812392b3832eed558f4f62"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.affine_interval_sieve_uniform' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 1
+    },
+    {
+      "module": "CorrectionMomentAudit",
+      "status": "passed",
+      "returncode": 0,
+      "checked_utc": "2026-12-04T14:51:39.353633+00:00",
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "<lean>",
+        "-j1",
+        "-o",
+        "<temporary-artifacts>/CorrectionMomentAudit.olean",
+        "Fractional/CorrectionMomentAudit.lean"
+      ],
+      "elapsed_seconds": 50.10899999993853,
+      "source_sha256": "10a34aad40a39e05de8eba9c0ffe7e17aca5ec24c7569f309e2e098ba4cb4282",
+      "olean_sha256": "c2f07571571c50581b9f446d08e2a9eb31c8896e10a4c71a580e4191248a315b",
+      "artifact_sha256": {
+        "olean": "c2f07571571c50581b9f446d08e2a9eb31c8896e10a4c71a580e4191248a315b"
+      },
+      "import_olean_sha256": {
+        "CorrectionMomentBounds": "fbb50c82eec4dd3c634dca90c57061d05a452055b9b24590e3719fec6bdc92f6"
+      },
+      "import_artifacts_sha256": {
+        "Fractional.CorrectionMomentBounds": {
+          "olean": "fbb50c82eec4dd3c634dca90c57061d05a452055b9b24590e3719fec6bdc92f6"
+        }
+      },
+      "dependency_context": {
+        "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+        "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "forbidden_axioms": [],
+      "stdout": "'GoldbachChowla.PublicSupplement.Fractional.twoRootCorrection_absolute_summable' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.twoRootCorrection_hasSum' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.multiplicative_log_summable_of_local_bounds' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.twoRootCorrection_log_summable_bound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GoldbachChowla.PublicSupplement.Fractional.twoRootCorrection_uniform_moments' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": "",
+      "printed_declarations": 5
+    }
+  ],
+  "axiom_allowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "base_source_count": 388,
+  "base_source_bytes_unchanged": true,
+  "base_was_rebuilt": false,
+  "dependency_context": {
+    "base_toolchain_sha256": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+    "base_lake_manifest_sha256": "0306971232a14d79cba605719744e30a6090ed7597c27dd1a84d6b01732dff97",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "base_source_snapshot_sha256": "8c88e203326738056093c164eb0f4496615ef4a23b5ee030ca1b44bb5dba5494"
+  },
+  "displayed_local_arithmetic_sieve_theorem_formalized": true,
+  "terminal_theorem": "GoldbachChowla.PublicSupplement.Fractional.actualTripleCost_eventually_le_displayed",
+  "exact_certificate_plus_epsilon_actual_cost_formalized": true,
+  "asymptotic_terminal_theorem": "GoldbachChowla.PublicSupplement.Fractional.actualTripleCost_kappa64_native_bound",
+  "complete_reflected_core_formalized": false,
+  "scope": "Only the explicitly compiled supplementary declarations. Named actual-cost terminals are checked only when included. The complete reflected-core inequality and Goldbach remain open."
+}

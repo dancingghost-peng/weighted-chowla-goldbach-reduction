@@ -1,0 +1,7 @@
+import Fractional.CorrectionMomentBounds
+
+#print axioms GoldbachChowla.PublicSupplement.Fractional.twoRootCorrection_absolute_summable
+#print axioms GoldbachChowla.PublicSupplement.Fractional.twoRootCorrection_hasSum
+#print axioms GoldbachChowla.PublicSupplement.Fractional.multiplicative_log_summable_of_local_bounds
+#print axioms GoldbachChowla.PublicSupplement.Fractional.twoRootCorrection_log_summable_bound
+#print axioms GoldbachChowla.PublicSupplement.Fractional.twoRootCorrection_uniform_moments

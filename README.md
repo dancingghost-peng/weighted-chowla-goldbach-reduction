@@ -4,7 +4,18 @@ Updated: **2026-12-04**.
 
 This repository contains the Lean formalization and verification materials for a conditional reduction of binary Goldbach to an explicit one-sided weighted reflected-correlation budget. Ordinary distribution, arithmetic mass and tail estimates are supplied internally by proved theorems. The reflected-core budget remains the stated open hypothesis.
 
-**Release verification: passed.** All 430 Lean source modules, 46,047 public theorems and 47,566 owned declarations passed the source build, freshness and axiom checks. See the [release verification](RELEASE_VERIFICATION.md).
+**Baseline verification: passed.** The original 430-module `lean/` project, including 46,047 public theorems and 47,566 owned declarations, retains its source-build, freshness and complete declaration-audit evidence. The new supplement is checked separately; the baseline audit does not cover its additional sources. See the [release verification](RELEASE_VERIFICATION.md).
+
+## Fractional prime marking supplement: 2026-12-04
+
+The [new technical README](supplements/fractional-marking-20261204/README.md) records the date, methods, proof route and results for a specified three-prime by three-prime arithmetic cost. Continuous fractional marking, a two-sided affine parameterization, an optimized Selberg sieve, uniform correction moments and an exact 4096-cell integral certificate give
+
+$$
+C_s(N)\le(\kappa_{64}+\varepsilon)\frac{\mathfrak S(N)|J_N|}{\log N},\qquad
+\kappa_{64}=\frac{199791586544453}{2000000000000000},
+$$
+
+for every fixed shell, every fixed $\varepsilon>0$, and all sufficiently large even $N$. A separate eventual bound uses the fixed coefficient $0.0998957933$. The [64 supplemental Lean modules](supplements/fractional-marking-20261204/lean/Fractional/) and their [separate verification record](supplements/fractional-marking-20261204/verification/verification.json) establish this local cost estimate. The complete reflected-core budget remains open.
 
 ## Mathematical scope
 
@@ -45,15 +56,16 @@ python scripts/audit.py --build-report audit/official_lake_build.json
 python scripts/check_readme.py
 ```
 
-For an external runtime, the build accepts `--lean-bin` and `--lake-bin`; the audit accepts `--bin` pointing to its executable directory. The build uses the unmodified native Lake CLI, rebuilds stale modules in dependency order, and ends with an aggregate build and rehashed freshness check. It covers all 430 local sources, including vendored sources and the separate audit module.
+For an external runtime, the build accepts `--lean-bin` and `--lake-bin`; the audit accepts `--bin` pointing to its executable directory. The build uses the unmodified native Lake CLI, rebuilds stale modules in dependency order, and ends with an aggregate build and rehashed freshness check. It covers the 430 baseline sources, including vendored sources and the separate audit module. Build the additional supplement with its [verification script](supplements/fractional-marking-20261204/lean/verify_fractional.py), following its technical README.
 
 The [audit method](lean/docs/AuditMethod.md) checks every project-owned declaration in the elaborated environment, including private and generated declarations, prints full types, and inspects axiom dependencies with Lean's public API. Only `propext`, `Classical.choice` and `Quot.sound` are permitted. Dependency revisions, tracked-source cleanliness and unchanged source hashes are checked.
 
 - [Official Lake build](lean/audit/official_lake_build.json)
 - [Complete declaration audit](lean/audit/audit_result.json)
-- [README link check](lean/audit/readme_review.json)
+- [Baseline README link check](lean/audit/readme_review.json)
+- [Current English documentation check](supplements/fractional-marking-20261204/verification/documentation_check.json)
 
-The three supported verification scripts are included in this repository. The scope guide distinguishes explanatory prose from formal statements.
+The three supported baseline verification scripts are included in this repository. The supplement has its own additional verifier. The scope guide distinguishes explanatory prose from formal statements.
 
 ## AI contribution
 

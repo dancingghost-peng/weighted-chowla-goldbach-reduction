@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "checked_file_references": 95613,
+  "checked_file_references": 95733,
   "issues": [],
-  "scope": "All Markdown file links and repository JSON file references resolve within this code-only repository; upstream URLs, upstream path identities and locked dependency configuration names are provenance or dependency metadata."
+  "scope": "All current public Markdown links and JSON source/file references resolve inside the code-only repository. Upstream identities, compiled artifacts and toolchain placeholders are dependency metadata."
 }

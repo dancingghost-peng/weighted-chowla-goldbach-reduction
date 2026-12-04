@@ -738,5 +738,19 @@
       "original_sha256": "e8286bf37f17a864bc232b1e55e609cc3f6128ea5924a68e27c771bff2ec4bc7",
       "published_sha256": "e8286bf37f17a864bc232b1e55e609cc3f6128ea5924a68e27c771bff2ec4bc7"
     }
+  ],
+  "baseline_export_scope": "The existing source_bytes and evidence arrays describe the original baseline export, and have not been extended to imply a combined declaration audit.",
+  "supplemental_exports": [
+    {
+      "date": "2026-12-04",
+      "path": "supplements/fractional-marking-20261204",
+      "module_count": 64,
+      "source_bytes_preserved": true,
+      "verification_record": "supplements/fractional-marking-20261204/verification/verification.json",
+      "verification_sha256": "903872be90c8cba1b9660b1eaec68b3c026f9f27e0c9ab08ba39f0907294fbc0",
+      "source_manifest": "supplements/fractional-marking-20261204/verification/source_manifest.json",
+      "source_manifest_sha256": "5d4d8350fef860d74aa00a99e68099349a31002fd36f14937e3740433c76e87b",
+      "normalization": "The portable verifier emits relative source names and abstract compiler/build labels. No Lean proof source bytes were changed. Host-local development reports and manuscript files are excluded."
+    }
   ]
 }

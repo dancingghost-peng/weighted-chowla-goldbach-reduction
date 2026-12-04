@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-04",
+  "status": "passed",
+  "english_only": true,
+  "issues": [],
+  "markdown_files": [
+    {
+      "file": "README.md",
+      "sha256": "dbe8a19e5b3f61d1df2d579593f490082cf2dd35a1020565eee6d76b2ac2a497",
+      "link_count": 15
+    },
+    {
+      "file": "RELEASE_VERIFICATION.md",
+      "sha256": "cd565061f51e1676cdf70069d24451acc005d8c892645bd3416718583d574e39",
+      "link_count": 11
+    },
+    {
+      "file": "THIRD_PARTY_NOTICES.md",
+      "sha256": "847e45ad9edba6167757b7f294f1ae6255884e6e377c2a7a044edd77395f1ca3",
+      "link_count": 19
+    },
+    {
+      "file": "lean/README.md",
+      "sha256": "abf1d8945bef467003097a54e04bf616423b81cf28f683773eed10788509b665",
+      "link_count": 10
+    },
+    {
+      "file": "lean/docs/AuditMethod.md",
+      "sha256": "0f8514aea3cedaa87bceb80cb8577f23f21d32a7d03a7ff4ef29534dbd6f290a",
+      "link_count": 1
+    },
+    {
+      "file": "lean/docs/FULL_MANUSCRIPT_ALIGNMENT.md",
+      "sha256": "c933e77261c9856c0c9bbd19ca5da759a9ab720b6fb989521f8633eb5df28a38",
+      "link_count": 0
+    },
+    {
+      "file": "supplements/fractional-marking-20261204/README.md",
+      "sha256": "66aad205f848c77c7985b2e7497105025cc7c52283b48097bac9d83f0df7ba2d",
+      "link_count": 37
+    }
+  ],
+  "scope": "Current public Markdown links and English documentation; not a mathematical audit."
+}

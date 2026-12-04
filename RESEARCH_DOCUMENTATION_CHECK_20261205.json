@@ -1,11 +1,12 @@
 {
   "status": "passed",
   "date": "2026-12-05",
-  "scope": "English research documentation and local links only; no new Lean verification is asserted",
-  "documents": [
-    "README.md",
-    "RESEARCH_README_20261205.md"
-  ],
-  "checked_local_links": 20,
-  "issues": []
+  "scope": "All public Markdown local links and the new Type II public documentation/evidence; Lean verification is recorded separately.",
+  "checked_public_markdown_files": 10,
+  "checked_local_links": 119,
+  "new_typeii_docs_and_evidence_files_checked_for_host_paths": 55,
+  "issues": [],
+  "warnings": [],
+  "lean_verification_record": "supplements/typeii-defects-20261205/verification/verification.json",
+  "math_scope_record": "supplements/typeii-defects-20261205/verification/FORMAL_SCOPE_AUDIT.md"
 }

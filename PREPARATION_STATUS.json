@@ -31,7 +31,7 @@
   "published_branch": "main",
   "published_on": "2026-12-04",
   "published_source_commit": "ab3e4aac45c366c68bdd938706a9ee620e8cac9c",
-  "verification_scope": "Historical baseline lean/ project only: 430 modules at source commit ab3e4aac45c366c68bdd938706a9ee620e8cac9c. The 64-module supplement is independently verified.",
+  "verification_scope": "Historical baseline lean/ project only: 430 modules at source commit ab3e4aac45c366c68bdd938706a9ee620e8cac9c. The 64-module fractional supplement and the 9-module finite Type II supplement are independently verified.",
   "verification_counts_scope": "Historical baseline declaration audit; excludes supplemental modules.",
   "publication_status_scope": "Existing published_* fields describe the baseline publication. Git history identifies the supplemental publication revision.",
   "supplementary_verification": {
@@ -48,13 +48,32 @@
       "verification_record": "supplements/fractional-marking-20261204/verification/verification.json",
       "source_manifest": "supplements/fractional-marking-20261204/verification/source_manifest.json",
       "complete_reflected_core_formalized": false
+    },
+    "typeii_defects_20261205": {
+      "status": "passed",
+      "module_count": 9,
+      "clean_build": true,
+      "complete_owned_declaration_audit": true,
+      "audited_declarations": 160,
+      "private_declarations": 0,
+      "theorems": 127,
+      "axiom_union": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verification_record": "supplements/typeii-defects-20261205/verification/verification.json",
+      "source_manifest": "supplements/typeii-defects-20261205/verification/source_manifest.json",
+      "unconditional_support_cardinality_proved": false,
+      "complete_reflected_core_formalized": false
     }
   },
   "research_update": {
     "date": "2026-12-05",
     "readme": "RESEARCH_README_20261205.md",
-    "new_typeii_formalization_status": "in_progress",
+    "new_typeii_formalization_status": "finite_modules_verified",
     "new_analytic_applications_fully_formalized": false,
-    "complete_reflected_core_proved": false
+    "complete_reflected_core_proved": false,
+    "finite_supplement_readme": "supplements/typeii-defects-20261205/README.md"
   }
 }

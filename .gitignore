@@ -11,6 +11,7 @@ manuscript/
 *.synctex.gz
 !lean/audit/**/*.log
 !lean/third_party/**/*.log
+!supplements/typeii-defects-20261205/verification/**/*.log
 supplements/**/lean/build/
 supplements/**/lean/Fractional/audit/
 **/*.olean.private

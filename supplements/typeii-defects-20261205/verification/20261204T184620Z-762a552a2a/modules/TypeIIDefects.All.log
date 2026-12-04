@@ -1,0 +1,53 @@
+GoldbachChowla.goldbach_of_one_fifth_weighted_reflection_budget (s : GoldbachChowla.Shell) :
+  ∃ c0,
+    ∀ (p : GoldbachChowla.FixedParameters),
+      c0 ≤ p.cutoffPow →
+        (GoldbachChowla.EventuallyEven fun N =>
+            GoldbachChowla.actualCore s p N ≤ GoldbachChowla.actualBudget s p N / 5) →
+          GoldbachChowla.EventuallyEven fun N =>
+            1 / 30 * GoldbachChowla.mainScale s N ≤ GoldbachChowla.primePairMass s N ∧
+              0 < GoldbachChowla.primePairMass s N ∧ GoldbachChowla.Represents N
+GoldbachChowla.goldbach_mass_of_one_thirtieth_weighted_reflection_budget (s : GoldbachChowla.Shell) :
+  ∃ c0,
+    ∀ (p : GoldbachChowla.FixedParameters),
+      c0 ≤ p.cutoffPow →
+        GoldbachChowla.ActualCoreBudget s p →
+          GoldbachChowla.EventuallyEven fun N =>
+            1 / 5 * GoldbachChowla.mainScale s N ≤ GoldbachChowla.primePairMass s N ∧
+              0 < GoldbachChowla.primePairMass s N ∧ GoldbachChowla.Represents N
+GoldbachChowla.TypeIIDefects.actualSignedTypeIIInner_support_identity (s : GoldbachChowla.Shell) (N p V : ℕ)
+  (ds vs : Finset ℕ) :
+  GoldbachChowla.TypeIIDefects.actualSignedTypeIIInner s N p V ds vs ^ 2 =
+    (∑ z ∈ GoldbachChowla.TypeIIDefects.actualTypeIISupport s N p V ds vs, GoldbachChowla.muR z.1 ^ 2) *
+        ∑ z ∈ GoldbachChowla.TypeIIDefects.actualTypeIISupport s N p V ds vs,
+          GoldbachChowla.TypeIIDefects.rawTypeIIEntry s N p V z.1 z.2 ^ 2 -
+      1 / 2 *
+        ∑ z ∈ GoldbachChowla.TypeIIDefects.actualTypeIISupport s N p V ds vs,
+          ∑ w ∈ GoldbachChowla.TypeIIDefects.actualTypeIISupport s N p V ds vs,
+            (GoldbachChowla.muR z.1 * GoldbachChowla.TypeIIDefects.rawTypeIIEntry s N p V w.1 w.2 -
+                GoldbachChowla.muR w.1 * GoldbachChowla.TypeIIDefects.rawTypeIIEntry s N p V z.1 z.2) ^
+              2
+GoldbachChowla.TypeIIDefects.actualSignedTypeIIBox_main_scale_of_support_count (s : GoldbachChowla.Shell) (N V : ℕ)
+  (ps ds vs : Finset ℕ) (Cp Cs P M H : ℝ) (hN : 1 < N) (hCs : 0 ≤ Cs) (hM : 0 ≤ M) (hH : 0 ≤ H)
+  (hprod : ∀ z ∈ GoldbachChowla.TypeIIDefects.TypeIIBox ds vs, 1 < z.1 * z.2 ∧ z.2 ≤ z.1 * z.2)
+  (hprimes : ∑ p ∈ ps, Real.log ↑p ≤ Cp * P)
+  (hcard :
+    ∀ p ∈ ps, ↑(GoldbachChowla.TypeIIDefects.actualTypeIISupport s N p V ds vs).card ≤ Cs * M * H / Real.log ↑N) :
+  |GoldbachChowla.TypeIIDefects.actualSignedTypeIIBox s N V ps ds vs| ≤
+    Cp * Cs * GoldbachChowla.TypeIIDefects.actualSourceHeight * (P * M * H) / Real.log ↑N
+GoldbachChowla.TypeIIDefects.actualWeightedCellCenter_minimizes (s : GoldbachChowla.Shell) (N p V : ℕ)
+  (cell : Finset (ℕ × ℕ)) (c : ℝ) :
+  GoldbachChowla.TypeIIDefects.weightedSqError cell (GoldbachChowla.TypeIIDefects.actualSamplingWeight V)
+      (GoldbachChowla.TypeIIDefects.actualReflectedSource s N p)
+      (GoldbachChowla.TypeIIDefects.actualWeightedCellCenter s N p V cell) ≤
+    GoldbachChowla.TypeIIDefects.weightedSqError cell (GoldbachChowla.TypeIIDefects.actualSamplingWeight V)
+      (GoldbachChowla.TypeIIDefects.actualReflectedSource s N p) c
+GoldbachChowla.TypeIIDefects.actualSignedTypeIIBox_eq_low_add_high (s : GoldbachChowla.Shell) (N V R : ℕ)
+  (ps ds vs : Finset ℕ) :
+  GoldbachChowla.TypeIIDefects.actualSignedTypeIIBox s N V ps ds vs =
+    GoldbachChowla.TypeIIDefects.lowProductSignedTypeIIBox s N V R ps ds vs +
+      GoldbachChowla.TypeIIDefects.highProductSignedTypeIIBox s N V R ps ds vs
+GoldbachChowla.TypeIIDefects.highProductTypeIISupport_subset_actual (s : GoldbachChowla.Shell) (N p V R : ℕ)
+  (ds vs : Finset ℕ) :
+  GoldbachChowla.TypeIIDefects.highProductTypeIISupport s N p V R ds vs ⊆
+    GoldbachChowla.TypeIIDefects.actualTypeIISupport s N p V ds vs

@@ -1,0 +1,26 @@
+import TypeIIDefects.FiniteDefects
+import TypeIIDefects.FiniteDefectsAudit
+import TypeIIDefects.WeightedProjection
+import TypeIIDefects.ProductRelations
+import TypeIIDefects.ArithmeticKernel
+import TypeIIDefects.RoughCoefficient
+import TypeIIDefects.ActualTypeII
+import TypeIIDefects.HighProductKernel
+import GoldbachChowla.Assembly.WeightedReflectionReduction
+
+/-!
+# Verified finite Type II supplement and its existing closure interface
+
+The imported complete-core theorem is unchanged. The new finite identities,
+actual-source definitions, and weighted projection do not prove its remaining
+arithmetic budget hypothesis. In particular, the support-count premise in
+`actualSignedTypeIIBox_main_scale_of_support_count` is explicit.
+-/
+
+#check GoldbachChowla.goldbach_of_one_fifth_weighted_reflection_budget
+#check GoldbachChowla.goldbach_mass_of_one_thirtieth_weighted_reflection_budget
+#check GoldbachChowla.TypeIIDefects.actualSignedTypeIIInner_support_identity
+#check GoldbachChowla.TypeIIDefects.actualSignedTypeIIBox_main_scale_of_support_count
+#check GoldbachChowla.TypeIIDefects.actualWeightedCellCenter_minimizes
+#check GoldbachChowla.TypeIIDefects.actualSignedTypeIIBox_eq_low_add_high
+#check GoldbachChowla.TypeIIDefects.highProductTypeIISupport_subset_actual

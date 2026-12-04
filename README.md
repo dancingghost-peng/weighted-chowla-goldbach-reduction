@@ -4,11 +4,13 @@ Updated: **2026-12-05**.
 
 This repository contains the Lean formalization and verification materials for a conditional reduction of binary Goldbach to an explicit one-sided weighted reflected-correlation budget. Ordinary distribution, arithmetic mass and tail estimates are supplied internally by proved theorems. The reflected-core budget remains the stated open hypothesis.
 
-**Baseline verification: passed.** The original 430-module `lean/` project, including 46,047 public theorems and 47,566 owned declarations, retains its source-build, freshness and complete declaration-audit evidence. The new supplement is checked separately; the baseline audit does not cover its additional sources. See the [release verification](RELEASE_VERIFICATION.md).
+**Baseline verification: passed.** The original 430-module `lean/` project, including 46,047 public theorems and 47,566 owned declarations, retains its source-build, freshness and complete declaration-audit evidence. The supplements are checked separately; the baseline audit does not cover their additional sources. See the [release verification](RELEASE_VERIFICATION.md).
 
 ## Current research route: 2026-12-05
 
-The [current technical README](RESEARCH_README_20261205.md) states the precise conditional Goldbach theorem, the interfaces to the existing proof, and the subsequent Type II research. It distinguishes published Lean results from new analytic derivations and formalization in progress. Retaining the exact Cauchy square defect recovers a single-box `O(N / log N)` research bound; the required explicit global signed budget remains open.
+The [current technical README](RESEARCH_README_20261205.md) states the precise conditional Goldbach theorem, the interfaces to the existing proof, and the subsequent Type II research. It distinguishes finite Lean results from analytic applications awaiting formal bridges. Retaining the exact Cauchy square defect recovers a single-box `O(N / log N)` research bound; the required explicit global signed budget remains open.
+
+The [finite Type II supplement](supplements/typeii-defects-20261205/README.md) contains nine Lean modules for exact square defects, weighted projection, genuine truncated Mangoldt coefficients, product identities, complete rough-divisor aggregation, the actual signed finite sum and its exact low/high product split. Its main-scale implication retains the support-cardinality estimate as an explicit hypothesis. The [separate verification record](supplements/typeii-defects-20261205/verification/verification.json) covers this finite scope; it does not establish the open `0.0733998821` remainder target.
 
 ## Fractional prime marking supplement: 2026-12-04
 
@@ -60,16 +62,17 @@ python scripts/audit.py --build-report audit/official_lake_build.json
 python scripts/check_readme.py
 ```
 
-For an external runtime, the build accepts `--lean-bin` and `--lake-bin`; the audit accepts `--bin` pointing to its executable directory. The build uses the unmodified native Lake CLI, rebuilds stale modules in dependency order, and ends with an aggregate build and rehashed freshness check. It covers the 430 baseline sources, including vendored sources and the separate audit module. Build the additional supplement with its [verification script](supplements/fractional-marking-20261204/lean/verify_fractional.py), following its technical README.
+For an external runtime, the build accepts `--lean-bin` and `--lake-bin`; the audit accepts `--bin` pointing to its executable directory. The build uses the unmodified native Lake CLI, rebuilds stale modules in dependency order, and ends with an aggregate build and rehashed freshness check. It covers the 430 baseline sources, including vendored sources and the separate audit module. The fractional-marking [verification script](supplements/fractional-marking-20261204/lean/verify_fractional.py) and the finite Type II [verification script](supplements/typeii-defects-20261205/lean/verify_typeii.py) build their respective supplements; follow each technical README.
 
 The [audit method](lean/docs/AuditMethod.md) checks every project-owned declaration in the elaborated environment, including private and generated declarations, prints full types, and inspects axiom dependencies with Lean's public API. Only `propext`, `Classical.choice` and `Quot.sound` are permitted. Dependency revisions, tracked-source cleanliness and unchanged source hashes are checked.
 
 - [Official Lake build](lean/audit/official_lake_build.json)
 - [Complete declaration audit](lean/audit/audit_result.json)
 - [Baseline README link check](lean/audit/readme_review.json)
-- [Current English documentation check](supplements/fractional-marking-20261204/verification/documentation_check.json)
+- [December 4 English documentation check](supplements/fractional-marking-20261204/verification/documentation_check.json)
+- [Current public Markdown check](RESEARCH_DOCUMENTATION_CHECK_20261205.json)
 
-The three supported baseline verification scripts are included in this repository. The supplement has its own additional verifier. The scope guide distinguishes explanatory prose from formal statements.
+The three supported baseline verification scripts are included in this repository. Each supplement has its own additional verifier. The scope guide distinguishes explanatory prose from formal statements.
 
 ## AI contribution
 

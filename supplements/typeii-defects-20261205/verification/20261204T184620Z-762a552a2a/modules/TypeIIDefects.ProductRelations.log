@@ -1,0 +1,7 @@
+'GoldbachChowla.TypeIIDefects.product_shifted_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.product_mixed_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.product_determinant' depends on axioms: [propext, Quot.sound]
+'GoldbachChowla.TypeIIDefects.productLine_shifted_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.productLine_determinant' depends on axioms: [propext, Quot.sound]
+'GoldbachChowla.TypeIIDefects.productLine_quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.product_sr_difference_determinant' depends on axioms: [propext, Quot.sound]

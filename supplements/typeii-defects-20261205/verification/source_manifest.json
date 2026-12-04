@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-05",
+  "module_count": 9,
+  "scope": "Finite TypeIIDefects supplement only; no unconditional support-cardinality estimate, reflected-core budget, or complete Goldbach proof.",
+  "source_bytes_preserved_from_verified_snapshot": true,
+  "source_sha256": {
+    "supplements/typeii-defects-20261205/lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "supplements/typeii-defects-20261205/lean/TypeIIDefects/ActualTypeII.lean": "b00e97dcd58500fa5af3b7a5cd5569ef34a1e5cf04e37221d924a0574ef2b348",
+    "supplements/typeii-defects-20261205/lean/TypeIIDefects/All.lean": "fbeccefb53453aa242d0087a06d0be4b22551fee62b7854de87baaa056868abf",
+    "supplements/typeii-defects-20261205/lean/TypeIIDefects/ArithmeticKernel.lean": "f2c244411162194339415238d92aeb28dc2235f704bfbdb88ade8266cd98fdd3",
+    "supplements/typeii-defects-20261205/lean/TypeIIDefects/FiniteDefects.lean": "846c27f2f19a680d7d6e528543df67fb4e8971e58a94caf12b258d079475369c",
+    "supplements/typeii-defects-20261205/lean/TypeIIDefects/FiniteDefectsAudit.lean": "e259cbbf4d91909c309635f5bcc24b014bac1db5944163dfc653876916fcbc66",
+    "supplements/typeii-defects-20261205/lean/TypeIIDefects/HighProductKernel.lean": "8223581fb48b68a3fadf2b99be6e190517c4a158b77e2cbe12f305f8fa8cf09a",
+    "supplements/typeii-defects-20261205/lean/TypeIIDefects/ProductRelations.lean": "a8690c2035a1f63b0721444952b1e80de0e736b5a3e7b38a1ca0fa3a2e28fa2c",
+    "supplements/typeii-defects-20261205/lean/TypeIIDefects/RoughCoefficient.lean": "13ec01eba84c8934599b272a70d2b16ce8c0600921ff424fc714f9f1c6311cb2",
+    "supplements/typeii-defects-20261205/lean/TypeIIDefects/WeightedProjection.lean": "0ed77270970814028c05d1de8093dcca428cab4b82531ee34fbb040f7a5a6374",
+    "supplements/typeii-defects-20261205/lean/verify_typeii.py": "38d6e54fc2c9cde6d296e820a19c64676a2dd5e7ea43c94405d74039a4e84d08"
+  },
+  "verifier_sha256": "38d6e54fc2c9cde6d296e820a19c64676a2dd5e7ea43c94405d74039a4e84d08",
+  "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "compiled_base_source_bytes_match_this_repository": true,
+  "verification_report": "supplements/typeii-defects-20261205/verification/verification.json",
+  "unconditional_support_cardinality_proved": false,
+  "reflected_core_budget_proved": false
+}

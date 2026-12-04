@@ -2,7 +2,7 @@
 
 Date: **2026-12-05** (Asia/Shanghai).
 
-This note summarizes the published formal result and the subsequent research on the remaining reflected correlation. It distinguishes already verified Lean theorems from new mathematical derivations whose formal integration is in progress. It does not assert an unconditional proof of the binary Goldbach conjecture.
+This note summarizes the published formal result and the subsequent research on the remaining reflected correlation. It distinguishes finite Lean theorems from mathematical derivations whose analytic formal integration remains incomplete. It does not assert an unconditional proof of the binary Goldbach conjecture.
 
 ## What condition implies Goldbach?
 
@@ -93,7 +93,7 @@ b_V(v)=\sum_{\substack{e\mid v\\e>V}}\Lambda(e).
 
 Here \(d,v\) are integer variables in an exact identity. They must not be given new primality, squarefreeness or mutual-coprimality conditions. The full identity restores the original prime selector.
 
-The new research derivations, with formal integration still in progress, are as follows.
+The new research derivations are as follows. The [finite Type II supplement](supplements/typeii-defects-20261205/README.md) formalizes the finite identities and actual-source interfaces; the analytic applications are distinguished below.
 
 ### 1. A genuine Type II low-product region
 
@@ -112,7 +112,13 @@ de\le\frac{\sqrt N}{2P(\log N)^B}
 
 can be paid using the original source BV theorem and the coprime coefficient cancellation, after retaining the actual finite center and all shared-prime corrections. This is a research-level analytic derivation at present; this README does not claim that the complete new analytic application has already been checked by Lean.
 
-The central block \(p\asymp N^{.46}\), \(d,v\asymp N^{.27}\) remains outside this region.
+The central block \(p\asymp N^{.46}\), \(d,v\asymp N^{.27}\) remains outside this region. After removing the strip, the exact coefficient is
+
+\[
+b_{\mathrm{high}}(d,v)=\sum_{\substack{e\mid v\\e>V_P,\ de>R}}\Lambda(e).
+\]
+
+It generally depends on both variables. The supplement proves the finite low/high decomposition and recovery of \(b_{V_P}(v)\) when \(R<dV_P\); it does not replace a partially cut high term by an independent column weight.
 
 ### 2. Product structure and a weighted local model
 
@@ -131,7 +137,7 @@ For the whole-source Type II term, a better local center uses the actual samplin
 w_{dv}=\frac{b_{V_P}(v)^2}{\log^2(dv)}.
 \]
 
-The weighted mean exactly minimizes the corresponding finite weighted squared error among constants on the same cells. This is an algebraic optimization statement, not a new independence assumption. The model contribution can be separated from the true arithmetic residual.
+The weighted mean exactly minimizes the corresponding finite weighted squared error among constants on the same cells. This is an algebraic optimization statement, not a new independence assumption. The model contribution can be separated from the true arithmetic residual. The column-weight analytic application concerns full original boxes or boxes entirely untouched by the paid strip; a partially cut box requires its actual two-variable high coefficient.
 
 ### 3. Keep the Cauchy square defect
 
@@ -155,7 +161,18 @@ the source's rough support controls the nonzero matrix entries. Support-zero pai
 |T|\ll_{g,\varepsilon}\frac{N}{\log N}.
 \]
 
-This corrects the earlier, weaker \(N/\sqrt{\log N}\) Frobenius estimate. The implied constant is not the required small budget constant, and the estimate does not automatically pay the sum of every remaining box. Formal finite identities and interfaces are being added separately; the analytic support-count application must not be inferred from those identities alone.
+This corrects the earlier, weaker \(N/\sqrt{\log N}\) Frobenius estimate. The implied constant is not the required small budget constant, and the estimate does not automatically pay the sum of every remaining box. The finite identities and actual signed interfaces are supplied separately; their main-scale theorem takes the support-count estimate as an explicit argument. The analytic support-count application must not be inferred from those identities alone.
+
+### 4. Complete rough-quotient aggregation
+
+For \(q>1\), \(U,V\ge1\), and every prime factor of \(q\) greater than \(\max(U,V)\), the complete finite divisor coefficient satisfies
+
+\[
+\sum_{\substack{dv=q\\d>U,\ v>V}}\mu(d)b_V(v)
+=\Lambda(q)-\log q.
+\]
+
+For a non-prime-power rough quotient, division by \(\log q\) gives `-1`: the corresponding fully aggregated contribution is exactly \(-F_N(N-pq)\). This explains why the remaining saving cannot be attributed to the signs of \(\mu\) alone. The true reflected source and its signed correlations still need control. This complete-divisor identity does not hold for an arbitrary selected dyadic box, and it supplies no joint prime-distribution estimate by itself. Its Lean statement and actual-source bridge are in the finite supplement.
 
 ## What remains unproved?
 
@@ -179,7 +196,7 @@ In particular, none of the following alone proves the missing bound: a positive 
 | --- | --- |
 | Original 430-module reduction | Published build and declaration-audit evidence |
 | Fractional-marking supplement | Published separate 64-module verification |
-| New weighted projection, square-defect and finite Type II interfaces | Formal integration and verification in progress |
+| New weighted projection, square-defect and finite Type II interfaces | Verified: 9 freshly rebuilt modules, all 160 owned declarations audited, including 127 theorems |
 | New analytic low-product and single-box applications | Research derivations; full formal coverage not claimed |
 | Complete reflected-core budget and the working remainder target | Open |
 

@@ -1,0 +1,26 @@
+SourceHeightSharp.lean:18:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+SourceHeightSharp.lean:55:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+SourceHeightSharp.lean:638:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'GoldbachChowla.indexSubsetSum_seven_eq_neg_548_fifths_of_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.abs_indexSubsetSum_le_548_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.actualSource_abs_le_sharp_log_target' depends on axioms: [propext, Classical.choice, Quot.sound]

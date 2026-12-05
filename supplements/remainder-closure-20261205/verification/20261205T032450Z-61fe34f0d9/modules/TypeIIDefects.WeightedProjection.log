@@ -1,0 +1,8 @@
+'GoldbachChowla.TypeIIDefects.weighted_centered_sum_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.weighted_pythagoras' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.weightedMean_minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.weighted_error_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.weightedMean_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.weightedSqError_eq_zero_of_total_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

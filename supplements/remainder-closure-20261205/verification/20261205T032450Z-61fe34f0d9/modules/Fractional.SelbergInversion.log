@@ -1,0 +1,6 @@
+'GoldbachChowla.PublicSupplement.Fractional.upward_mobius_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.PublicSupplement.Fractional.selbergTransform_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

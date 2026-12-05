@@ -77,6 +77,35 @@
         "declarations": 160,
         "theorems": 127
       }
+    },
+    "remainder_closure_20261205": {
+      "status": "passed",
+      "date": "2026-12-05",
+      "module_count": 13,
+      "fresh_dependency_module_count": 23,
+      "fresh_dependency_module_counts": {
+        "TypeIIDefects": 12,
+        "Fractional": 11
+      },
+      "clean_build": true,
+      "complete_owned_declaration_audit": true,
+      "audited_declarations": 344,
+      "private_declarations": 40,
+      "theorems": 280,
+      "axiom_union": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verification_record": "supplements/remainder-closure-20261205/verification/verification.json",
+      "source_manifest": "supplements/remainder-closure-20261205/verification/source_manifest.json",
+      "conditional_actual_remainder_closure_proved": true,
+      "actual_core_to_partner_sum_identity_proved": true,
+      "sharpened_actual_source_mass_proved": true,
+      "analytic_six_price_bounds_formalized": false,
+      "stronger_paper_source_mass_formalized": false,
+      "complete_remainder_upper_bound_proved": false,
+      "complete_goldbach_proof": false
     }
   },
   "research_update": {
@@ -89,6 +118,29 @@
     "actual_support_bridge_formalized": true,
     "canonical_low_product_bridge_formalized": true,
     "dyadic_low_product_bridge_formalized": true,
-    "new_analytic_applications_note": "Support and canonical low-product bridges are verified; optional model cancellation and later source-BV price notes are separate."
+    "new_analytic_applications_note": "Support and canonical low-product bridges are verified; optional model cancellation and later source-BV price notes are separate.",
+    "current_remainder_readme": "supplements/remainder-closure-20261205/README.md",
+    "current_remainder_coverage": "supplements/remainder-closure-20261205/paper/R_COVERAGE_AND_GAPS.md",
+    "conditional_actual_remainder_closure_verified": true,
+    "native_remainder_targets": {
+      "formal_mass_channel": "0.1113",
+      "paper_mass_channel": "0.1159"
+    },
+    "after_F5_F6_targets": {
+      "formal_mass_channel": "0.0498",
+      "paper_mass_channel": "0.0544"
+    },
+    "after_F5_F6_D3_strip_targets": {
+      "formal_mass_channel": "0.0233",
+      "paper_mass_channel": "0.0279"
+    },
+    "current_remainder_note": "All displayed residual targets remain open; analytic price inputs are explicit premises, and the paper channel additionally assumes the stronger actual mass. An eventual result also needs a checked finite initial interval."
+  },
+  "supplement_publication_scope": "The remainder supplement is included in this source revision; Git history and the remote branch identify its published commit. Existing published_* fields retain their historical baseline scope.",
+  "manuscript_alignment_scope": "The existing 55-label/11-result alignment describes the baseline manuscript. The local December 5 remainder update uses the separate current supplement correspondence.",
+  "local_manuscript_sync": {
+    "date": "2026-12-05",
+    "full_manuscript_publication": "local_only_at_user_request",
+    "public_remainder_correspondence": "supplements/remainder-closure-20261205/README.md"
   }
 }

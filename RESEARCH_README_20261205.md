@@ -2,7 +2,7 @@
 
 Date: **2026-12-05** (Asia/Shanghai).
 
-This note summarizes the published formal result and the subsequent research on the remaining reflected correlation. It distinguishes verified actual-source bridges from the remaining arithmetic proof obligations. It does not assert an unconditional proof of the binary Goldbach conjecture.
+This note summarizes the formal reduction, the new conditional closure for the actual remainder, and the subsequent research on the remaining reflected correlation. Verified source bridges, conditional assembly and paper analytic estimates have separate scopes. The whole-remainder bound is still open, so this is not an unconditional proof of the binary Goldbach conjecture.
 
 ## What condition implies Goldbach?
 
@@ -75,6 +75,52 @@ C_s(N)\le(\kappa_{64}+\varepsilon)
 \]
 
 Its 64 Lean modules and separate verification evidence are already published. This is a local cost theorem. It does not by itself bound every remaining partner layer or establish the complete reflected-core inequality.
+
+## The current same-remainder closure
+
+The [new remainder supplement](supplements/remainder-closure-20261205/README.md) makes the existence argument explicit for the original source, fixed cutoff and actual finite center. It defines the remainder using six **actual arithmetic terms**:
+
+$$
+\mathcal C_H=R+\operatorname{Paid}_6,\qquad
+\operatorname{Paid}_6=D_{3,.32}+D_{4,.22}+Q_5+Q_6+Q_{2,\mathrm{small}}+Q_{2,\mathrm{edge}}.
+$$
+
+The composite-source positive costs in $D_3,D_4$ are removed while their prime-source negative credits stay in $R$. Each $Q$ is the complete signed contribution on its own partner family. Its internal negative credit is not available a second time. The center is retained once. This split is not defined by subtracting numerical prices from the core.
+
+The native closure has the following form. If the actual source mass has liminf at least $c$, the six actual payments have normalized limsup at most $a$, and
+
+$$
+R(N)\le r\frac{P_J(N)}{\log N}\quad\hbox{eventually through even }N,
+\qquad r<c-a,
+$$
+
+then the existing ordinary ledger gives eventual prime-pair positivity. Here $P_J=\mathfrak S(N)|J_N|$. All mass, price and ordinary errors are chosen below the fixed positive margin $c-a-r$, and their finite collection of thresholds has a common maximum. The conditional implication does not prove its remainder or analytic payment premises.
+
+The exact paper six-price bound is
+
+$$
+a_u=\frac{5421415744659378883}{43312326750000000000}
+=0.12517027256355787\ldots.
+$$
+
+| Actual arithmetic mass input | Sufficient bound for the same $R$ | Scope |
+| --- | ---: | --- |
+| $.23650126254228$ | $R\le.1113P_J/\log N$ | Mass bridge formalized; six analytic price inputs and final $R$ bound remain separate |
+| $.2411562777535514\ldots$ | $R\le.1159P_J/\log N$ | Stronger paper mass is an additional explicit input; final $R$ bound remains separate |
+
+The margins are respectively $.000030989978722\ldots$ and $.000086005189993\ldots$. Neither route can spend a compulsory fixed $.0001$ ordinary loss. It uses the already available arbitrary fixed precision and therefore an appropriately later eventual threshold. The rounded six-price total $.1254$ cannot support the $.1159$ target.
+
+Further paper estimates cover an actual five-prime family at absolute price $.008$ and the whole two-small-prime six-prime family at $.0535$. The latter has two distinct odd small primes at most $N^{.001}$ and four distinct primes greater than $N^{.01}$, with no fixed positive-power lower endpoint for the small primes. It replaces the earlier narrower $.00005$ coverage. For
+
+$$
+R_{\mathrm{rest}}=R-Q(\mathcal F_5)-Q(\mathcal F_6),
+$$
+
+the corresponding sufficient targets are $.0498P_J/\log N$ and $.0544P_J/\log N$. These are new **conditions**, not proved full-residual estimates.
+
+An existing paper bound additionally pays the actual three-prime strip with least relative prime exponent in $[.319,.32)$ at positive-cost coefficient $.0265$. Removing this composite-source cost, while retaining its prime-source negative credit, gives sufficient further residual targets $.0233$ and $.0279$ in the respective mass channels. The strip estimate is an input for the literal strip, not the difference of two nested upper bounds. The conditional Lean wrappers expose its asymptotic price premise; the full further residual estimates are unproved.
+
+The [paper-results note](supplements/remainder-closure-20261205/PAPER_RESULTS.md) gives the precise inputs and route: source height $548/5$ and rough-eight support; complete Möbius fibers; even-rank complementary pairing with tent area $ab$; a uniform small-end two-root sieve with local-factor ratio $8/3$; whole-partner BV with the true full center; and final assembly with a small strict positive constant. Complete-fiber identities do not apply to arbitrary selected Vaughan boxes. Source roughness does not imply partner roughness.
 
 ## Current research: preserve the signed source and the true coefficients
 
@@ -176,17 +222,13 @@ For a non-prime-power rough quotient, division by \(\log q\) gives `-1`: the cor
 
 ## What remains unproved?
 
-The current obstacle is a sufficiently sharp **one-sided bound for the actual signed mixed correlation**, including the effective constants and all remaining regions. The already paid Type I is not reopened.
+The current obstacle is a sufficiently sharp **one-sided bound for the actual signed remainder**, with all remaining regions aggregated and a controlled small constant. The already paid Type I, complete canonical low-product region and earlier local payments are retained.
 
-One working remainder target in the research ledger is
+In the current same-six-payment ledger, neither $R\le.1113P_J/\log N$ nor $R\le.1159P_J/\log N$ has been proved. After the additional paper five-/six-prime and three-prime-strip coverage, the corresponding $.0498$ / $.0544$ and $.0233$ / $.0279$ residual conditions are also open. The residual contains the open semiprime bulk $U_2-V_2$, the remaining complementary three- and four-prime regions and their negative prime-source credits, other five- and six-prime structures, and unpaid higher partner ranks. A factor-rank cutoff for the source does not remove the partner's higher ranks.
 
-\[
-\limsup_{\substack{N\to\infty\\2\mid N}}
-\frac{\widetilde A_N}{\mathcal B_J(N)}
-\le 0.0733998821.
-\]
+For the Type II route, the far non-diagonal, small-gcd double-source correlation remains part of the hard region. Geometric estimates pay coarse balanced witness families and individual thin strips; summing a fixed positive-width exponent region can restore the $P_J/\log N$ scale. The nonrough complement retains a sign-changing complete small-divisor kernel. Neither observation supplies the required joint small constant.
 
-This is an outstanding research target, not an established Lean theorem. Its comparison with paid costs must use the same source, normalization, fixed cutoff and exact constants, without counting a negative credit twice. The publicly proved Goldbach implication is the complete-core theorem stated at the beginning of this note.
+The older target $0.0733998821$ for $\widetilde A_N/\mathcal B_J(N)$ belongs to a different research ledger. It remains unproved, but it is not a universal current target and cannot be compared numerically with the native $R$ thresholds without identifying the quantities and normalization. The baseline complete-core theorem and the new native-remainder theorem are both conditional on their stated upper estimates.
 
 In particular, none of the following alone proves the missing bound: a positive average over \(N\), positive major arcs, a small local mean, a factorization identity, or an \(O(N/\log N)\) estimate with an uncontrolled constant.
 
@@ -198,7 +240,11 @@ In particular, none of the following alone proves the missing bound: a positive 
 | Fractional-marking supplement | Published separate 64-module verification |
 | Actual Type II support, finite identities and canonical low-product bridges | Verified: 23 freshly rebuilt modules; 432 owned declarations, including 368 theorems |
 | Original-source support and signed single-box bound; canonical low-product and dyadic payout | Proved in Lean under the stated fixed-power and BV-range geometry |
-| Optional local-model analytic cancellation and later nonnegative-source price improvements | Separate applications; full formal coverage not claimed |
-| Complete reflected-core budget and the working remainder target | Open |
+| Actual-remainder and six-payment closure | Verified conditional interfaces: 13 owning modules; 344 owned declarations, including 280 theorems; 23 dependencies freshly rebuilt |
+| Sharp source, rough-eight and finite compression/moment bridges | Included as separate formal modules; their statements do not discharge the full analytic residual estimate |
+| Six improved analytic prices, stronger paper source mass, five-prime and whole six-prime asymptotics | Paper inputs; finite rational checks do not establish full analytic Lean coverage |
+| Complete reflected-core budget and every displayed whole-remainder target | Open |
+
+The 11 Fractional source dependencies rebuilt for the 23-module Type II audit are a subset of the existing 64 Fractional modules. They are not an additional independent module family. Existing audit counts are not extended to new sources by implication.
 
 GPT and Claude contributed substantially to the mathematical development. Such contributions are distinguished from Lean compilation, axiom auditing and the remaining arithmetic proof obligations.

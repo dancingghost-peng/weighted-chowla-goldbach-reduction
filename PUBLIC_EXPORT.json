@@ -772,6 +772,29 @@
         "source_commit": "23973ddc4dcc665535abce96b3c2539afe4231be",
         "verification_record": "supplements/typeii-defects-20261205/verification/20261204T184620Z-762a552a2a/result.json"
       }
+    },
+    {
+      "date": "2026-12-05",
+      "path": "supplements/remainder-closure-20261205",
+      "module_count": 13,
+      "fresh_dependency_module_count": 23,
+      "fresh_dependency_module_counts": {
+        "TypeIIDefects": 12,
+        "Fractional": 11
+      },
+      "source_bytes_preserved": true,
+      "complete_owned_declaration_audit": true,
+      "audited_declarations": 344,
+      "theorems": 280,
+      "private_declarations": 40,
+      "verification_record": "supplements/remainder-closure-20261205/verification/verification.json",
+      "verification_sha256": "9fb914f630e5780961160db9efa30bfa4b5a6b43bf5455126308ab509fae888b",
+      "source_manifest": "supplements/remainder-closure-20261205/verification/source_manifest.json",
+      "source_manifest_sha256": "e034543ed65d19c1b55c483850407a7779ff395cde1f99341163cb5b739bdc74",
+      "normalization": "The verifier directly emits portable source paths and compiler/build labels. All thirteen owning modules and their selected checked-in dependencies were freshly compiled and hash-guarded. Installed runtimes and development caches are excluded.",
+      "conditional_actual_remainder_closure_proved": true,
+      "complete_remainder_upper_bound_proved": false,
+      "complete_goldbach_proof": false
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Binary Goldbach via a One-Sided Weighted Chowla Bound
 
-Updated: **2026-12-05**.
+Updated: **2026-12-05** (Asia/Shanghai).
 
 This repository contains the Lean formalization and verification materials for a conditional reduction of binary Goldbach to an explicit one-sided weighted reflected-correlation budget. Ordinary distribution, arithmetic mass and tail estimates are supplied internally by proved theorems. The reflected-core budget remains the stated open hypothesis.
 
@@ -8,9 +8,13 @@ This repository contains the Lean formalization and verification materials for a
 
 ## Current research route: 2026-12-05
 
-The [current technical README](RESEARCH_README_20261205.md) states the precise conditional Goldbach theorem, the interfaces to the existing proof, and the subsequent Type II research. It distinguishes verified actual-source bridges from the remaining arithmetic estimates. Retaining the exact Cauchy square defect recovers a single-box `O(N / log N)` bound, now connected to the actual source in Lean; the required explicit global signed budget remains open.
+The [current technical README](RESEARCH_README_20261205.md) states the conditional Goldbach theorem and the remaining arithmetic step. The new [actual-remainder closure supplement](supplements/remainder-closure-20261205/README.md) connects an upper estimate for the literal remainder to eventual prime-pair positivity, with ordinary BV, finite centers and tails supplied by the existing actual-source results. It keeps the original source, shell, unit condition and fixed cutoff.
 
-The [actual Type II bridge supplement](supplements/typeii-defects-20261205/README.md) now contains 23 verified Lean modules. The actual one-root sieve discharges the support-count premise on fixed-positive-power integer rectangles; the original signed single-box main-scale bound and the complete canonical low-product payout, including its dyadic aggregation, are proved. The [separate verification](supplements/typeii-defects-20261205/verification/verification.json) audits all 432 owned declarations. The final signed reflected-core budget and the `0.0733998821` research target remain open.
+For the actual finite split $\mathcal C_H=R+\operatorname{Paid}_6$, the conditional assembly uses the exact six-price limsup coefficient $a_u=0.12517027256355787\ldots$. The sharpened formal arithmetic mass $0.23650126254228$ supports the sufficient target $R\le0.1113\,\mathfrak S(N)|J_N|/\log N$. With the stronger **paper mass input** $0.2411562777535514\ldots$, the sufficient target is $R\le0.1159\,\mathfrak S(N)|J_N|/\log N$. The six analytic prices and the final upper estimate for $R$ remain explicit proof obligations where they have not been independently formalized. Neither remainder bound is currently proved.
+
+The [paper-results note](supplements/remainder-closure-20261205/PAPER_RESULTS.md) describes the source roughness and sharp height, complete Möbius fibers, the complementary tent integral, uniform small-prime endpoints and whole-partner BV. Paper bounds pay a five-prime family at `0.008` and the whole specified six-prime family at `0.0535`. Removing their actual signed contributions leaves sufficient residual targets `0.0498` or `0.0544`. A further actual three-prime strip with least exponent in `[.319,.32)` has paper positive-cost price `0.0265`, leaving sufficient targets `0.0233` or `0.0279` for the further residual. Its prime-source credit is retained. All these whole residual estimates remain open. The rounded total `0.1254` cannot be used with `0.1159`, and the narrow margins require arbitrarily small asymptotic errors rather than a mandatory fixed `0.0001` ledger loss.
+
+The earlier [actual Type II bridge supplement](supplements/typeii-defects-20261205/README.md) contains 23 verified Lean modules. The actual one-root sieve discharges the support-count premise on fixed-positive-power integer rectangles; the signed single-box main-scale bound and the complete canonical low-product payout, including its dyadic aggregation, are proved. Its [separate verification](supplements/typeii-defects-20261205/verification/verification.json) audits all 432 owned declarations. A single-box `O(N / log N)` estimate does not supply the required small global signed constant. The older `0.0733998821` target belongs to its own research ledger and normalization; it is not the current same-$R$ target above.
 
 ## Fractional prime marking supplement: 2026-12-04
 
@@ -39,11 +43,13 @@ Both imply a Goldbach representation under the displayed hypothesis. The final d
 - `GoldbachChowla.goldbach_mass_of_one_thirtieth_weighted_reflection_budget`;
 - `GoldbachChowla.goldbach_of_one_fifth_weighted_reflection_budget`.
 
-They take a `Shell`, establish a cutoff threshold, then quantify over fixed parameters and the same-parameter core budget. They require no caller-supplied ordinary BV, mass, tail or ledger bound.
+They take a `Shell`, establish a cutoff threshold, then quantify over fixed parameters and the same-parameter core budget. They require no caller-supplied ordinary BV, mass, tail or ledger bound. The newer remainder supplement supplies a separate conditional path from the actual paid terms and a strict remainder margin; it does not prove the baseline core hypothesis by assumption-free estimates.
+
+All these conclusions concern sufficiently large even integers. Goldbach for every even integer at least four also requires the finite initial interval below a valid common threshold.
 
 ## Manuscript and proof correspondence
 
-The locally reviewed manuscript uses the proved single-shell range, arbitrary fixed inverse-logarithmic precision, actual finite-prefix centers, a discrete triangular tail and the certified one-sided arithmetic mass bound. Its TeX sources are excluded from this public code release. The [full alignment](lean/docs/FULL_MANUSCRIPT_ALIGNMENT.md) maps all 55 labels and 11 numbered results to Lean, records endpoint and quantifier conventions, and lists the scope adjustments. The correspondence uses logical statement labels and references only included Lean files.
+The reviewed baseline manuscript uses the proved single-shell range, arbitrary fixed inverse-logarithmic precision, actual finite-prefix centers, a discrete triangular tail and the certified one-sided arithmetic mass bound. Its TeX sources are excluded from this public code release. The [baseline alignment](lean/docs/FULL_MANUSCRIPT_ALIGNMENT.md) maps its 55 labels and 11 numbered results to Lean, records endpoint and quantifier conventions, and lists the scope adjustments. This is the original manuscript scope. The local manuscript's December 5 remainder update has the separate module correspondence and proof-status distinctions in the [current supplement](supplements/remainder-closure-20261205/README.md). The correspondence uses logical statement labels and references only included Lean files.
 
 The proof constructs the actual signed rough source, proves the finite reflection identities, certifies five loss integrals, reconstructs arithmetic loss by sorted prime tuples, proves actual maximal-prefix BV and the tail application, then closes the certified one-sided ledger. The density used in closure is `2925995311963 / 12500000000000`. The arithmetic mass lower bound is proved directly.
 

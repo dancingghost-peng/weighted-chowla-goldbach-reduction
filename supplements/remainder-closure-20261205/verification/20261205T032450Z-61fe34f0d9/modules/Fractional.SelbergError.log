@@ -1,0 +1,8 @@
+Fractional/SelbergError.lean:89:47: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+'GoldbachChowla.PublicSupplement.Fractional.errSum_le_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.PublicSupplement.Fractional.selberg_error_le_sixPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+'GoldbachChowla.TypeIIDefects.actualSignedTypeIIInner_abs_le_rank_tags' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualReflectedSource_abs_le_rank_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

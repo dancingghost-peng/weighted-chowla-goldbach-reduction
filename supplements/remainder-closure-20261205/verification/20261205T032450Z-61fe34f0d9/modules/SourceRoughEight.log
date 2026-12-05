@@ -1,0 +1,12 @@
+'GoldbachChowla.CoefficientAudit.actualSource_nonzero_log_coordinate_gt_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.CoefficientAudit.actualSource_nonzero_prime_power_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.CoefficientAudit.TypeIIDefects.actualSource_nonzero_oneRoot_sifted_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.CoefficientAudit.TypeIIDefects.actualSourceRow_card_le_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

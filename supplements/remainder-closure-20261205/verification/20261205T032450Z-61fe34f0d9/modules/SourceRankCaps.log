@@ -1,0 +1,3 @@
+'GoldbachChowla.geometric_source_height_is_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.indexSubsetSum_five_loss_le_72_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.actualSource_abs_le_rank_height' depends on axioms: [propext, Classical.choice, Quot.sound]

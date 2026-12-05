@@ -1,0 +1,6 @@
+'GoldbachChowla.TypeIIDefects.centralHighBox_eq_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.centralHighMoment_eq_diagonal_add_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.centralHighNumerator_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.centralHighDiagonal_le' depends on axioms: [propext, Classical.choice, Quot.sound]

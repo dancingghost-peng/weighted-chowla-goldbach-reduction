@@ -1,12 +1,11 @@
 {
-  "status": "passed",
   "date": "2026-12-05",
-  "scope": "All public Markdown local links and the new Type II public documentation/evidence; Lean verification is recorded separately.",
-  "checked_public_markdown_files": 10,
-  "checked_local_links": 115,
-  "new_typeii_docs_and_evidence_files_checked_for_host_paths": 131,
+  "status": "passed",
+  "scope": "Public Markdown local links and new remainder-supplement portable text paths; no mathematical or Lean verification is inferred.",
+  "checked_public_markdown_files": 17,
+  "checked_local_links": 187,
+  "new_supplement_files_checked": 113,
   "issues": [],
-  "warnings": [],
-  "lean_verification_record": "supplements/typeii-defects-20261205/verification/verification.json",
-  "math_scope_record": "supplements/typeii-defects-20261205/verification/FORMAL_SCOPE_AUDIT.md"
+  "lean_verification_record": "supplements/remainder-closure-20261205/verification/verification.json",
+  "coverage_record": "supplements/remainder-closure-20261205/paper/R_COVERAGE_AND_GAPS.md"
 }

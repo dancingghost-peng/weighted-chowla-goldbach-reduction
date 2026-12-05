@@ -1,0 +1,17 @@
+SmallPrimeCompression.lean:220:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+SmallPrimeCompression.lean:208:5: warning: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'GoldbachChowla.TypeIIDefects.sum_muR_truncatedMangoldt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.TypeIIDefects.divisorTypeIICoefficient_smooth_rough_compression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.divisorActualTypeIISum_eq_zero_of_small_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

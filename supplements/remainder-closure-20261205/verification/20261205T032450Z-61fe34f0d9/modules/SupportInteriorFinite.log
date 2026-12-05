@@ -1,0 +1,30 @@
+SupportInteriorFinite.lean:69:39: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+SupportInteriorFinite.lean:73:25: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+SupportInteriorFinite.lean:130:24: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+SupportInteriorFinite.lean:185:24: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+'GoldbachChowla.SupportInterior.finite_variance_about_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.SupportInterior.finite_variance_le_card_sq_of_reference_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.SupportInterior.truncatedMangoldt_add_smallMangoldt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.SupportInterior.muR_swap_of_odd_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.SupportInterior.actual_raw_odd_product_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.SupportInterior.actual_raw_odd_product_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.SupportInterior.actual_high_odd_product_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachChowla.SupportInterior.actual_high_odd_product_swap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "scope": "Finite rational positive-integral and scalar checks only; arithmetic PNT/actual-source transfer is a paper argument.",
+  "high_grid_each_axis": 64,
+  "high_polygon_area": "7/1024",
+  "high_integral_upper_charge": 343690469707155,
+  "high_integral_upper": "68738093941431/200000000000000",
+  "balanced_series_order": 32,
+  "balanced_integral_upper": "160915809039806915670120602265384122305010880175/670231406248196091924241633012837806728620009152",
+  "actual_rank4plus_loss_input": "7244958749471/100000000000000",
+  "new_loss_upper_scalar": "7946888985685199341780052043579884502476367874858776529179929/10472365722628063936316275515825590730134687643000000000000000",
+  "new_mass_lower_scalar": "2525476736942864594536223472245706227658319768141223470820071/10472365722628063936316275515825590730134687643000000000000000",
+  "paper_mass_decimal": 0.24115627775355142,
+  "all_orders_tail_note": "The universal coefficient bound is proved in the paper; finite iterations alone are not its proof.",
+  "this_program_formalizes_analysis": false,
+  "this_program_runs_lean": false,
+  "this_program_proves_complete_R_bound": false
+}

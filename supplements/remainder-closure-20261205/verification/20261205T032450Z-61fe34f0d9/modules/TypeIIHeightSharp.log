@@ -1,0 +1,6 @@
+'GoldbachChowla.TypeIIDefects.actualSignedTypeIIBox_uniform_main_scale_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachChowla.TypeIIDefects.actualSignedTypeIIInner_abs_le_original_source_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

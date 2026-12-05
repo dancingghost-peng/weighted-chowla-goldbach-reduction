@@ -1,0 +1,29 @@
+{
+  "scope": "Exact finite constants and configurations; no analytic theorem is machine-verified here.",
+  "alpha0": "37/50000",
+  "beta0": "19/25000",
+  "gamma": "1/100",
+  "rho": "124999/1000000",
+  "h0": "6231/12500",
+  "I13_upper": "1444/53151919209",
+  "I22_upper": "1444/53151919209",
+  "weighted_partner_mass_upper": "2888/53151919209",
+  "limsup_price_upper": "316524800000/6643936749205791",
+  "price_decimal": 4.7641151917624293e-05,
+  "margin_to_eventual_0_00005": "313440749205791/132878734984115820000",
+  "exp4_degree8_lower": "16831/315",
+  "kernel_endpoint_examples": [
+    "111/25000",
+    "-37/25000"
+  ],
+  "deterministic_regular_configurations_checked": 18787,
+  "nonzero_regular_configurations": 209,
+  "exact_subset_half_configurations_excluded": 0,
+  "external_conditional_paper_R_target": ".1159",
+  "conditional_target_after_F5_and_narrow_F6_0_00005": ".10785",
+  "conditional_target_after_F5_and_narrow_F6_0_0001": ".1078",
+  "budget_input_note": "These scalar targets require the separately stated paper mass and unrounded six-price inputs; no remainder bound is proved here.",
+  "this_program_formalizes_analysis": false,
+  "this_program_runs_lean": false,
+  "all_assertions_passed": true
+}

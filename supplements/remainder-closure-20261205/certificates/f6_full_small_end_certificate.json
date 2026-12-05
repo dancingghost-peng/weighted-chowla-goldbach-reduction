@@ -1,0 +1,99 @@
+{
+  "scope": "Finite rational/local-root certificates only; analytic arguments are in the companion paper note.",
+  "delta": "1/1000",
+  "gamma": "1/100",
+  "row_sieve_exponent": "1/16",
+  "partner_sieve_exponent": "124999/1000000",
+  "CRT_aggregate_error_exponent": "23/24",
+  "small_prime_singular_correction_upper": "8/3",
+  "local_root_tests": [
+    {
+      "prime": 2,
+      "actual_roots": [
+        0
+      ],
+      "expected_count": 1
+    },
+    {
+      "prime": 3,
+      "actual_roots": [
+        0
+      ],
+      "expected_count": 1
+    },
+    {
+      "prime": 5,
+      "actual_roots": [
+        0
+      ],
+      "expected_count": 1
+    },
+    {
+      "prime": 7,
+      "actual_roots": [
+        0
+      ],
+      "expected_count": 1
+    },
+    {
+      "prime": 11,
+      "actual_roots": [
+        0
+      ],
+      "expected_count": 1
+    },
+    {
+      "prime": 13,
+      "actual_roots": [
+        0
+      ],
+      "expected_count": 1
+    },
+    {
+      "prime": 17,
+      "actual_roots": [
+        0
+      ],
+      "expected_count": 1
+    },
+    {
+      "prime": 19,
+      "actual_roots": [
+        0,
+        13
+      ],
+      "expected_count": 2
+    },
+    {
+      "prime": 23,
+      "actual_roots": [
+        0,
+        6
+      ],
+      "expected_count": 2
+    },
+    {
+      "prime": 29,
+      "actual_roots": [
+        0,
+        6
+      ],
+      "expected_count": 2
+    }
+  ],
+  "endpoint_constant_times_B_J_delta_eta": "53870592000",
+  "external_middle_input_note": "The exact-tent integral is independently proved elsewhere; only substitution arithmetic is checked here.",
+  "external_middle_tent_mass_upper": "48361/793612800",
+  "external_middle_limsup_price_upper": "828182125/15500125998",
+  "external_middle_price_decimal": 0.05343067050595984,
+  "conditional_assembled_eventual_price": "107/2000",
+  "assembled_margin_to_eventual": "1074615893/15500125998000",
+  "eta0_definition": "1/(10^13 B_J)",
+  "fixed_eta_endpoint_charge": "6576/1220703125",
+  "fixed_eta_margin_to_eventual": "9678865201575341/151368417949218750000",
+  "conditional_remaining_target_after_F5_and_full_F6": "34/625",
+  "budget_input_note": "The target requires the separately stated paper mass and unrounded six-price inputs; no remainder bound is proved here.",
+  "this_program_formalizes_analysis": false,
+  "this_program_runs_lean": false,
+  "all_assertions_passed": true
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-06",
+  "scope": "Finite incidence and restricted compensation bounds, the actual-source two-small-primes bridge under an explicit logarithmic cutoff, signed detector and rank constraints, and the conditional finite dyadic energy criterion.",
+  "source_sha256": {
+    "supplements/restricted-parity-20261206/lean/RestrictedParity/DyadicEnergy.lean": "069206085b70f9e2c0146e2f7d59f6f67618b450f6fcf9f3b4ec484478eea180",
+    "supplements/restricted-parity-20261206/lean/RestrictedParity/Incidence.lean": "35e2812e3f0d543178c58babc821ee46a7a168adaba0aa5428ede9aa21ce2fb7",
+    "supplements/restricted-parity-20261206/lean/RestrictedParity/SignedConstraints.lean": "e2bf39f63538a663c973c7ebb5d211c122c57114cc868fa80b49cf59a0bfd87a",
+    "supplements/restricted-parity-20261206/lean/RestrictedParity/SourceBridge.lean": "7bea12a72deebdfea931ecf3a305e1d209e899cbc49b7013f9c8588d09f97867",
+    "supplements/restricted-parity-20261206/lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "supplements/restricted-parity-20261206/lean/verify_restricted.py": "b433195b9601941123965470b82868dbf8ff6a41a0c907006f4247e4aa9d01ec",
+    "supplements/typeii-defects-20261205/lean/verify_typeii.py": "d2b4c6922069e671c47f47ecc999778e96b5d36ec5d1cc43fbbdf7c50ed8d4a4"
+  },
+  "verification_passed": true
+}

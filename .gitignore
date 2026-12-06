@@ -13,6 +13,7 @@ manuscript/
 !lean/third_party/**/*.log
 !supplements/typeii-defects-20261205/verification/**/*.log
 !supplements/remainder-closure-20261205/verification/**/*.log
+!supplements/restricted-parity-20261206/verification/**/*.log
 supplements/remainder-closure-20261205/dev-verification/
 supplements/remainder-closure-20261205/dev_compile_closure.py
 supplements/remainder-closure-20261205/lean/dev_compile_actual.py

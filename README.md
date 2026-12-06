@@ -1,10 +1,14 @@
 # Binary Goldbach via a One-Sided Weighted Chowla Bound
 
-Updated: **2026-12-05** (Asia/Shanghai).
+Updated: **2026-12-06** (Asia/Shanghai).
 
 This repository contains the Lean formalization and verification materials for a conditional reduction of binary Goldbach to an explicit one-sided weighted reflected-correlation budget. Ordinary distribution, arithmetic mass and tail estimates are supplied internally by proved theorems. The reflected-core budget remains the stated open hypothesis.
 
 **Baseline verification: passed.** The original 430-module `lean/` project, including 46,047 public theorems and 47,566 owned declarations, retains its source-build, freshness and complete declaration-audit evidence. The supplements are checked separately; the baseline audit does not cover their additional sources. See the [release verification](RELEASE_VERIFICATION.md).
+
+## Restricted compensation and dyadic energy supplement
+
+The [December 6 supplement](supplements/restricted-parity-20261206/README.md) formalizes the finite obstruction to hiding one-sided prime deletion by reducing the actual composite-source loss. The bridge derives two short prime divisors from the original source's squarefree, rank and roughness properties, under an explicit logarithmic cutoff. The supplement also proves quantitative signed-compensation constraints and the finite dyadic one-sided energy criterion, including eight `.9552` moment-length certificates. Its [scope correspondence](supplements/restricted-parity-20261206/SCOPE.md) identifies the remaining paper analytic inputs and the open local Y-window estimate.
 
 ## Current research route: 2026-12-05
 

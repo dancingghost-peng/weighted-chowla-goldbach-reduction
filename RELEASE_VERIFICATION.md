@@ -1,6 +1,8 @@
 # Release verification
 
-Updated: **2026-12-05**.
+Updated: **2026-12-06**.
+
+The [restricted-compensation supplement](supplements/restricted-parity-20261206/README.md) has its own [fresh-build and declaration-audit report](supplements/restricted-parity-20261206/verification/verification.json). Its four modules cover the finite incidence obstruction, the actual-source support bridge, signed-compensation constraints and the conditional dyadic energy criterion. The [scope correspondence](supplements/restricted-parity-20261206/SCOPE.md) identifies the remaining analytic steps. The baseline counts below retain their original scope.
 
 The native Lean 4.35.0 Lake build, rehashed artifact freshness check and complete checked-environment declaration audit passed for the original baseline `lean/` project. Every source hash in the [full audit](lean/audit/audit_result.json) matches a file distributed here. The [native build report](lean/audit/official_lake_build.json) covers its 430 project and vendored modules. The counts in the following table refer to that baseline, rather than the subsequently added supplement.
 

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-06",
+  "status": "passed",
+  "scope": "Selected public Markdown links, portable publication sources, and verification source hashes.",
+  "markdown_files": 4,
+  "local_links": 60,
+  "portable_source_files": 7,
+  "issues": []
+}

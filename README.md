@@ -6,7 +6,11 @@ This repository contains the Lean formalization and verification materials for a
 
 **Baseline verification: passed.** The original 430-module `lean/` project, including 46,047 public theorems and 47,566 owned declarations, retains its source-build, freshness and complete declaration-audit evidence. The supplements are checked separately; the baseline audit does not cover their additional sources. See the [release verification](RELEASE_VERIFICATION.md).
 
-## Square-root parity obstruction: 2026-12-06
+## Reflected Goldbach Lean extensions
+
+The [code scope and replay instructions](lean/docs/ReflectedExtensions.md) cover the variable budget, full-source Vaughan split, rough-partner interface and Y-window certificates. The [complete low-product interface](supplements/complete-low-product-20261207/README.md) connects the existing Vaughan estimate to the original rectangles and their dyadic prime family.
+
+
 
 The [new research supplement](supplements/grh-parity-obstruction-20261206/README.md) proves a finite reflected discrepancy theorem in Lean. One common nonnegative weight can match a prescribed polynomial-size family of one-variable prime observations at square-root precision and vanish at a specified Goldbach target. The [research paper](supplements/grh-parity-obstruction-20261206/PAPER.md) extends the model to separated targets and gives the conditional GRH comparison for their neighborhoods. It records the scope of the obstruction and the revised N7–N9 screening rules. The exact phased prime correlation remains open.
 

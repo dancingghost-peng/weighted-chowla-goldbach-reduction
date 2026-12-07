@@ -1,0 +1,27 @@
+import GoldbachChowla.Assembly.ReflectedVaughanBII
+
+open GoldbachChowla
+
+#check ReflectedVaughan.eventual_prime_pairs_of_bii_with_margin
+#check ReflectedVaughan.eventual_prime_pairs_of_bii
+#check ReflectedVaughan.paper_shortBridge_eventually_small
+#check ReflectedVaughan.eventual_centeredBII_budget_iff_actualCore
+#check ReflectedVaughan.eventual_prime_pairs_of_paper_bii
+
+#print axioms ReflectedVaughan.third_as_bilinear
+#print axioms ReflectedVaughan.second_eq_neg_middle
+#print axioms ReflectedVaughan.centeredBII_eq_product_sum
+#print axioms ReflectedVaughan.exact_eval_split
+#print axioms ReflectedVaughan.shortBridge_eq_arithmetic_terms
+#print axioms ReflectedVaughan.primePowerError_abs_le
+#print axioms ReflectedVaughan.primePowerError_eventually_small
+#print axioms ReflectedVaughan.paperCutoff_eventually_below_partner
+#print axioms ReflectedVaughan.paper_shortBridge_eventually_small
+#print axioms ReflectedVaughan.reflectionOrdinaryError_eventually_small
+#print axioms ReflectedVaughan.centeredBII_add_log_mul_actualCore
+#print axioms ReflectedVaughan.eventually_centeredBII_compare_actualCore
+#print axioms ReflectedVaughan.eventual_centeredBII_budget_iff_actualCore
+#print axioms ReflectedVaughan.eventual_prime_pairs_of_bii_of_short_loss
+#print axioms ReflectedVaughan.eventual_prime_pairs_of_bii_with_margin
+#print axioms ReflectedVaughan.eventual_prime_pairs_of_bii
+#print axioms ReflectedVaughan.eventual_prime_pairs_of_paper_bii

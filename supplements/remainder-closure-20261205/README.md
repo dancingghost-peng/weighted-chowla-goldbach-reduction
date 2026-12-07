@@ -166,7 +166,7 @@ To reproduce this supplement's check, retain the full repository layout and use 
 python verify_remainder.py --base /path/to/already-built-baseline/lean --lean-bin /path/to/lean
 ```
 
-The baseline must match all 430 public baseline sources byte for byte and use the pinned dependencies. The verifier checks its native Lake freshness without rebuilding it. It freshly compiles this supplement and the required checked-in TypeIIDefects/Fractional dependency closure into a new isolated output directory. Development supplement caches are not on its Lean search path. The shared Type II verifier infrastructure is itself hash-guarded. Every declaration owned by the exact new module names is audited, including private/generated declarations, regardless of its declaration namespace.
+The baseline must match the checkout's complete owned Lean source inventory byte for byte and use the pinned dependencies. The verifier checks its native Lake freshness without rebuilding it. It freshly compiles this supplement and the required checked-in TypeIIDefects/Fractional dependency closure into a new isolated output directory. Development supplement caches are not on its Lean search path. The shared Type II verifier infrastructure is itself hash-guarded. Every declaration owned by the exact new module names is audited, including private/generated declarations, regardless of its declaration namespace.
 
 The report records full types, transitive axiom sets and direct kernel safety checks, with source, dependency artifact and executable hashes checked before and after. Report paths are repository-relative or portable labels; no installed runtime or machine-specific base path is required by the script source.
 

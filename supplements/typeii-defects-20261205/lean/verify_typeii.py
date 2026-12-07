@@ -159,6 +159,19 @@ def owned_base_sources(base):
                   + list((base / "ErdosStraus").rglob("*.lean")))
 
 
+def compare_base_sources(public, built):
+    """Check source identity for the chosen checkout and report the actual count."""
+    public_names = {p.relative_to(public).as_posix() for p in owned_base_sources(public)}
+    built_names = {p.relative_to(built).as_posix() for p in owned_base_sources(built)}
+    if len(public_names) < BASE_COUNT or built_names != public_names:
+        raise VerificationError("Public and built baseline Lean source inventories differ or are incomplete.")
+    different = [name for name in sorted(public_names)
+                 if (public / name).read_bytes() != (built / name).read_bytes()]
+    if different:
+        raise VerificationError("Built base source bytes differ from public sources: " + ", ".join(different))
+    return len(public_names)
+
+
 def base_snapshot(base):
     paths = owned_base_sources(base) + [base / "lean-toolchain", base / "lake-manifest.json"]
     paths += [base / x for x in ["lakefile.toml", "lakefile.lean"] if (base / x).is_file()]
@@ -455,14 +468,7 @@ class Verifier:
         for project in [self.root, self.public, self.base, self.dependency_root]:
             if (project/"lean-toolchain").read_text(encoding="utf-8-sig").strip() != TOOLCHAIN:
                 raise VerificationError("A lean-toolchain file differs from "+TOOLCHAIN+".")
-        public_names = {p.relative_to(self.public).as_posix() for p in owned_base_sources(self.public)}
-        base_names = {p.relative_to(self.base).as_posix() for p in owned_base_sources(self.base)}
-        if len(public_names) != BASE_COUNT or base_names != public_names:
-            raise VerificationError("Public and built base must contain the same locked 430 Lean sources.")
-        different = [n for n in sorted(public_names)
-                     if (self.public/n).read_bytes() != (self.base/n).read_bytes()]
-        if different:
-            raise VerificationError("Built base source bytes differ from public sources: "+", ".join(different))
+        compared_sources = compare_base_sources(self.public, self.base)
         parsed_hashes = {}
         sources, source_roots, code, imports = fresh_source_closure(
             self.root, self.dependency_root, parsed_hashes)
@@ -473,7 +479,7 @@ class Verifier:
         check_parsed_source_snapshot(sources, source_roots, parsed_hashes, self.guards)
         self.result["source_sha256_before"] = self.guards
         self.result["source_snapshot_sha256_before"] = digest(self.guards)
-        self.result["base_source_comparison"] = {"checked_count": BASE_COUNT,
+        self.result["base_source_comparison"] = {"checked_count": compared_sources,
             "byte_for_byte_equal": True, "same_directory": self.base == self.public}
         self.manifest = json.loads((self.base/"lake-manifest.json").read_text(encoding="utf-8-sig"))
         public_lock = json.loads((self.public/"lake-manifest.json").read_text(encoding="utf-8-sig"))

@@ -87,22 +87,25 @@ theorem actual_certified_finite_ledger (s : Shell) (p : FixedParameters) (N : �
     (cutoff p.cutoffPow) singularSeries (shellLength s) certifiedDensity N hK
     (log_ne_zero_of_three_le hN)
 
-/-- After fixing a suitable cutoff, the actual ordinary ledger follows
-from exactly the BV and certified arithmetic mass obligations. -/
-theorem actual_certified_ledger_lower_of_mass_and_BV
-    (s : Shell) (hBV : ActualFullPrefixBV s) (hmass : ActualCertifiedMassLower s) :
+/-- For a fixed cutoff above the threshold, the ordinary ledger loss is
+arbitrarily small if the actual source has the stated one-sided mass bound. -/
+theorem actual_ledger_lower_of_mass_and_BV (s : Shell) (hBV : ActualFullPrefixBV s)
+    (density : ℝ) (hmass : ∀ ε : ℝ, 0 < ε → EventuallyEven (fun N =>
+      (density - ε) * shellLength s N ≤ plainMass (actualSource s) N)) :
     ∃ c0 : ℕ, ∀ p : FixedParameters, c0 ≤ p.cutoffPow →
-      EventuallyEven (fun N =>
-        -(1 / 10000) * mainScale s N ≤ actualCertifiedLedgerError s p N) := by
+      ∀ ε : ℝ, 0 < ε → EventuallyEven (fun N =>
+        -ε * mainScale s N ≤ ordinaryLedgerError (actualSource s) (cutoff p.cutoffPow)
+          singularSeries (shellLength s) density N) := by
   obtain ⟨c0, htail⟩ := actualSource_largeTail_log_precision_of_fullPrefixBV s hBV 1
   refine ⟨c0, ?_⟩
-  intro p hp
+  intro p hp ε hε
+  let η : ℝ := ε / 3
+  have hη : 0 < η := by dsimp [η]; positivity
   obtain ⟨C, hC, htailp⟩ := htail p.cutoffPow hp
-  have htailSmall := eventually_N_div_log_le_mainScale s C (1 / 30000) hC.le (by norm_num)
+  have htailSmall := eventually_N_div_log_le_mainScale s C η hC.le hη
   have htailEven : EventuallyEven (fun N =>
       |largeTail (actualSource s) (cutoff p.cutoffPow N) N -
-        singularSeries N * plainMass (actualSource s) N| ≤
-          (1 / 30000) * mainScale s N) := by
+        singularSeries N * plainMass (actualSource s) N| ≤ η * mainScale s N) := by
     obtain ⟨N0, hh⟩ := eventually_atTop.mp (htailp.and htailSmall)
     refine ⟨N0, ?_⟩
     intro N hN heven
@@ -110,18 +113,27 @@ theorem actual_certified_ledger_lower_of_mass_and_BV
     have htN := ht heven
     rw [Real.rpow_one] at htN
     exact htN.trans hs
-  have hcenter := actual_centerCorrection_eventually_small s p.cutoffPow (1 / 30000)
-    (by norm_num)
+  have hcenter := actual_centerCorrection_eventually_small s p.cutoffPow η hη
   obtain ⟨N0, hall⟩ := EventuallyEven.and htailEven
-    (EventuallyEven.and (hmass (1 / 30000) (by norm_num)) hcenter)
+    (EventuallyEven.and (hmass η hη) hcenter)
   refine ⟨N0, ?_⟩
   intro N hN heven
   obtain ⟨ht, hm, hc⟩ := hall N hN heven
   have htailLower := (neg_le_abs _).trans ht
   have hcenterLower := (neg_le_abs _).trans hc
   have hmassLower := mul_le_mul_of_nonneg_left hm (singularSeries_pos N).le
-  unfold actualCertifiedLedgerError ordinaryLedgerError mainScale at *
+  unfold ordinaryLedgerError mainScale at *
+  dsimp [η] at htailLower hcenterLower hmassLower
   nlinarith only [htailLower, hcenterLower, hmassLower]
+
+/-- The original ledger bound is the fixed-precision specialization. -/
+theorem actual_certified_ledger_lower_of_mass_and_BV
+    (s : Shell) (hBV : ActualFullPrefixBV s) (hmass : ActualCertifiedMassLower s) :
+    ∃ c0 : ℕ, ∀ p : FixedParameters, c0 ≤ p.cutoffPow →
+      EventuallyEven (fun N =>
+        -(1 / 10000) * mainScale s N ≤ actualCertifiedLedgerError s p N) := by
+  obtain ⟨c0, hledger⟩ := actual_ledger_lower_of_mass_and_BV s hBV certifiedDensity hmass
+  exact ⟨c0, fun p hp => hledger p hp (1 / 10000) (by norm_num)⟩
 
 def certifiedOrdinaryInputs_of_ledger_lower (s : Shell) (p : FixedParameters)
     (hledger : EventuallyEven (fun N =>

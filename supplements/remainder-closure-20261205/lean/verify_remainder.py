@@ -37,7 +37,7 @@ if hashlib.sha256(SHARED_PATH.read_bytes()).hexdigest() != _shared_loaded_sha256
 VerificationError = shared.VerificationError
 sha, digest, now = shared.sha, shared.digest, shared.now
 ALLOWED, AUDIT_IMPORTS = shared.ALLOWED, shared.AUDIT_IMPORTS
-TOOLCHAIN, MATHLIB, BASE_COUNT = shared.TOOLCHAIN, shared.MATHLIB, shared.BASE_COUNT
+TOOLCHAIN, MATHLIB = shared.TOOLCHAIN, shared.MATHLIB
 
 OWNED_MODULES = {
     "SourceHeightSharp", "SourceRankCaps", "TypeIIHeightSharp", "RankTaggedTypeII",
@@ -230,13 +230,7 @@ class Verifier(shared.Verifier):
         for project in [self.root, self.public, self.base, *self.dependency_roots.values()]:
             if (project / "lean-toolchain").read_text(encoding="utf-8-sig").strip() != TOOLCHAIN:
                 raise VerificationError("A lean-toolchain file differs from " + TOOLCHAIN)
-        public_names = {p.relative_to(self.public).as_posix() for p in shared.owned_base_sources(self.public)}
-        base_names = {p.relative_to(self.base).as_posix() for p in shared.owned_base_sources(self.base)}
-        if len(public_names) != BASE_COUNT or base_names != public_names:
-            raise VerificationError("Public and built base must have the same 430 Lean sources.")
-        different = [n for n in sorted(public_names) if (self.public / n).read_bytes() != (self.base / n).read_bytes()]
-        if different:
-            raise VerificationError("Built baseline differs from public source bytes: " + ", ".join(different))
+        compared_sources = shared.compare_base_sources(self.public, self.base)
         self.sources, self.source_roots, code, imports, parsed = source_closure(self.root, self.dependency_roots)
         self.guards = self.snapshots(self.sources)
         if self.guards["verifier_infrastructure"]["verify_typeii.py"] != _shared_loaded_sha256:
@@ -246,7 +240,7 @@ class Verifier(shared.Verifier):
                 raise VerificationError("Source changed during dependency discovery: " + module)
         self.result["source_sha256_before"] = self.guards
         self.result["source_snapshot_sha256_before"] = digest(self.guards)
-        self.result["base_source_comparison"] = {"checked_count": BASE_COUNT,
+        self.result["base_source_comparison"] = {"checked_count": compared_sources,
             "byte_for_byte_equal": True, "same_directory": self.base == self.public}
         self.manifest = json.loads((self.base / "lake-manifest.json").read_text(encoding="utf-8-sig"))
         public_lock = json.loads((self.public / "lake-manifest.json").read_text(encoding="utf-8-sig"))

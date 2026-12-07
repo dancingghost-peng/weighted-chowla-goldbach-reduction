@@ -1,0 +1,25 @@
+import Paper01.OriginalLowProduct
+import Paper01.SourceSharpness
+
+open GoldbachChowla GoldbachChowla.TypeIIDefects GoldbachChowla.TypeIIDefects.Paper01
+
+#check canonicalOriginalLowFamily_log_precision
+#check canonicalOriginalDyadic_sub_high_log_precision
+#print axioms canonicalOriginalLow_eq_quotient
+#print axioms canonicalOriginalFull_eq_low_add_high
+#print axioms canonicalOriginalLowFamily_log_precision
+#print axioms canonicalOriginalDyadic_sub_high_log_precision
+#print axioms lowProductCoefficient_abs_le_log
+#print axioms actualLowCompleteQuotientBox_eq_center_add_defect
+#print axioms lowProductPrimePowerPrefix_eq_gy
+#print axioms lowProduct_inv_totient_row_identity
+#print axioms lowProductCenterCoefficient_log_precision
+#print axioms actualLowProgressionDefectSum_log_precision
+#print axioms actualFullPrefixBV_unconditional
+#print axioms gyUniform_nat_log_precision
+#print axioms actualSource_abs_le_rank_height
+#print axioms geometric_source_height_is_sharp
+#print axioms actualTypeIISupport_uniform_card
+#print axioms actualSignedTypeIIBox_uniform_main_scale_sharp
+#print axioms actualSignedTypeIIInner_abs_le_rank_tags
+#print axioms actualSource_rankSeven_eq

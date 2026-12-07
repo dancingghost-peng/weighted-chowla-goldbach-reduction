@@ -125,7 +125,7 @@ Pinned versions are Lean 4.35.0 and Mathlib commit `56a005855ea17e0b0958f73ec801
 python supplements/typeii-defects-20261205/lean/verify_typeii.py --base lean
 ```
 
-Pass `--lean-bin /path/to/lean` if needed. An external built baseline is accepted only when its 430 owned Lean source files match the checked-in baseline byte for byte. The verifier freshly compiles the required Fractional source dependency closure, then the TypeII modules; it never loads either supplement's development build cache.
+Pass `--lean-bin /path/to/lean` if needed. An external built baseline is accepted only when its complete owned Lean source inventory matches the checkout byte for byte. The verifier freshly compiles the required Fractional source dependency closure, then the TypeII modules; it never loads either supplement's development build cache.
 
 The verifier audits every TypeII-owned checked declaration, including generated/private declarations, prints full types, checks transitive axioms and direct kernel safety, and guards selected sources and imported artifacts before and after. The baseline audit and the earlier 64-module Fractional audit retain their separate scopes.
 

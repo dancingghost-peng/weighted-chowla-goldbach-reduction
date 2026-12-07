@@ -79,48 +79,53 @@ theorem mainScale_ge_linear (s : Shell) (N : ℕ) :
       ring
     _ ≤ _ := mul_le_mul_of_nonneg_right (singularSeries_ge_base N) hlen0
 
-/-- Only the upper normalization is required by ActualOrdinaryBounds. -/
-theorem eventuallyEven_wheelBudget_normalization_upper (s : Shell) (a : ℕ) (ha : 0 < a) :
+/-- The actual wheel budget has one-sided normalization at each fixed precision. -/
+theorem eventuallyEven_wheelBudget_normalization_upper_at (s : Shell) (a : ℕ) (ha : 0 < a)
+    (ε : ℝ) (hε : 0 < ε) :
     EventuallyEven (fun N => Real.log N*wheelBudget s a N ≤
-      (1+1/10000)*mainScale s N) := by
+      (1+ε)*mainScale s N) := by
   obtain ⟨C,hC,herr⟩ := eventually_wheelBudget_primeShellProfile_error s a 1
   let c := mainScaleLinearConstant s
   have hc : 0 < c := mainScaleLinearConstant_pos s
+  let η : ℝ := min (ε/4) 1
+  have hη : 0 < η := lt_min (by positivity) zero_lt_one
+  have hη1 : η ≤ 1 := min_le_right _ _
+  have hηε : η ≤ ε/4 := min_le_left _ _
+  have hnormalization : (1+η)^2+η ≤ 1+ε := by
+    have hsq := mul_le_mul_of_nonneg_left hη1 hη.le
+    nlinarith only [hsq, hηε]
   have hL : Tendsto (fun N : ℕ => Real.log (N : ℝ)) atTop atTop :=
     Real.tendsto_log_atTop.comp tendsto_natCast_atTop_atTop
   have hgood : ∀ᶠ N : ℕ in atTop,
       |wheelBudget s a N-wheelLocalFactor a N*primeShellProfile s N| ≤
         C*(N : ℝ)/(Real.log N)^2 ∧
-      0 ≤ primeShellProfile s N ∧
-      Real.log N*primeShellProfile s N ≤ (1+1/100000)*shellLength s N ∧
-      1 ≤ Real.log (N : ℝ) ∧ 20000*C/c ≤ Real.log (N : ℝ) := by
-    filter_upwards [herr, eventually_primeShellProfile_normalization s (1/100000)
-      (by norm_num) (by norm_num), hL.eventually_ge_atTop 1,
-      hL.eventually_ge_atTop (20000*C/c)] with N he hp hl hs
-    exact ⟨he,hp.1,hp.2,hl,hs⟩
+      Real.log N*primeShellProfile s N ≤ (1+η)*shellLength s N ∧
+      1 ≤ Real.log (N : ℝ) ∧ C/(η*c) ≤ Real.log (N : ℝ) := by
+    filter_upwards [herr, eventually_primeShellProfile_normalization s η hη hη1,
+      hL.eventually_ge_atTop 1, hL.eventually_ge_atTop (C/(η*c))] with N he hp hl hs
+    exact ⟨he,hp.2,hl,hs⟩
   apply EventuallyEven.mono
-    (EventuallyEven.and (eventuallyEven_wheelLocalFactor_le_singularSeries a ha (1/100000)
-      (by norm_num)) (eventuallyEven_of_atTop hgood))
+    (EventuallyEven.and (eventuallyEven_wheelLocalFactor_le_singularSeries a ha η hη)
+      (eventuallyEven_of_atTop hgood))
   intro N hN
-  obtain ⟨hlocal,herrN,hI0,hprof,hLone,hlarge⟩ := hN
+  obtain ⟨hlocal,herrN,hprof,hLone,hlarge⟩ := hN
   let L := Real.log (N : ℝ)
   let I := primeShellProfile s N
   let P := mainScale s N
   have hLp : 0 < L := by dsimp [L]; linarith
   have hN0 : (0 : ℝ) ≤ N := Nat.cast_nonneg N
   have hP0 : 0 ≤ P := (mul_nonneg hc.le hN0).trans (mainScale_ge_linear s N)
-  have hLerr : L*|wheelBudget s a N-wheelLocalFactor a N*I| ≤ P/20000 := by
-    have hlarge' : 20000*C ≤ c*L := by
-      change 20000*C/c ≤ L at hlarge
-      nlinarith [(div_le_iff₀ hc).mp hlarge]
+  have hLerr : L*|wheelBudget s a N-wheelLocalFactor a N*I| ≤ η*P := by
+    change C/(η*c) ≤ L at hlarge
+    have hlarge' := (div_le_iff₀ (mul_pos hη hc)).mp hlarge
     have hlinear := mul_le_mul_of_nonneg_right hlarge' hN0
     calc
       _ ≤ L*(C*(N : ℝ)/L^2) := mul_le_mul_of_nonneg_left herrN hLp.le
       _ = C*(N : ℝ)/L := by field_simp [hLp.ne'] <;> ring
-      _ ≤ c*(N : ℝ)/20000 := by
+      _ ≤ η*(c*(N : ℝ)) := by
         apply (div_le_iff₀ hLp).mpr
-        nlinarith
-      _ ≤ P/20000 := div_le_div_of_nonneg_right (mainScale_ge_linear s N) (by norm_num)
+        nlinarith only [hlinear]
+      _ ≤ η*P := mul_le_mul_of_nonneg_left (mainScale_ge_linear s N) hη.le
   have hlen0 : 0 ≤ shellLength s N :=
     mul_nonneg (sub_pos.mpr s.left_lt_right).le hN0
   calc
@@ -130,15 +135,20 @@ theorem eventuallyEven_wheelBudget_normalization_upper (s : Shell) (a : ℕ) (ha
       linarith [le_abs_self (wheelBudget s a N-wheelLocalFactor a N*I)]
     _ = wheelLocalFactor a N*(L*I)+
         L*|wheelBudget s a N-wheelLocalFactor a N*I| := by ring
-    _ ≤ wheelLocalFactor a N*((1+1/100000)*shellLength s N)+P/20000 :=
+    _ ≤ wheelLocalFactor a N*((1+η)*shellLength s N)+η*P :=
       add_le_add (mul_le_mul_of_nonneg_left hprof (wheelLocalFactor_nonneg a N)) hLerr
-    _ ≤ ((1+1/100000)*singularSeries N)*((1+1/100000)*shellLength s N)+P/20000 :=
+    _ ≤ ((1+η)*singularSeries N)*((1+η)*shellLength s N)+η*P :=
       add_le_add (mul_le_mul_of_nonneg_right hlocal
-        (show 0 ≤ (1+1/100000 : ℝ)*shellLength s N by positivity)) le_rfl
-    _ = ((1+1/100000 : ℝ)^2+1/20000)*P := by
+        (mul_nonneg (by linarith only [hη]) hlen0)) le_rfl
+    _ = ((1+η)^2+η)*P := by
       dsimp [P,mainScale]
       ring
-    _ ≤ (1+1/10000)*P :=
-      mul_le_mul_of_nonneg_right (by norm_num) hP0
+    _ ≤ (1+ε)*P := mul_le_mul_of_nonneg_right hnormalization hP0
+
+/-- The fixed numerical tolerance used by the original two budget terminals. -/
+theorem eventuallyEven_wheelBudget_normalization_upper (s : Shell) (a : ℕ) (ha : 0 < a) :
+    EventuallyEven (fun N => Real.log N*wheelBudget s a N ≤
+      (1+1/10000)*mainScale s N) :=
+  eventuallyEven_wheelBudget_normalization_upper_at s a ha (1/10000) (by norm_num)
 
 end GoldbachChowla

@@ -1,0 +1,15 @@
+import GoldbachChowla.Assembly.RoughPartnerBudget
+
+open GoldbachChowla.RoughPartner
+
+#check eventual_prime_pairs_of_rough_moebius_budget
+
+#print axioms cardFactors_le_four_of_rough
+#print axioms target_lt_paperThreshold_pow
+#print axioms rank_one_eq_of_liouville
+#print axioms abs_liouville_sub_moebius_le_squareLoss
+#print axioms rank_one_lower_of_moebius
+#print axioms squareLoss_le
+#print axioms eventually_squareLoss_le
+#print axioms log_lower_mul_rank_one_le_pairMass
+#print axioms eventual_prime_pairs_of_rough_moebius_budget

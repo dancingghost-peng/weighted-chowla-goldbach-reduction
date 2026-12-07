@@ -1,105 +1,77 @@
 # Binary Goldbach via a One-Sided Weighted Chowla Bound
 
-Updated: **2026-12-06** (Asia/Shanghai).
+**Updated December 7, 2026.**
 
-This repository contains the Lean formalization and verification materials for a conditional reduction of binary Goldbach to an explicit one-sided weighted reflected-correlation budget. Ordinary distribution, arithmetic mass and tail estimates are supplied internally by proved theorems. The reflected-core budget remains the stated open hypothesis.
+This repository contains Lean code and verification records for a pointwise conditional reduction of binary Goldbach. For each sufficiently large even target, the reduction compares an arithmetic mass lower bound with the cost of the complete reflected Möbius sum. Lean constructs the actual signed rough source and proves the ordinary maximal-prefix Bombieri–Vinogradov estimate, the arithmetic mass lower bound, and the complementary tail estimate. The complete reflected-core budget is the open arithmetic premise.
 
-**Baseline verification: passed.** The original 430-module `lean/` project, including 46,047 public theorems and 47,566 owned declarations, retains its source-build, freshness and complete declaration-audit evidence. The supplements are checked separately; the baseline audit does not cover their additional sources. See the [release verification](RELEASE_VERIFICATION.md).
+## Main reduction
 
-## Reflected Goldbach Lean extensions
+Fix a proportional interior shell $J_N=(\alpha N,\beta N]$ with $0<\alpha<\beta<1$ and $\beta\le 2\alpha$. Write $\mathfrak S(N)$ for the Goldbach singular series, $P_J(N)=\mathfrak S(N)|J_N|$ for the main scale, $\mathcal B_J(N)$ for the wheel budget, $\mathcal C_H(N)$ for the complete centered reflected core, and $R_{\mathbb P,J}(N)$ for the ordered logarithmically weighted prime-pair mass in the shell. Choose the cutoff exponent once, sufficiently large, and use the same fixed parameters in the hypothesis and conclusion.
 
-The [code scope and replay instructions](lean/docs/ReflectedExtensions.md) cover the variable budget, full-source Vaughan split, rough-partner interface and Y-window certificates. The [complete low-product interface](supplements/complete-low-product-20261207/README.md) connects the existing Vaughan estimate to the original rectangles and their dyadic prime family.
-
-
-
-The [new research supplement](supplements/grh-parity-obstruction-20261206/README.md) proves a finite reflected discrepancy theorem in Lean. One common nonnegative weight can match a prescribed polynomial-size family of one-variable prime observations at square-root precision and vanish at a specified Goldbach target. The [research paper](supplements/grh-parity-obstruction-20261206/PAPER.md) extends the model to separated targets and gives the conditional GRH comparison for their neighborhoods. It records the scope of the obstruction and the revised N7–N9 screening rules. The exact phased prime correlation remains open.
-
-## Restricted compensation and dyadic energy supplement
-
-The [December 6 supplement](supplements/restricted-parity-20261206/README.md) formalizes the finite obstruction to hiding one-sided prime deletion by reducing the actual composite-source loss. The bridge derives two short prime divisors from the original source's squarefree, rank and roughness properties, under an explicit logarithmic cutoff. The supplement also proves quantitative signed-compensation constraints and the finite dyadic one-sided energy criterion, including eight `.9552` moment-length certificates. Its [scope correspondence](supplements/restricted-parity-20261206/SCOPE.md) identifies the remaining paper analytic inputs and the open local Y-window estimate.
-
-## Current research route: 2026-12-05
-
-The [current technical README](RESEARCH_README_20261205.md) states the conditional Goldbach theorem and the remaining arithmetic step. The new [actual-remainder closure supplement](supplements/remainder-closure-20261205/README.md) connects an upper estimate for the literal remainder to eventual prime-pair positivity, with ordinary BV, finite centers and tails supplied by the existing actual-source results. It keeps the original source, shell, unit condition and fixed cutoff.
-
-For the actual finite split $\mathcal C_H=R+\operatorname{Paid}_6$, the conditional assembly uses the exact six-price limsup coefficient $a_u=0.12517027256355787\ldots$. The sharpened formal arithmetic mass $0.23650126254228$ supports the sufficient target $R\le0.1113\,\mathfrak S(N)|J_N|/\log N$. With the stronger **paper mass input** $0.2411562777535514\ldots$, the sufficient target is $R\le0.1159\,\mathfrak S(N)|J_N|/\log N$. The six analytic prices and the final upper estimate for $R$ remain explicit proof obligations where they have not been independently formalized. Neither remainder bound is currently proved.
-
-The [paper-results note](supplements/remainder-closure-20261205/PAPER_RESULTS.md) describes the source roughness and sharp height, complete Möbius fibers, the complementary tent integral, uniform small-prime endpoints and whole-partner BV. Paper bounds pay a five-prime family at `0.008` and the whole specified six-prime family at `0.0535`. Removing their actual signed contributions leaves sufficient residual targets `0.0498` or `0.0544`. A further actual three-prime strip with least exponent in `[.319,.32)` has paper positive-cost price `0.0265`, leaving sufficient targets `0.0233` or `0.0279` for the further residual. Its prime-source credit is retained. All these whole residual estimates remain open. The rounded total `0.1254` cannot be used with `0.1159`, and the narrow margins require arbitrarily small asymptotic errors rather than a mandatory fixed `0.0001` ledger loss.
-
-The earlier [actual Type II bridge supplement](supplements/typeii-defects-20261205/README.md) contains 23 verified Lean modules. The actual one-root sieve discharges the support-count premise on fixed-positive-power integer rectangles; the signed single-box main-scale bound and the complete canonical low-product payout, including its dyadic aggregation, are proved. Its [separate verification](supplements/typeii-defects-20261205/verification/verification.json) audits all 432 owned declarations. A single-box `O(N / log N)` estimate does not supply the required small global signed constant. The older `0.0733998821` target belongs to its own research ledger and normalization; it is not the current same-$R$ target above.
-
-## Fractional prime marking supplement: 2026-12-04
-
-The [new technical README](supplements/fractional-marking-20261204/README.md) records the date, methods, proof route and results for a specified three-prime by three-prime arithmetic cost. Continuous fractional marking, a two-sided affine parameterization, an optimized Selberg sieve, uniform correction moments and an exact 4096-cell integral certificate give
-
-$$
-C_s(N)\le(\kappa_{64}+\varepsilon)\frac{\mathfrak S(N)|J_N|}{\log N},\qquad
-\kappa_{64}=\frac{199791586544453}{2000000000000000},
-$$
-
-for every fixed shell, every fixed $\varepsilon>0$, and all sufficiently large even $N$. A separate eventual bound uses the fixed coefficient $0.0998957933$. The [64 supplemental Lean modules](supplements/fractional-marking-20261204/lean/Fractional/) and their [separate verification record](supplements/fractional-marking-20261204/verification/verification.json) establish this local cost estimate. The complete reflected-core budget remains open.
-
-## Mathematical scope
-
-Fix one proportional interior shell $J_N=(\alpha N,\beta N]$, where $0<\alpha<\beta<1$ and $\beta\le 2\alpha$. Write $\mathfrak S(N)$ for the actual Goldbach singular series, $\mathcal B_J(N)$ for the nonnegative wheel budget, $\mathcal C_H(N)$ for the complete centered reflection core, and $R_{\mathbb P,J}(N)$ for the ordered logarithmically weighted prime-pair mass.
-
-A sufficiently large fixed cutoff exponent is chosen before $N$ tends to infinity through even integers. At that same cutoff, the two formal conclusions are:
-
-| Eventual reflected-core hypothesis | Eventual conclusion |
+| Hypothesis for every sufficiently large even $N$ | Conclusion for every sufficiently large even $N$ |
 | --- | --- |
-| $\mathcal C_H(N)\le \mathcal B_J(N)/30$ | $R_{\mathbb P,J}(N)\ge \mathfrak S(N)|J_N|/5>0$ |
-| $\mathcal C_H(N)\le \mathcal B_J(N)/5$ | $R_{\mathbb P,J}(N)\ge \mathfrak S(N)|J_N|/30>0$ |
+| $\mathcal C_H(N)\le \mathcal B_J(N)/30$ | $R_{\mathbb P,J}(N)\ge P_J(N)/5>0$ |
+| $\mathcal C_H(N)\le \mathcal B_J(N)/5$ | $R_{\mathbb P,J}(N)\ge P_J(N)/30>0$ |
 
-Both imply a Goldbach representation under the displayed hypothesis. The final declarations in [WeightedReflectionReduction.lean](lean/GoldbachChowla/Assembly/WeightedReflectionReduction.lean) are:
+The two implications are formalized as `goldbach_mass_of_one_thirtieth_weighted_reflection_budget` and `goldbach_of_one_fifth_weighted_reflection_budget`. Each yields a Goldbach representation at every even target in its eventual range. [Baseline reduction](lean/GoldbachChowla/Assembly/WeightedReflectionReduction.lean)
 
-- `GoldbachChowla.goldbach_mass_of_one_thirtieth_weighted_reflection_budget`;
-- `GoldbachChowla.goldbach_of_one_fifth_weighted_reflection_budget`.
+The sharpened mass certificate gives the variable-budget theorem. Fix $b\ge 0$ and $\kappa>0$ with $b+\kappa<0.23650126254228$. An eventual bound $\mathcal C_H(N)\le b\mathcal B_J(N)$ gives $R_{\mathbb P,J}(N)\ge\kappa P_J(N)>0$ eventually. A result for every even integer at least four would also require verification of the initial interval below a valid threshold. [Variable-budget theorem](lean/GoldbachChowla/Assembly/WeightedReflectionMargin.lean)
 
-They take a `Shell`, establish a cutoff threshold, then quantify over fixed parameters and the same-parameter core budget. They require no caller-supplied ordinary BV, mass, tail or ledger bound. The newer remainder supplement supplies a separate conditional path from the actual paid terms and a strict remainder margin; it does not prove the baseline core hypothesis by assumption-free estimates.
+## Arithmetic interfaces
 
-All these conclusions concern sufficiently large even integers. Goldbach for every even integer at least four also requires the finite initial interval below a valid common threshold.
+- **Centered Vaughan identity.** The exact split includes the prime-power correction and connects the complete centered bilinear term to the original core. The terminal at $U=V=\lfloor N^{0.249}\rfloor$ takes the three estimates in the Lean predicate `PaperOrdinaryEstimates` and a lower bound for the complete centered bilinear term. The fixed bilinear loss $0.2031P_J(N)$, together with an ordinary short-term allowance of $P_J(N)/50000$, gives the prime-pair mass lower bound $P_J(N)/30$. [Vaughan reduction](lean/GoldbachChowla/Assembly/ReflectedVaughanBII.lean)
+- **Rough partners.** At $z=N^{11/50}$ in the shell $(N/3,N/2]$, Lean proves the squareful correction and restores the partner logarithm. Given a lower coefficient $a$ for total rough mass, an upper coefficient $b$ for rank-three mass, and an upper coefficient $m$ for signed Möbius mass, any positive $\eta$ with $2\eta<a-2b-m$ gives the eventual lower bound $\eta P_J(N)$. The three mass estimates are hypotheses at scale $P_J(N)/\log N$. [Rough-partner reduction](lean/GoldbachChowla/Assembly/RoughPartnerBudget.lean)
+- **Y window.** The library collects finite actual-source certificates, detector and grid identities, marked sieve algebra, and budget implications. The analytic reflected costs and the uniform remainder bound enter as hypotheses. [Y-window modules](lean/GoldbachChowla/Reflection/YWindow.lean)
+- **Unified endpoint.** On $1\le n<N$, Lean rewrites the divisibility endpoint of $\Lambda(n)\mu(N-n)$ as a common residue class, proves vanishing at prime-square moduli, and extracts the exact center from the short sum. The weighted absolute budget gives a finite lower bound given the analytic prime-pair error estimate and the reflected budget bound. [Endpoint budget](lean/GoldbachChowla/Assembly/UnifiedEndpointBudget.lean)
+- **Semiprime partners.** Lean proves the rough rank bounds, the factorization of a squarefree rank-two partner into distinct primes, the weighted layer partition, and the conditional rank-two lower bound. That implication uses input mass and distribution estimates. [Semiprime budget](lean/GoldbachChowla/Assembly/SemiprimeRoughBudget.lean)
 
-## Manuscript and proof correspondence
+## Research supplements
 
-The reviewed baseline manuscript uses the proved single-shell range, arbitrary fixed inverse-logarithmic precision, actual finite-prefix centers, a discrete triangular tail and the certified one-sided arithmetic mass bound. Its TeX sources are excluded from this public code release. The [baseline alignment](lean/docs/FULL_MANUSCRIPT_ALIGNMENT.md) maps its 55 labels and 11 numbered results to Lean, records endpoint and quantifier conventions, and lists the scope adjustments. This is the original manuscript scope. The local manuscript's December 5 remainder update has the separate module correspondence and proof-status distinctions in the [current supplement](supplements/remainder-closure-20261205/README.md). The correspondence uses logical statement labels and references only included Lean files.
+- **Complete low-product estimates.** The estimate for complete quotients applies to the original Vaughan rectangles and their actual dyadic prime family when the product modulus $pR$ is within the ordinary Bombieri–Vinogradov range. The source-sharpness lemma evaluates a supplied admissible rank-seven vector. The paper uses the prime number theorem to supply admissible rank-seven vectors for sufficiently large targets. High-product cancellation remains open. [Low-product interface](supplements/complete-low-product-20261207/README.md)
+- **Finite Fourier, shape moments, and congruences.** The independent package checks cyclic Parseval, convolution energy, Liouville reweighting, finite exceptional-set counting, shape-moment rigidity and weak duality, and masked congruence cancellation and divisibility. It also proves the distinguished-window identity. Four exact certificate sets, of sizes 8, 12, 16, and 20, are replayed during Lean elaboration and independently in Python. Its verification records seven modules and 30 named theorem entries. The analytic and asymptotic extensions lie outside that package. [Package and build instructions](supplements/finite-methods-20261207/README.md) · [Audit record](supplements/finite-methods-20261207/audit/verification.json)
+- **Square-root orientation.** The finite discrepancy theorem gives a common nonnegative weight with zero reflected convolution at a specified target and simultaneous control of a prescribed polynomial-size family of one-variable prime observations at square-root precision, with logarithmic factors. Lean also checks the reflected-pair energy bound and the separated-block zero-convolution identity. Infinite concentration and the analytic GRH transfer are outside the six-check replay. [Lean verification](supplements/grh-parity-obstruction-20261206/VERIFICATION.md)
+- **Restricted compensation and dyadic energy.** Four owning modules prove the finite obstruction to compensating prime-source deletion by reducing the original composite loss, the bridge from the actual source to two short prime divisors, signed-compensation constraints, and a conditional dyadic energy criterion with eight exact moment-length inequalities. The uniform fine-scale energy input and local Y-window estimate remain open. [Restricted compensation](supplements/restricted-parity-20261206/README.md) · [Audit record](supplements/restricted-parity-20261206/verification/verification.json)
+- **Remainder closure.** The exact actual-source split is $\mathcal C_H=R+\operatorname{Paid}_6$. With the six specified cost bounds totaling the limsup coefficient $0.12517027256355787\ldots$, the formal mass coefficient $0.23650126254228$ makes $R\le 0.1113P_J(N)/\log N$ sufficient. The stronger analytic mass input $0.2411562777535514\ldots$ makes $R\le 0.1159P_J(N)/\log N$ sufficient in its corresponding terminal. The six analytic prices and the remainder bounds enter as premises where stated. The separate audit covers 13 owning modules and 344 owned declarations. [Technical overview](RESEARCH_README_20261205.md) · [Remainder closure](supplements/remainder-closure-20261205/README.md) · [Audit record](supplements/remainder-closure-20261205/verification/verification.json)
+- **Actual Type II estimates.** The one-root sieve supplies the support count on the specified fixed-positive-power integer rectangles. Lean proves a signed single-box main-scale bound and the complete canonical low-product estimate with its dyadic aggregation. The small global signed constant is still required. The separate audit covers 23 owning modules and 432 owned declarations. [Type II bridge](supplements/typeii-defects-20261205/README.md) · [Audit record](supplements/typeii-defects-20261205/verification/verification.json)
+- **Fractional prime marking, 2026-12-04.** Continuous fractional marking and the optimized Selberg sieve yield a local cost for the specified three-prime by three-prime family. Lean checks an exact 4,096-cell integral certificate with coefficient $199791586544453/2000000000000000$ plus any fixed positive error. The fixed coefficient $0.0998957933$ gives a separate eventual bound at scale $P_J(N)/\log N$. The separate verification covers 64 modules. [Fractional marking](supplements/fractional-marking-20261204/README.md) · [Verification record](supplements/fractional-marking-20261204/verification/verification.json)
 
-The proof constructs the actual signed rough source, proves the finite reflection identities, certifies five loss integrals, reconstructs arithmetic loss by sorted prime tuples, proves actual maximal-prefix BV and the tail application, then closes the certified one-sided ledger. The density used in closure is `2925995311963 / 12500000000000`. The arithmetic mass lower bound is proved directly.
+## Build and verification
 
-## Reproduce the verification
+Use **Lean 4.35.0**, Git, and the dependencies in the Lake manifest, including Mathlib commit `56a005855ea17e0b0958f73ec801ae140b0a1679`. From the `lean/` directory run the standard library build. [Lake manifest](lean/lake-manifest.json)
 
-Pinned versions: **Lean 4.35.0** and Mathlib commit `56a005855ea17e0b0958f73ec801ae140b0a1679`. All dependency commits are locked in [lake-manifest.json](lean/lake-manifest.json).
-
-The verification scripts require Python 3.9 or later and Git.
-
-From `lean/`, with the pinned `lean` and `lake` on `PATH`:
-
-```sh
+~~~sh
 lake exe cache get
+lake build GoldbachChowla
+~~~
+
+The historical baseline audit covers **430 Lean source modules, 47,566 owned declarations, and 46,047 public theorems**. It checks the elaborated environment, including private and generated declarations, full types, source freshness, dependency pins, and transitive axiom dependencies. The baseline and later replays report only `propext`, `Classical.choice`, and `Quot.sound`. [Release verification](RELEASE_VERIFICATION.md) · [Audit method](lean/docs/AuditMethod.md)
+
+The baseline verification commands require Python 3.9 or later. The dated reports in the repository record the historical snapshot. Running these scripts generates reports for the checkout you use. The build accepts `--lean-bin` and `--lake-bin` for an external runtime. The audit accepts `--bin` pointing to its executable directory. [Official build script](lean/scripts/official_build.py) · [Declaration audit script](lean/scripts/audit.py) · [README check](lean/scripts/check_readme.py)
+
+~~~sh
 python scripts/official_build.py
 python scripts/audit.py --build-report audit/official_lake_build.json
 python scripts/check_readme.py
-```
+~~~
 
-For an external runtime, the build accepts `--lean-bin` and `--lake-bin`; the audit accepts `--bin` pointing to its executable directory. The build uses the unmodified native Lake CLI, rebuilds stale modules in dependency order, and ends with an aggregate build and rehashed freshness check. It covers the 430 baseline sources, including vendored sources and the separate audit module. The fractional-marking [verification script](supplements/fractional-marking-20261204/lean/verify_fractional.py) and the actual Type II bridge [verification script](supplements/typeii-defects-20261205/lean/verify_typeii.py) build their respective supplements; follow each technical README.
+A later isolated replay rebuilt 20 extension modules and five audit entries, passing 95 named axiom checks. The low-product replay passed 18 named checks. To rerun these after building `GoldbachChowla`, use separate empty build directories and run the following from the repository root. [Extension guide](lean/docs/ReflectedExtensions.md) · [Replay script](lean/scripts/verify_research_extensions.py)
 
-The [audit method](lean/docs/AuditMethod.md) checks every project-owned declaration in the elaborated environment, including private and generated declarations, prints full types, and inspects axiom dependencies with Lean's public API. Only `propext`, `Classical.choice` and `Quot.sound` are permitted. Dependency revisions, tracked-source cleanliness and unchanged source hashes are checked.
+~~~sh
+python lean/scripts/verify_research_extensions.py --scope core --build-dir /path/to/empty-core-directory
+python lean/scripts/verify_research_extensions.py --scope low-product --build-dir /path/to/empty-low-product-directory
+~~~
 
-- [Official Lake build](lean/audit/official_lake_build.json)
-- [Complete declaration audit](lean/audit/audit_result.json)
-- [Baseline README link check](lean/audit/readme_review.json)
-- [December 4 English documentation check](supplements/fractional-marking-20261204/verification/documentation_check.json)
-- [Current public Markdown check](RESEARCH_DOCUMENTATION_CHECK_20261205.json)
+The semiprime and unified endpoint modules have separate audit entries with six and seven checks. Run them from the `lean/` directory after building the library. For the standalone finite-methods package, follow its own Lake build and certificate replay commands. [Semiprime checks](lean/audit/SemiprimeRoughBudgetChecks.lean) · [Endpoint checks](lean/audit/UnifiedEndpointBudgetChecks.lean) · [Finite-methods build](supplements/finite-methods-20261207/README.md)
 
-The three supported baseline verification scripts are included in this repository. Each supplement has its own additional verifier. The scope guide distinguishes explanatory prose from formal statements.
+~~~sh
+lake env lean audit/SemiprimeRoughBudgetChecks.lean
+lake env lean audit/UnifiedEndpointBudgetChecks.lean
+~~~
 
-## AI contribution
+## Manuscript correspondence and credits
 
-**GPT and Claude carried out a substantial part of the mathematical derivations in this paper.** Their contribution is explicitly acknowledged as part of the mathematical development. Lean build and axiom-audit results are recorded separately above.
+The baseline correspondence maps 55 logical labels and 11 numbered results from the reviewed manuscript to Lean. It records the fixed shell, the arbitrary inverse-logarithmic precision, the actual finite-prefix centers, the discrete triangular tail, and the direct certified mass lower bound. The original TeX manuscript stays local. [Baseline alignment](lean/docs/FULL_MANUSCRIPT_ALIGNMENT.md)
 
-## Third-party sources
+GPT and Claude carried out a substantial part of the mathematical derivations. The Lean build and axiom checks are recorded separately above.
 
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) lists the vendored Bombieri-Vinogradov and prime Mertens proofs, provenance, compatibility edits and retained Apache 2.0 licenses. Historical independent-build records preserve their original scope and dates. Mathlib and its dependencies retain their respective licenses.
-
-Build caches, local runtimes, Python bytecode and Git metadata are excluded. [FILES_SHA256.json](FILES_SHA256.json) binds the released files after verification and source freeze.
-
-This public repository distributes Lean code, its supporting documentation and verification evidence. The reviewed manuscript sources are not distributed.
+The vendored Bombieri–Vinogradov and prime Mertens proofs retain their Apache 2.0 notices. Mathlib and its dependencies retain their respective licenses. The release manifest records the SHA-256 hashes of the distributed files. [Third-party notices](THIRD_PARTY_NOTICES.md) · [File manifest](FILES_SHA256.json)

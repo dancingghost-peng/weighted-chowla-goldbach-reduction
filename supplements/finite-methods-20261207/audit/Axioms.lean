@@ -1,0 +1,32 @@
+import FiniteMethods
+
+#print axioms ReflectedLiouville.dft_cyclicConv
+#print axioms ReflectedLiouville.finite_parseval
+#print axioms ReflectedLiouville.convolution_energy
+#print axioms ReflectedLiouville.convolution_block_energy
+#print axioms ReflectedLiouville.reweight_difference
+#print axioms ReflectedLiouville.reweight_plus_eq_zero
+#print axioms ReflectedLiouville.reweight_preserves_nonneg
+#print axioms ReflectedLiouville.maximal_block_L2
+#print axioms ReflectedLiouville.exceptional_count
+#print axioms ShapeMoments.cycleWeight_one_part
+#print axioms ShapeMoments.rigidity_cycle_weight
+#print axioms ShapeMoments.kernel_bracket_nonneg
+#print axioms ShapeMoments.parityDensity_moments
+#print axioms ShapeMoments.agree_of_all_short_moments
+#print axioms ShapeMoments.rigidity
+#print axioms ShapeMoments.zero_one_part_forces_even
+#print axioms ShapeMoments.dual_lower_bound
+#print axioms CongruenceModel.coefficient_values
+#print axioms CongruenceModel.sum_maskedCoefficient
+#print axioms CongruenceModel.abs_sum_of_marginal
+#print axioms CongruenceModel.dvd_mul_iff_reduced_dvd
+#print axioms CongruenceModel.prime_dvd_prime_axes_iff
+#print axioms CongruenceModel.divisor_of_separated_primes
+#print axioms CongruenceModel.reduced_modulus_one_or_prime
+#print axioms CongruenceModel.window_divisors_eq_filter
+#print axioms CongruenceModel.weighted_hit_eq_windowCount
+#print axioms CongruenceModel.distinguished_window_bias
+#print axioms CongruenceModel.nonnegative_comparison
+#print axioms CongruenceModel.comparison_difference
+#print axioms CongruenceModel.reflected_class_iff_dvd

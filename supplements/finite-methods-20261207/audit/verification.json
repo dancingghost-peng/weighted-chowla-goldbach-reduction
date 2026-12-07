@@ -1,0 +1,198 @@
+{
+  "status": "passed",
+  "lean": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "dependencies": {
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+    "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+    "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+    "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+    "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+    "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+    "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+    "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+  },
+  "modules": [
+    "FiniteFourier",
+    "ReflectedLiouville",
+    "ShapeMoments",
+    "CertificateCore",
+    "ShapeCertificates",
+    "CongruenceModel",
+    "FiniteMethods"
+  ],
+  "axiom_reports": {
+    "ReflectedLiouville.dft_cyclicConv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedLiouville.finite_parseval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedLiouville.convolution_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedLiouville.convolution_block_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedLiouville.reweight_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedLiouville.reweight_plus_eq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedLiouville.reweight_preserves_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedLiouville.maximal_block_L2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedLiouville.exceptional_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ShapeMoments.cycleWeight_one_part": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ShapeMoments.rigidity_cycle_weight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ShapeMoments.kernel_bracket_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ShapeMoments.parityDensity_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ShapeMoments.agree_of_all_short_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ShapeMoments.rigidity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ShapeMoments.zero_one_part_forces_even": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ShapeMoments.dual_lower_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CongruenceModel.coefficient_values": [
+      "propext"
+    ],
+    "CongruenceModel.sum_maskedCoefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CongruenceModel.abs_sum_of_marginal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CongruenceModel.dvd_mul_iff_reduced_dvd": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CongruenceModel.prime_dvd_prime_axes_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CongruenceModel.divisor_of_separated_primes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CongruenceModel.reduced_modulus_one_or_prime": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CongruenceModel.window_divisors_eq_filter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CongruenceModel.weighted_hit_eq_windowCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CongruenceModel.distinguished_window_bias": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CongruenceModel.nonnegative_comparison": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CongruenceModel.comparison_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CongruenceModel.reflected_class_iff_dvd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "lean_elaboration_certificate_sizes": [
+    8,
+    12,
+    16,
+    20
+  ],
+  "python_standard_library_exact_check": "Verified 4 saved rational primal-dual certificates without optimization.",
+  "lean_vectors_match_json": "Lean certificate vectors and checks match the JSON.",
+  "sha256": {
+    "audit/Axioms.lean": "7f34415a1e13d3ddb82f3ea5d8a5f93a395b1ceb3a4b5c439133f973801594f1",
+    "certificates/export_lean_data.py": "01a4329e205eb099e69d107f7a403ed6fdccf1a3154dd52d4a317bf9307f1011",
+    "certificates/parity_lp.py": "9834b2a688f07ae1016812c590e03885c722541e0c7ad4c5856135b39299863b",
+    "certificates/parity_lp_results.json": "89eaffd67a178375184895a14a99575fc5a972cb96ac8d09a2ef181456af83be",
+    "lake-manifest.json": "c1e96f7b875c3497abc994bf83691596438cf3d1f175c7e23da0f00f19fe926f",
+    "lakefile.toml": "0ffb8a5a9c18bf21d2d52e3e5a36fa977cd94c0d3df2eddbbd5352382c457c98",
+    "lean/FiniteMethods/CertificateCore.lean": "2d0e0c6af0764d491338c39b98923f2a7f33fadc9322d49953fb0872e00fa8be",
+    "lean/FiniteMethods/CongruenceModel.lean": "14757f0a1171c7c70157d95c69272a573020dd3dd6f419ae94723cf23ea57a98",
+    "lean/FiniteMethods/FiniteFourier.lean": "9f584827b68b8b38b405882b9fc16cffbfac13869ca1ba3d367abfbeece406fc",
+    "lean/FiniteMethods/ReflectedLiouville.lean": "314b694d4ce73c8b011b0f1615631b5beb63c74e381f3514f523aefbd4ef04c7",
+    "lean/FiniteMethods/ShapeCertificates.lean": "ed8110791be0dcf54224c20f9a79fc4363a138a8a0cb20accbcdcfc204ae1814",
+    "lean/FiniteMethods/ShapeMoments.lean": "21c25c059b91e1da41459d8275485643f302ce1b22ceab81418258fc4332bb2c",
+    "lean/FiniteMethods.lean": "842e4f94125b64343bee646deaa7aa401301e6698f314a447bdd1a62955f3ce1",
+    "lean-toolchain": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+    "verify.py": "90b88d12a3d36be453b9b5d33b59a62712aa7acab003b9eaffe303a899629e48"
+  }
+}

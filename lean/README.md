@@ -22,7 +22,7 @@ python scripts/audit.py --build-report audit/official_lake_build.json
 python scripts/check_readme.py
 ```
 
-Use `--lean-bin` and `--lake-bin` with the build driver, or `--bin` with the audit, to select an installed runtime when needed. The [toolchain](lean-toolchain) and [dependency manifest](lake-manifest.json) fix the versions. The build includes all 430 local sources; the [audit method](docs/AuditMethod.md) checks full types and axiom dependencies of public, private and generated project declarations.
+Use `--lean-bin` and `--lake-bin` with the build driver, or `--bin` with the audit, to select an installed runtime when needed. The [toolchain](lean-toolchain) and [dependency manifest](lake-manifest.json) fix the versions. The build covers the owned sources in the current checkout; the [audit method](docs/AuditMethod.md) checks full types and axiom dependencies of public, private and generated project declarations.
 
 The supported baseline build, audit and README-check scripts are all included in `scripts/`. They do not enumerate the separate supplement. After the baseline is built, run its verifier from the repository root:
 

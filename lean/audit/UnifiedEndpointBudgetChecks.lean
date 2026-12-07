@@ -1,0 +1,10 @@
+import GoldbachChowla.Assembly.UnifiedEndpointBudget
+
+#print axioms GoldbachChowla.UnifiedEndpointBudget.endpoint_modEq
+#print axioms GoldbachChowla.UnifiedEndpointBudget.endpoint_prime_square_zero
+#print axioms GoldbachChowla.UnifiedEndpointBudget.prime_square_discrepancy
+#print axioms GoldbachChowla.UnifiedEndpointBudget.short_sum_split
+#print axioms GoldbachChowla.UnifiedEndpointBudget.abs_signedError_le
+#print axioms GoldbachChowla.UnifiedEndpointBudget.weightedBudget_le
+#print axioms GoldbachChowla.UnifiedEndpointBudget.prime_pair_lower_of_budget
+

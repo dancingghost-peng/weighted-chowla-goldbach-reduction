@@ -1,0 +1,9 @@
+import GoldbachChowla.Assembly.SemiprimeRoughBudget
+
+#print axioms GoldbachChowla.SemiprimeRoughBudget.rough_rank_bounds
+#print axioms GoldbachChowla.SemiprimeRoughBudget.rank_two_factors
+#print axioms GoldbachChowla.SemiprimeRoughBudget.layerMass_partition
+#print axioms GoldbachChowla.SemiprimeRoughBudget.layerMass_le_weight_bound
+#print axioms GoldbachChowla.SemiprimeRoughBudget.second_layer_budget
+#print axioms GoldbachChowla.SemiprimeRoughBudget.eventually_second_layer_lower
+

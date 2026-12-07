@@ -44,3 +44,17 @@ the full source inventory of the checkout supplied for the new run.
 
 The [low-product replay](../../supplements/complete-low-product-20261207/README.md)
 can be included by passing --scope all.
+## Additional audit entry points
+
+Run the following commands from the core `lean/` directory after building `GoldbachChowla`.
+
+```sh
+lake env lean audit/SemiprimeRoughBudgetChecks.lean
+lake env lean audit/UnifiedEndpointBudgetChecks.lean
+```
+
+`SemiprimeRoughBudget` proves the rough partner rank bound, the distinct-prime factorization of the squarefree rank-two layer, the weighted layer partition, and the normalized conditional lower bound. The input mass and distribution bounds remain hypotheses.
+
+`UnifiedEndpointBudget` proves the exact common-residue endpoint sum, vanishing at prime-square moduli, extraction of the actual endpoint center, and the weighted-budget implication. The analytic error bound for the prime-pair sum remains a hypothesis.
+
+The standalone [finite methods project](../../supplements/finite-methods-20261207/README.md) supplies the reflected Fourier, shape-moment, and congruence checks. Its rational certificates can be replayed independently in Lean and Python.

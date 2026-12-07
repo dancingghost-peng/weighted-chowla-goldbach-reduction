@@ -281,8 +281,32 @@ theorem sum_pairRead_sq_le (m : ℕ) (mass f : ℕ → ℝ)
       rw [← Finset.mul_sum, sum_range_reflection]
       linarith [sq_nonneg (mass m)]
 
-/-- Single-target obstruction with a common nonnegative weight and a uniform
-bound for every prescribed real linear observation. -/
+/-- Orient all pairs using a cap on their actual row energies. The only
+unpaired observation term is the reading of the midpoint. -/
+theorem exists_reflected_model_of_pair_energy {J : Type*} [Fintype J]
+    (m : ℕ) (mass : ℕ → ℝ)
+    (observations : J → ℕ → ℝ) (hnonneg : ∀ n, 0 ≤ mass n)
+    {variance tolerance : ℝ} (hvariance : 0 < variance) (htolerance : 0 < tolerance)
+    (energy : ∀ j, (∑ i : Fin m, (pairRead m mass (observations j) i) ^ 2) ≤ variance)
+    (budget : 2 * (Fintype.card J : ℝ) *
+      Real.exp (-(tolerance ^ 2) / (2 * variance)) < 1) :
+    ∃ w : ℕ → ℝ, (∀ n, w n = 0 ∨ w n = 2 * mass n) ∧
+      (∀ n, 0 ≤ w n ∧ w n ≤ 2 * mass n) ∧
+      (∀ n, w n * w (2 * m - n) = 0) ∧
+      (∀ j, |∑ n ∈ range (2 * m + 1), (w n - mass n) * observations j n| <
+        tolerance + |mass m * observations j m|) := by
+  obtain ⟨ε, hε⟩ := exists_signs_with_variance
+    (fun j => pairRead m mass (observations j)) hvariance htolerance energy budget
+  refine ⟨reflectedWeight m mass ε, reflectedWeight_values m mass ε, ?_,
+    reflectedWeight_zero_product m mass ε, ?_⟩
+  · intro n
+    rcases reflectedWeight_values m mass ε n with h | h <;> rw [h] <;> constructor <;>
+      linarith [hnonneg n]
+  · intro j
+    rw [reflected_read_error]
+    exact (abs_sub _ _).trans_lt (add_lt_add_of_lt_of_le (hε j) le_rfl)
+
+/-- Uniform bound for bounded observations in terms of the base weight. -/
 theorem exists_reflected_model {J : Type*} [Fintype J] (m : ℕ) (mass : ℕ → ℝ)
     (observations : J → ℕ → ℝ) (hnonneg : ∀ n, 0 ≤ mass n)
     (bounded : ∀ j n, n ≤ 2 * m → |observations j n| ≤ 1)
@@ -297,22 +321,15 @@ theorem exists_reflected_model {J : Type*} [Fintype J] (m : ℕ) (mass : ℕ →
         tolerance + mass m) := by
   have rows (j : J) : (∑ i : Fin m, (pairRead m mass (observations j) i) ^ 2) ≤
       variance := (sum_pairRead_sq_le m mass (observations j) (bounded j)).trans energy
-  obtain ⟨ε, hε⟩ := exists_signs_with_variance
-    (fun j => pairRead m mass (observations j)) hvariance htolerance rows budget
-  refine ⟨reflectedWeight m mass ε, reflectedWeight_values m mass ε, ?_,
-    reflectedWeight_zero_product m mass ε, ?_⟩
-  · intro n
-    rcases reflectedWeight_values m mass ε n with h | h <;> rw [h] <;> constructor <;>
-      linarith [hnonneg n]
-  · intro j
-    rw [reflected_read_error]
-    have hmid : |mass m * observations j m| ≤ mass m := by
-      rw [abs_mul, abs_of_nonneg (hnonneg m)]
-      calc
-        mass m * |observations j m| ≤ mass m * 1 :=
-          mul_le_mul_of_nonneg_left (bounded j m (by omega)) (hnonneg m)
-        _ = mass m := mul_one _
-    exact (abs_sub _ _).trans_lt (add_lt_add_of_lt_of_le (hε j) hmid)
+  obtain ⟨w, hvalues, henvelope, hzero, hread⟩ :=
+    exists_reflected_model_of_pair_energy m mass observations hnonneg
+      hvariance htolerance rows budget
+  refine ⟨w, hvalues, henvelope, hzero, fun j => (hread j).trans_le ?_⟩
+  have hmid : |mass m * observations j m| ≤ mass m := by
+    rw [abs_mul, abs_of_nonneg (hnonneg m)]
+    simpa only [mul_one] using
+      mul_le_mul_of_nonneg_left (bounded j m (by omega)) (hnonneg m)
+  exact add_le_add le_rfl hmid
 
 /-- The exact logarithmic threshold works whenever the observation family
 is nonempty and the variance cap is positive. -/
@@ -337,6 +354,23 @@ theorem logarithmic_budget {observations : ℕ} {variance : ℝ}
     norm_num
   rw [result]
   norm_num
+
+/-- Logarithmic discrepancy with the variance computed from the paired
+differences and a separate midpoint contribution for each observation. -/
+theorem exists_reflected_model_pair_energy_logarithmic
+    {J : Type*} [Fintype J] [Nonempty J] (m : ℕ) (mass : ℕ → ℝ)
+    (observations : J → ℕ → ℝ) (hnonneg : ∀ n, 0 ≤ mass n)
+    {variance : ℝ} (hvariance : 0 < variance)
+    (energy : ∀ j, (∑ i : Fin m, (pairRead m mass (observations j) i) ^ 2) ≤ variance) :
+    ∃ w : ℕ → ℝ, (∀ n, w n = 0 ∨ w n = 2 * mass n) ∧
+      (∀ n, 0 ≤ w n ∧ w n ≤ 2 * mass n) ∧
+      (∀ n, w n * w (2 * m - n) = 0) ∧
+      (∀ j, |∑ n ∈ range (2 * m + 1), (w n - mass n) * observations j n| <
+        Real.sqrt (2 * variance * Real.log (4 * (Fintype.card J : ℝ))) +
+          |mass m * observations j m|) := by
+  obtain ⟨positive, budget⟩ := logarithmic_budget (Fintype.card_pos (α := J)) hvariance
+  exact exists_reflected_model_of_pair_energy m mass observations hnonneg
+    hvariance positive energy budget
 
 /-- The single-target theorem at its logarithmic observation-count bound. -/
 theorem exists_reflected_model_logarithmic {J : Type*} [Fintype J] [Nonempty J]
@@ -492,6 +526,7 @@ theorem fixed_partner_capacity {ι : Type*} (s : Finset ι) (hits : ι → Prop)
   · simp [h, cleared i hi h]
   · simpa [h] using sub_nonneg.mpr (cap i hi)
 
+#print axioms exists_reflected_model_pair_energy_logarithmic
 #print axioms exists_reflected_model_logarithmic
 #print axioms SeparatedTargets.blockWeight_zero_convolution
 #print axioms candidate14_exact
